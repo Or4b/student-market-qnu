@@ -8,3 +8,5 @@ backend/uploads/avatars/*
 !backend/uploads/avatars/.gitkeep
 .DS_Store
 Thumbs.db
+
+docs/
