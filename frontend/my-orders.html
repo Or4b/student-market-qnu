@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Đơn hàng của tôi – Student Market</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main>
+    <div class="container">
+      <h1 class="section-title" style="margin-bottom: 16px;">🧾 Quản lý đơn hàng</h1>
+
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="buying" onclick="switchOrderTab('buying', this)">Đơn tôi mua</button>
+        <button class="tab-btn" data-tab="selling" onclick="switchOrderTab('selling', this)">Đơn khách đặt (Tôi bán)</button>
+      </div>
+
+      <div id="orders-root">
+        <div class="loading-box"><div class="spinner"></div>Đang tải đơn hàng...</div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Modal Đánh giá người bán -->
+  <div id="review-modal" class="modal-backdrop">
+    <div class="modal-card">
+      <h3 style="margin-bottom: 12px;">⭐ Đánh giá người bán</h3>
+      <form id="review-form">
+        <input type="hidden" id="review-order-id" />
+        <div class="form-group">
+          <label class="form-label">Đánh giá chung (1 - 5 sao)</label>
+          <select id="review-rating" class="form-control">
+            <option value="5">5 sao – Tuyệt vời</option>
+            <option value="4">4 sao – Hài lòng</option>
+            <option value="3">3 sao – Bình thường</option>
+            <option value="2">2 sao – Chưa tốt</option>
+            <option value="1">1 sao – Rất tệ</option>
+          </select>
+        </div>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
+          <div class="form-group">
+            <label class="form-label">Thái độ giao dịch</label>
+            <select id="review-attitude" class="form-control">
+              <option value="5">5 sao</option><option value="4">4 sao</option><option value="3">3 sao</option><option value="2">2 sao</option><option value="1">1 sao</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Đúng mô tả SP</label>
+            <select id="review-accuracy" class="form-control">
+              <option value="5">5 sao</option><option value="4">4 sao</option><option value="3">3 sao</option><option value="2">2 sao</option><option value="1">1 sao</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Nhận xét chi tiết</label>
+          <textarea id="review-comment" class="form-control" placeholder="Chia sẻ trải nghiệm giao dịch với bạn sinh viên này..."></textarea>
+        </div>
+        <div style="display: flex; gap: 10px; justify-content: flex-end;">
+          <button type="button" class="btn btn-outline" onclick="closeReviewModal()">Đóng</button>
+          <button type="submit" class="btn btn-primary">Gửi đánh giá</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <footer id="site-footer"></footer>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/utils.js"></script>
+  <script src="/js/layout.js"></script>
+  <script src="/js/pages/my-orders.js"></script>
+</body>
+</html>

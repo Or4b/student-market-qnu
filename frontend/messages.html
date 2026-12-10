@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nhắn tin – Student Market</title>
+  <link rel="stylesheet" href="/css/style.css" />
+  <style>
+    .chat-shell { display: grid; grid-template-columns: 320px 1fr; height: calc(100vh - 200px); min-height: 480px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; }
+    .conv-list { border-right: 1px solid var(--border); overflow-y: auto; }
+    .conv-item { padding: 14px; border-bottom: 1px solid var(--bg); cursor: pointer; display: flex; gap: 10px; align-items: center; }
+    .conv-item:hover, .conv-item.active { background: var(--primary-light); }
+    .chat-main { display: flex; flex-direction: column; height: 100%; }
+    .chat-header { padding: 14px 18px; border-bottom: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; background: #fff; }
+    .chat-messages { flex: 1; padding: 18px; overflow-y: auto; display: flex; flex-direction: column; gap: 10px; background: var(--bg); }
+    .msg-bubble { max-width: 72%; padding: 10px 14px; border-radius: 14px; font-size: 0.92rem; }
+    .msg-mine { align-self: flex-end; background: var(--primary); color: #fff; border-bottom-right-radius: 4px; }
+    .msg-theirs { align-self: flex-start; background: #fff; border: 1px solid var(--border); border-bottom-left-radius: 4px; }
+    .msg-time { font-size: 0.72rem; opacity: 0.75; margin-top: 4px; text-align: right; }
+    .chat-input-bar { padding: 12px; border-top: 1px solid var(--border); display: flex; gap: 10px; background: #fff; }
+    @media (max-width: 768px) { .chat-shell { grid-template-columns: 1fr; height: auto; } .conv-list { max-height: 220px; } .chat-messages { min-height: 320px; } }
+  </style>
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main>
+    <div class="container">
+      <h1 class="section-title" style="margin-bottom: 16px;">💬 Tin nhắn trao đổi</h1>
+      <div class="chat-shell">
+        <div class="conv-list" id="conversation-list">
+          <div class="loading-box"><div class="spinner"></div>Đang tải...</div>
+        </div>
+
+        <div class="chat-main">
+          <div class="chat-header" id="chat-header">
+            <span style="color: var(--text-muted);">Chọn một cuộc trò chuyện để bắt đầu</span>
+          </div>
+          <div class="chat-messages" id="chat-messages">
+            <div class="empty-box" style="margin: auto;">Chưa chọn cuộc trò chuyện.</div>
+          </div>
+          <form class="chat-input-bar" id="chat-form" style="display: none;">
+            <input type="text" class="form-control" id="chat-input" placeholder="Nhập tin nhắn..." required autocomplete="off" />
+            <button type="submit" class="btn btn-primary">Gửi</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/utils.js"></script>
+  <script src="/js/layout.js"></script>
+  <script src="/js/pages/messages.js"></script>
+</body>
+</html>

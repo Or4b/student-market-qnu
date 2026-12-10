@@ -1,0 +1,878 @@
+{
+  "evaluatedAt": "2026-12-09T02:00:37.249Z",
+  "dataset": {
+    "totalSamples": 400,
+    "trainSamples": 320,
+    "testSamples": 80,
+    "unseenBenchmarkSamples": 30,
+    "categoriesCount": 10,
+    "vocabularySize": 5526
+  },
+  "classification": {
+    "algorithm": "TF-IDF (Unigram + Bigram) + Multinomial Naive Bayes (Laplace α=0.5)",
+    "accuracy": 100,
+    "top3Accuracy": 100,
+    "macroPrecision": 100,
+    "macroRecall": 100,
+    "macroF1": 100,
+    "unseenAccuracy": 96.67,
+    "unseenTop3Accuracy": 100,
+    "categories": [
+      "Balo và túi xách",
+      "Bàn ghế, giường và kệ",
+      "Các sản phẩm khác",
+      "Giáo trình và sách tham khảo",
+      "Quạt, đèn và thiết bị điện",
+      "Sách ngoại ngữ",
+      "Thiết bị điện tử",
+      "Đồ dùng học tập",
+      "Đồ dùng nhà bếp",
+      "Đồ dùng sinh hoạt cá nhân"
+    ],
+    "confusionMatrix": [
+      [
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8
+      ]
+    ],
+    "unseenConfusionMatrix": [
+      [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2
+      ]
+    ],
+    "perCategoryMetrics": [
+      {
+        "category": "Balo và túi xách",
+        "support": 8,
+        "precision": 100,
+        "recall": 100,
+        "f1": 100
+      },
+      {
+        "category": "Bàn ghế, giường và kệ",
+        "support": 8,
+        "precision": 100,
+        "recall": 100,
+        "f1": 100
+      },
+      {
+        "category": "Các sản phẩm khác",
+        "support": 8,
+        "precision": 100,
+        "recall": 100,
+        "f1": 100
+      },
+      {
+        "category": "Giáo trình và sách tham khảo",
+        "support": 8,
+        "precision": 100,
+        "recall": 100,
+        "f1": 100
+      },
+      {
+        "category": "Quạt, đèn và thiết bị điện",
+        "support": 8,
+        "precision": 100,
+        "recall": 100,
+        "f1": 100
+      },
+      {
+        "category": "Sách ngoại ngữ",
+        "support": 8,
+        "precision": 100,
+        "recall": 100,
+        "f1": 100
+      },
+      {
+        "category": "Thiết bị điện tử",
+        "support": 8,
+        "precision": 100,
+        "recall": 100,
+        "f1": 100
+      },
+      {
+        "category": "Đồ dùng học tập",
+        "support": 8,
+        "precision": 100,
+        "recall": 100,
+        "f1": 100
+      },
+      {
+        "category": "Đồ dùng nhà bếp",
+        "support": 8,
+        "precision": 100,
+        "recall": 100,
+        "f1": 100
+      },
+      {
+        "category": "Đồ dùng sinh hoạt cá nhân",
+        "support": 8,
+        "precision": 100,
+        "recall": 100,
+        "f1": 100
+      }
+    ]
+  },
+  "pricePrediction": {
+    "algorithm": "Weighted TF-IDF K-Nearest Neighbors (K=7) + Condition-Normalized Log-Price",
+    "maeVND": 29000,
+    "rmseVND": 59192,
+    "mapePercent": 15.66,
+    "r2Score": 0.8724,
+    "rangeHitRatePercent": 58.75,
+    "unseenMaeVND": 35167,
+    "unseenMapePercent": 23.97,
+    "samplePredictions": [
+      {
+        "title": "Pass Túi chống sốc laptop 14 inch lót lông mềm cho SV",
+        "category": "Balo và túi xách",
+        "condition": "worn",
+        "actual": 50000,
+        "predicted": 55000,
+        "minPrice": 50000,
+        "maxPrice": 65000
+      },
+      {
+        "title": "Balo thoi trang Han Quoc di hoc dai hoc",
+        "category": "Balo và túi xách",
+        "condition": "like_new",
+        "actual": 150000,
+        "predicted": 120000,
+        "minPrice": 105000,
+        "maxPrice": 140000
+      },
+      {
+        "title": "Cần nhượng Balo laptop 15.6 inch chống nước",
+        "category": "Balo và túi xách",
+        "condition": "worn",
+        "actual": 110000,
+        "predicted": 70000,
+        "minPrice": 60000,
+        "maxPrice": 80000
+      },
+      {
+        "title": "Balo thể thao Nike dung tích lớn đi tập gym",
+        "category": "Balo và túi xách",
+        "condition": "like_new",
+        "actual": 215000,
+        "predicted": 200000,
+        "minPrice": 170000,
+        "maxPrice": 230000
+      },
+      {
+        "title": "Balo thời trang Hàn Quốc đi học đại học",
+        "category": "Balo và túi xách",
+        "condition": "worn",
+        "actual": 75000,
+        "predicted": 75000,
+        "minPrice": 65000,
+        "maxPrice": 85000
+      },
+      {
+        "title": "Bán nhanh Vali kéo cabin size 20 inch nhựa ABS còn tốt",
+        "category": "Balo và túi xách",
+        "condition": "new",
+        "actual": 450000,
+        "predicted": 445000,
+        "minPrice": 375000,
+        "maxPrice": 510000
+      },
+      {
+        "title": "Cần nhượng Balo dây rút vải dù chống nước đi thể dục",
+        "category": "Balo và túi xách",
+        "condition": "new",
+        "actual": 65000,
+        "predicted": 75000,
+        "minPrice": 65000,
+        "maxPrice": 85000
+      },
+      {
+        "title": "Túi tote vải bố dày in chữ tối giản ở Quy Nhơn",
+        "category": "Balo và túi xách",
+        "condition": "used",
+        "actual": 50000,
+        "predicted": 50000,
+        "minPrice": 40000,
+        "maxPrice": 55000
+      },
+      {
+        "title": "Bán nhanh Bàn học chân sắt chữ K mặt gỗ MDF 1m2 ở Quy Nhơn",
+        "category": "Bàn ghế, giường và kệ",
+        "condition": "like_new",
+        "actual": 355000,
+        "predicted": 320000,
+        "minPrice": 270000,
+        "maxPrice": 365000
+      },
+      {
+        "title": "Pass Ghế tựa nhựa cao cấp ngồi học bài giá sinh viên",
+        "category": "Bàn ghế, giường và kệ",
+        "condition": "new",
+        "actual": 100000,
+        "predicted": 125000,
+        "minPrice": 105000,
+        "maxPrice": 145000
+      },
+      {
+        "title": "Bàn học gỗ gấp gọn sinh viên 60x40cm giao khu KTX",
+        "category": "Bàn ghế, giường và kệ",
+        "condition": "new",
+        "actual": 130000,
+        "predicted": 170000,
+        "minPrice": 145000,
+        "maxPrice": 195000
+      },
+      {
+        "title": "Pass Bàn học gỗ gấp gọn sinh",
+        "category": "Bàn ghế, giường và kệ",
+        "condition": "new",
+        "actual": 120000,
+        "predicted": 205000,
+        "minPrice": 175000,
+        "maxPrice": 235000
+      },
+      {
+        "title": "Tủ vải đựng quần áo khung thép 3 buồng",
+        "category": "Bàn ghế, giường và kệ",
+        "condition": "worn",
+        "actual": 95000,
+        "predicted": 110000,
+        "minPrice": 95000,
+        "maxPrice": 125000
+      },
+      {
+        "title": "Cần nhượng Kệ đa năng 3 tầng có bánh xe đẩy giá sinh viên",
+        "category": "Bàn ghế, giường và kệ",
+        "condition": "like_new",
+        "actual": 160000,
+        "predicted": 175000,
+        "minPrice": 150000,
+        "maxPrice": 200000
+      },
+      {
+        "title": "Can nhuong Ban hoc chan sat chu K mat go MDF 1m2 con tot",
+        "category": "Bàn ghế, giường và kệ",
+        "condition": "like_new",
+        "actual": 370000,
+        "predicted": 315000,
+        "minPrice": 265000,
+        "maxPrice": 360000
+      },
+      {
+        "title": "Pass Kệ dép inox 4 tầng để cửa phòng trọ giao khu KTX",
+        "category": "Bàn ghế, giường và kệ",
+        "condition": "new",
+        "actual": 110000,
+        "predicted": 145000,
+        "minPrice": 125000,
+        "maxPrice": 165000
+      },
+      {
+        "title": "Thanh lý Chậu cây sen đá và xương rồng mini để bàn học còn tốt",
+        "category": "Các sản phẩm khác",
+        "condition": "like_new",
+        "actual": 60000,
+        "predicted": 95000,
+        "minPrice": 80000,
+        "maxPrice": 110000
+      },
+      {
+        "title": "Thanh lý Xe đạp thể thao đi học trong khu đại học còn tốt",
+        "category": "Các sản phẩm khác",
+        "condition": "worn",
+        "actual": 580000,
+        "predicted": 410000,
+        "minPrice": 350000,
+        "maxPrice": 475000
+      },
+      {
+        "title": "Thanh ly Gay chup anh tripod bluetooth 3 chan gap gon giao khu KTX",
+        "category": "Các sản phẩm khác",
+        "condition": "used",
+        "actual": 85000,
+        "predicted": 105000,
+        "minPrice": 90000,
+        "maxPrice": 120000
+      },
+      {
+        "title": "Thanh lý Xe đạp thể thao đi học trong khu đại học còn tốt",
+        "category": "Các sản phẩm khác",
+        "condition": "like_new",
+        "actual": 1100000,
+        "predicted": 690000,
+        "minPrice": 585000,
+        "maxPrice": 790000
+      }
+    ],
+    "unseenDetails": [
+      {
+        "title": "Giáo trình Nhập môn Lập trình C++ bản mới",
+        "actualCategory": "Giáo trình và sách tham khảo",
+        "predictedCategory": "Giáo trình và sách tham khảo",
+        "confidence": 89,
+        "correct": true,
+        "actualPrice": 45000,
+        "predictedPrice": 55000,
+        "minPrice": 45000,
+        "maxPrice": 65000
+      },
+      {
+        "title": "Sách Kinh tế chính trị Mác Lênin QNU",
+        "actualCategory": "Giáo trình và sách tham khảo",
+        "predictedCategory": "Giáo trình và sách tham khảo",
+        "confidence": 98.8,
+        "correct": true,
+        "actualPrice": 35000,
+        "predictedPrice": 45000,
+        "minPrice": 35000,
+        "maxPrice": 50000
+      },
+      {
+        "title": "Tài liệu ôn thi môn Phân tích thiết kế hệ thống",
+        "actualCategory": "Giáo trình và sách tham khảo",
+        "predictedCategory": "Giáo trình và sách tham khảo",
+        "confidence": 97.7,
+        "correct": true,
+        "actualPrice": 40000,
+        "predictedPrice": 45000,
+        "minPrice": 40000,
+        "maxPrice": 50000
+      },
+      {
+        "title": "Sách luyện thi TOEIC 4 kỹ năng Economy",
+        "actualCategory": "Sách ngoại ngữ",
+        "predictedCategory": "Sách ngoại ngữ",
+        "confidence": 91.6,
+        "correct": true,
+        "actualPrice": 90000,
+        "predictedPrice": 70000,
+        "minPrice": 60000,
+        "maxPrice": 80000
+      },
+      {
+        "title": "Giáo trình tiếng Trung Boya sơ cấp 1",
+        "actualCategory": "Sách ngoại ngữ",
+        "predictedCategory": "Sách ngoại ngữ",
+        "confidence": 95.3,
+        "correct": true,
+        "actualPrice": 65000,
+        "predictedPrice": 55000,
+        "minPrice": 45000,
+        "maxPrice": 65000
+      },
+      {
+        "title": "Từ điển tiếng Nhật bỏ túi cho người mới học",
+        "actualCategory": "Sách ngoại ngữ",
+        "predictedCategory": "Sách ngoại ngữ",
+        "confidence": 62,
+        "correct": true,
+        "actualPrice": 55000,
+        "predictedPrice": 60000,
+        "minPrice": 50000,
+        "maxPrice": 70000
+      },
+      {
+        "title": "Bàn học gấp chân sắt mặt gỗ phòng trọ",
+        "actualCategory": "Bàn ghế, giường và kệ",
+        "predictedCategory": "Bàn ghế, giường và kệ",
+        "confidence": 96.7,
+        "correct": true,
+        "actualPrice": 85000,
+        "predictedPrice": 170000,
+        "minPrice": 145000,
+        "maxPrice": 200000
+      },
+      {
+        "title": "Kệ gỗ 3 tầng để sách vở và đồ cá nhân",
+        "actualCategory": "Bàn ghế, giường và kệ",
+        "predictedCategory": "Bàn ghế, giường và kệ",
+        "confidence": 81.8,
+        "correct": true,
+        "actualPrice": 150000,
+        "predictedPrice": 170000,
+        "minPrice": 145000,
+        "maxPrice": 195000
+      },
+      {
+        "title": "Ghế ngồi học bài lưng tựa êm ái",
+        "actualCategory": "Bàn ghế, giường và kệ",
+        "predictedCategory": "Bàn ghế, giường và kệ",
+        "confidence": 98.9,
+        "correct": true,
+        "actualPrice": 180000,
+        "predictedPrice": 120000,
+        "minPrice": 105000,
+        "maxPrice": 140000
+      },
+      {
+        "title": "Quạt điện mini để bàn học chạy cực êm",
+        "actualCategory": "Quạt, đèn và thiết bị điện",
+        "predictedCategory": "Quạt, đèn và thiết bị điện",
+        "confidence": 90.5,
+        "correct": true,
+        "actualPrice": 120000,
+        "predictedPrice": 180000,
+        "minPrice": 150000,
+        "maxPrice": 205000
+      },
+      {
+        "title": "Đèn học LED bảo vệ mắt ánh sáng vàng",
+        "actualCategory": "Quạt, đèn và thiết bị điện",
+        "predictedCategory": "Quạt, đèn và thiết bị điện",
+        "confidence": 99.8,
+        "correct": true,
+        "actualPrice": 70000,
+        "predictedPrice": 65000,
+        "minPrice": 55000,
+        "maxPrice": 75000
+      },
+      {
+        "title": "Ổ cắm điện 6 lỗ có dây dài 3 mét",
+        "actualCategory": "Quạt, đèn và thiết bị điện",
+        "predictedCategory": "Quạt, đèn và thiết bị điện",
+        "confidence": 97.1,
+        "correct": true,
+        "actualPrice": 85000,
+        "predictedPrice": 100000,
+        "minPrice": 85000,
+        "maxPrice": 115000
+      },
+      {
+        "title": "Nồi cơm điện Sharp 1 lít cho sinh viên",
+        "actualCategory": "Đồ dùng nhà bếp",
+        "predictedCategory": "Đồ dùng nhà bếp",
+        "confidence": 94.5,
+        "correct": true,
+        "actualPrice": 210000,
+        "predictedPrice": 170000,
+        "minPrice": 145000,
+        "maxPrice": 195000
+      },
+      {
+        "title": "Bình đun siêu tốc inox 1.5L đun nước pha mì",
+        "actualCategory": "Đồ dùng nhà bếp",
+        "predictedCategory": "Đồ dùng nhà bếp",
+        "confidence": 98.4,
+        "correct": true,
+        "actualPrice": 100000,
+        "predictedPrice": 115000,
+        "minPrice": 100000,
+        "maxPrice": 135000
+      },
+      {
+        "title": "Chảo chống dính chiên xào cho bếp từ mini",
+        "actualCategory": "Đồ dùng nhà bếp",
+        "predictedCategory": "Đồ dùng nhà bếp",
+        "confidence": 100,
+        "correct": true,
+        "actualPrice": 110000,
+        "predictedPrice": 195000,
+        "minPrice": 165000,
+        "maxPrice": 225000
+      },
+      {
+        "title": "Balo đi học đựng vừa laptop 15 inch",
+        "actualCategory": "Balo và túi xách",
+        "predictedCategory": "Balo và túi xách",
+        "confidence": 89.5,
+        "correct": true,
+        "actualPrice": 170000,
+        "predictedPrice": 125000,
+        "minPrice": 105000,
+        "maxPrice": 145000
+      },
+      {
+        "title": "Túi tote vải canvas đi học thêm gọn nhẹ",
+        "actualCategory": "Balo và túi xách",
+        "predictedCategory": "Balo và túi xách",
+        "confidence": 97.8,
+        "correct": true,
+        "actualPrice": 65000,
+        "predictedPrice": 80000,
+        "minPrice": 70000,
+        "maxPrice": 95000
+      },
+      {
+        "title": "Túi chống sốc MacBook 13 inch màu xám",
+        "actualCategory": "Balo và túi xách",
+        "predictedCategory": "Balo và túi xách",
+        "confidence": 90,
+        "correct": true,
+        "actualPrice": 95000,
+        "predictedPrice": 115000,
+        "minPrice": 100000,
+        "maxPrice": 130000
+      },
+      {
+        "title": "Máy tính bỏ túi Casio FX 580VN X thi đại học",
+        "actualCategory": "Đồ dùng học tập",
+        "predictedCategory": "Đồ dùng học tập",
+        "confidence": 98.5,
+        "correct": true,
+        "actualPrice": 410000,
+        "predictedPrice": 290000,
+        "minPrice": 245000,
+        "maxPrice": 335000
+      },
+      {
+        "title": "Lốc 10 cuốn tập vở kẻ ngang Campus B5",
+        "actualCategory": "Đồ dùng học tập",
+        "predictedCategory": "Đồ dùng học tập",
+        "confidence": 73.5,
+        "correct": true,
+        "actualPrice": 75000,
+        "predictedPrice": 55000,
+        "minPrice": 45000,
+        "maxPrice": 65000
+      },
+      {
+        "title": "Bút highlight và sổ tay ghi chú học bài",
+        "actualCategory": "Đồ dùng học tập",
+        "predictedCategory": "Đồ dùng học tập",
+        "confidence": 93,
+        "correct": true,
+        "actualPrice": 50000,
+        "predictedPrice": 60000,
+        "minPrice": 50000,
+        "maxPrice": 65000
+      },
+      {
+        "title": "Chuột bluetooth không dây êm tay cho laptop",
+        "actualCategory": "Thiết bị điện tử",
+        "predictedCategory": "Thiết bị điện tử",
+        "confidence": 88.6,
+        "correct": true,
+        "actualPrice": 220000,
+        "predictedPrice": 270000,
+        "minPrice": 230000,
+        "maxPrice": 310000
+      },
+      {
+        "title": "Tai nghe Bluetooth chụp tai nghe nhạc học online",
+        "actualCategory": "Thiết bị điện tử",
+        "predictedCategory": "Thiết bị điện tử",
+        "confidence": 98.9,
+        "correct": true,
+        "actualPrice": 390000,
+        "predictedPrice": 240000,
+        "minPrice": 205000,
+        "maxPrice": 280000
+      },
+      {
+        "title": "Bàn phím cơ không dây gõ code mượt",
+        "actualCategory": "Thiết bị điện tử",
+        "predictedCategory": "Thiết bị điện tử",
+        "confidence": 92.5,
+        "correct": true,
+        "actualPrice": 380000,
+        "predictedPrice": 335000,
+        "minPrice": 285000,
+        "maxPrice": 385000
+      },
+      {
+        "title": "Bình nước giữ nhiệt inox 500ml mang đi học",
+        "actualCategory": "Đồ dùng sinh hoạt cá nhân",
+        "predictedCategory": "Đồ dùng nhà bếp",
+        "confidence": 50.8,
+        "correct": false,
+        "actualPrice": 150000,
+        "predictedPrice": 150000,
+        "minPrice": 125000,
+        "maxPrice": 170000
+      },
+      {
+        "title": "Gương đứng soi toàn thân để góc phòng trọ",
+        "actualCategory": "Đồ dùng sinh hoạt cá nhân",
+        "predictedCategory": "Đồ dùng sinh hoạt cá nhân",
+        "confidence": 91.7,
+        "correct": true,
+        "actualPrice": 145000,
+        "predictedPrice": 135000,
+        "minPrice": 115000,
+        "maxPrice": 155000
+      },
+      {
+        "title": "Móc phơi đồ inox và giỏ đựng quần áo",
+        "actualCategory": "Đồ dùng sinh hoạt cá nhân",
+        "predictedCategory": "Đồ dùng sinh hoạt cá nhân",
+        "confidence": 98.5,
+        "correct": true,
+        "actualPrice": 65000,
+        "predictedPrice": 50000,
+        "minPrice": 45000,
+        "maxPrice": 60000
+      },
+      {
+        "title": "Đàn guitar gỗ tập chơi cho sinh viên",
+        "actualCategory": "Các sản phẩm khác",
+        "predictedCategory": "Các sản phẩm khác",
+        "confidence": 95.4,
+        "correct": true,
+        "actualPrice": 550000,
+        "predictedPrice": 490000,
+        "minPrice": 415000,
+        "maxPrice": 560000
+      },
+      {
+        "title": "Vợt cầu lông tập thể dục kèm bao vợt",
+        "actualCategory": "Các sản phẩm khác",
+        "predictedCategory": "Các sản phẩm khác",
+        "confidence": 96.7,
+        "correct": true,
+        "actualPrice": 340000,
+        "predictedPrice": 300000,
+        "minPrice": 255000,
+        "maxPrice": 345000
+      },
+      {
+        "title": "Mũ bảo hiểm 3/4 có kính đi xe máy",
+        "actualCategory": "Các sản phẩm khác",
+        "predictedCategory": "Các sản phẩm khác",
+        "confidence": 98.3,
+        "correct": true,
+        "actualPrice": 240000,
+        "predictedPrice": 250000,
+        "minPrice": 210000,
+        "maxPrice": 285000
+      }
+    ]
+  },
+  "recommendation": {
+    "algorithm": "Hybrid Content-Based Filtering (45% Category + 40% TF-IDF Cosine + 10% Price + 5% Condition)",
+    "precisionAt4Percent": 100,
+    "meanTop4SimilarityPercent": 61.9
+  }
+}

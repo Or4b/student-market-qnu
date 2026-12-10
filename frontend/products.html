@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Danh sách sản phẩm – Student Market</title>
+  <link rel="stylesheet" href="/css/style.css" />
+  <style>
+    .catalog-layout { display: grid; grid-template-columns: 280px 1fr; gap: 24px; align-items: start; }
+    .catalog-layout > aside.card { position: sticky; top: 92px; }
+    .pagination { display: flex; gap: 8px; justify-content: center; margin-top: 30px; flex-wrap: wrap; }
+    @media (max-width: 960px) {
+      .catalog-layout { grid-template-columns: 1fr; }
+      .catalog-layout > aside.card { position: static; }
+    }
+    @media (max-width: 768px) {
+      #catalog-products { grid-template-columns: repeat(2, 1fr) !important; }
+    }
+    @media (max-width: 480px) {
+      #catalog-products { grid-template-columns: 1fr !important; }
+    }
+  </style>
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main>
+    <div class="container">
+      <div class="section-header">
+        <h1 class="section-title">Khám phá sản phẩm</h1>
+        <div id="result-count" style="color: var(--text-muted); font-size: 0.92rem;"></div>
+      </div>
+
+      <div class="catalog-layout">
+        <aside class="card">
+          <div class="card-body">
+            <h3 style="margin-bottom: 14px; font-size: 1.05rem;">Bộ lọc tìm kiếm</h3>
+            <form id="filter-form">
+              <div class="form-group">
+                <label class="form-label">Từ khóa</label>
+                <input type="text" id="filter-search" class="form-control" placeholder="Tên sản phẩm..." />
+              </div>
+              <div class="form-group">
+                <label class="form-label">Danh mục</label>
+                <select id="filter-category" class="form-control">
+                  <option value="">Tất cả danh mục</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Hình thức giao dịch</label>
+                <select id="filter-type" class="form-control">
+                  <option value="">Tất cả</option>
+                  <option value="sell">Có bán</option>
+                  <option value="exchange">Có trao đổi</option>
+                  <option value="sell_only">Chỉ bán</option>
+                  <option value="exchange_only">Chỉ trao đổi</option>
+                  <option value="both">Vừa bán vừa trao đổi</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Tình trạng</label>
+                <select id="filter-condition" class="form-control">
+                  <option value="">Tất cả</option>
+                  <option value="new">Mới</option>
+                  <option value="like_new">Như mới</option>
+                  <option value="used">Đã qua sử dụng</option>
+                  <option value="worn">Có dấu hiệu hao mòn</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Khoảng giá (VNĐ)</label>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px;">
+                  <input type="number" id="filter-min" class="form-control" placeholder="Từ" min="0" />
+                  <input type="number" id="filter-max" class="form-control" placeholder="Đến" min="0" />
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Sắp xếp</label>
+                <select id="filter-sort" class="form-control">
+                  <option value="newest">Mới nhất</option>
+                  <option value="price_asc">Giá tăng dần</option>
+                  <option value="price_desc">Giá giảm dần</option>
+                  <option value="oldest">Cũ nhất</option>
+                </select>
+              </div>
+              <div style="display: flex; gap: 8px;">
+                <button type="submit" class="btn btn-primary" style="flex: 1;">Áp dụng</button>
+                <button type="button" id="reset-filter" class="btn btn-outline">Đặt lại</button>
+              </div>
+            </form>
+          </div>
+        </aside>
+
+        <div>
+          <div id="catalog-products" class="product-grid" style="grid-template-columns: repeat(3, 1fr);">
+            <div class="loading-box" style="grid-column: 1 / -1;"><div class="spinner"></div>Đang tải...</div>
+          </div>
+          <div id="catalog-pagination" class="pagination"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/utils.js"></script>
+  <script src="/js/layout.js"></script>
+  <script src="/js/pages/products.js"></script>
+</body>
+</html>

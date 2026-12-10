@@ -1,0 +1,3202 @@
+[
+  {
+    "id": 1,
+    "title": "Cần nhượng Giáo trình Cấu trúc dữ liệu",
+    "description": "Dùng ổn định, ngoại hình khoảng 80%, phù hợp sinh viên tiết kiệm. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Giáo trình và sách tham khảo",
+    "condition": "used",
+    "price": 45000
+  },
+  {
+    "id": 2,
+    "title": "Giáo trình Giải tích 1 và Giải tích 2 ĐHQG giá sinh viên",
+    "description": "Kèm tập đề cương ôn thi giữa kỳ và cuối kỳ đại cương. Ngoại hình cũ khoảng 65%, vẫn xài tốt cho nhu cầu cơ bản. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Giáo trình và sách tham khảo",
+    "condition": "worn",
+    "price": 35000
+  },
+  {
+    "id": 3,
+    "title": "Bán nhanh Giáo trình Đại số tuyến tính bản in chuẩn",
+    "description": "Sách đại cương toán cao cấp, giấy trắng rõ chữ. Mới 100% chưa bóc tem, mua dư đầu học kỳ nên nhượng lại. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Giáo trình và sách tham khảo",
+    "condition": "new",
+    "price": 55000
+  },
+  {
+    "id": 4,
+    "title": "Giáo trình Cơ sở dữ liệu và SQL giao khu KTX",
+    "description": "Phù hợp sinh viên CNTT năm 2, có bài tập thiết kế ERD. Vừa mua nhưng không có nhu cầu dùng tới, còn nguyên seal. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Giáo trình và sách tham khảo",
+    "condition": "new",
+    "price": 80000
+  },
+  {
+    "id": 5,
+    "title": "Giáo trình Kinh tế vi mô trường Kinh tế",
+    "description": "Sách bản in chính thức, không gạch xóa bằng bút bi. Dùng lâu nên hơi cũ bên ngoài, chức năng vẫn hoạt động bình thường. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Giáo trình và sách tham khảo",
+    "condition": "worn",
+    "price": 25000
+  },
+  {
+    "id": 6,
+    "title": "Thanh lý Giáo trình Kinh tế vĩ mô kèm sách bài tập giá sinh viên",
+    "description": "Combo 2 quyển lý thuyết và trắc nghiệm ôn thi. Mới 100% chưa bóc tem, mua dư đầu học kỳ nên nhượng lại. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Giáo trình và sách tham khảo",
+    "condition": "new",
+    "price": 80000
+  },
+  {
+    "id": 7,
+    "title": "Giáo trình Triết học Mác Lênin bộ mới",
+    "description": "Bản xuất bản mới nhất, đã bọc bìa nilon cẩn thận. Vừa mua nhưng không có nhu cầu dùng tới, còn nguyên seal. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Giáo trình và sách tham khảo",
+    "condition": "new",
+    "price": 45000
+  },
+  {
+    "id": 8,
+    "title": "Bán nhanh Giáo trình Tư tưởng Hồ Chí Minh đại cương giá sinh viên",
+    "description": "Sách sạch sẽ, tặng kèm sơ đồ tư duy ôn thi. Có vết trầy xước và hao mòn theo thời gian, để giá mềm cho sinh viên. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Giáo trình và sách tham khảo",
+    "condition": "worn",
+    "price": 20000
+  },
+  {
+    "id": 9,
+    "title": "Thanh lý Giáo trình Mạng máy tính và Truyền thông dữ liệu",
+    "description": "Sách chuyên ngành Công nghệ thông tin, đầy đủ chương. Ngoại hình cũ khoảng 65%, vẫn xài tốt cho nhu cầu cơ bản. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Giáo trình và sách tham khảo",
+    "condition": "worn",
+    "price": 35000
+  },
+  {
+    "id": 10,
+    "title": "Can nhuong Giao trinh Nguyen ly ke toan doanh nghiep cho SV",
+    "description": "Kèm mẫu sổ sách và đề thi thử các năm trước. Sử dụng ít, sạch sẽ như mới, đầy đủ phụ kiện đi kèm. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Giáo trình và sách tham khảo",
+    "condition": "like_new",
+    "price": 50000
+  },
+  {
+    "id": 11,
+    "title": "Thanh lý Sách tham khảo Lập trình hướng",
+    "description": "Vừa mua nhưng không có nhu cầu dùng tới, còn nguyên seal. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Giáo trình và sách tham khảo",
+    "condition": "new",
+    "price": 100000
+  },
+  {
+    "id": 12,
+    "title": "Cần nhượng Giáo trình Xác suất thống kê ứng dụng ở Quy Nhơn",
+    "description": "Có bảng tra phân phối chuẩn và bài giải mẫu. Ngoại hình cũ khoảng 65%, vẫn xài tốt cho nhu cầu cơ bản. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Giáo trình và sách tham khảo",
+    "condition": "worn",
+    "price": 25000
+  },
+  {
+    "id": 13,
+    "title": "Giáo trình Hệ điều hành Linux và Windows giá sinh viên",
+    "description": "Tài liệu học phần chuyên ngành kỹ thuật phần mềm. Có dấu hiệu dùng nhẹ nhưng vẫn chắc chắn và bền đẹp. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Giáo trình và sách tham khảo",
+    "condition": "used",
+    "price": 50000
+  },
+  {
+    "id": 14,
+    "title": "Sách tham khảo Marketing căn bản Philip Kotler cho SV",
+    "description": "Bản dịch tiếng Việt đầy đủ, giấy đẹp dễ đọc. Còn mới 95%, giữ gìn rất cẩn thận, gần như không trầy xước. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Giáo trình và sách tham khảo",
+    "condition": "like_new",
+    "price": 100000
+  },
+  {
+    "id": 15,
+    "title": "Pass Giáo trình Cấu trúc dữ liệu và Giải thuật cho SV",
+    "description": "Có ghi chú các dạng bài tập thi cuối kỳ, không rách trang. Sử dụng ít, sạch sẽ như mới, đầy đủ phụ kiện đi kèm. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Giáo trình và sách tham khảo",
+    "condition": "like_new",
+    "price": 60000
+  },
+  {
+    "id": 16,
+    "title": "Bán nhanh Giáo trình Giải tích 1 và Giải",
+    "description": "Có vết trầy xước và hao mòn theo thời gian, để giá mềm cho sinh viên. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Giáo trình và sách tham khảo",
+    "condition": "worn",
+    "price": 35000
+  },
+  {
+    "id": 17,
+    "title": "Pass Giáo trình Đại số tuyến tính bản in chuẩn giá sinh viên",
+    "description": "Sách đại cương toán cao cấp, giấy trắng rõ chữ. Có vết trầy xước và hao mòn theo thời gian, để giá mềm cho sinh viên. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Giáo trình và sách tham khảo",
+    "condition": "worn",
+    "price": 25000
+  },
+  {
+    "id": 18,
+    "title": "Thanh lý Giáo trình Cơ sở dữ liệu và SQL",
+    "description": "Phù hợp sinh viên CNTT năm 2, có bài tập thiết kế ERD. Vừa mua nhưng không có nhu cầu dùng tới, còn nguyên seal. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Giáo trình và sách tham khảo",
+    "condition": "new",
+    "price": 75000
+  },
+  {
+    "id": 19,
+    "title": "Thanh lý Giáo trình Kinh tế vi mô trường Kinh tế còn tốt",
+    "description": "Sách bản in chính thức, không gạch xóa bằng bút bi. Vừa mua nhưng không có nhu cầu dùng tới, còn nguyên seal. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Giáo trình và sách tham khảo",
+    "condition": "new",
+    "price": 70000
+  },
+  {
+    "id": 20,
+    "title": "Pass Giáo trình Kinh tế vĩ mô kèm",
+    "description": "Mới 100% chưa bóc tem, mua dư đầu học kỳ nên nhượng lại. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Giáo trình và sách tham khảo",
+    "condition": "new",
+    "price": 75000
+  },
+  {
+    "id": 21,
+    "title": "Dư dùng bán Giáo trình Triết học Mác Lênin bộ mới giao khu KTX",
+    "description": "Bản xuất bản mới nhất, đã bọc bìa nilon cẩn thận. Hàng mới nguyên hộp, chưa qua sử dụng lần nào. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Giáo trình và sách tham khảo",
+    "condition": "new",
+    "price": 40000
+  },
+  {
+    "id": 22,
+    "title": "Bán nhanh Giáo trình Tư tưởng Hồ Chí Minh đại cương giá sinh viên",
+    "description": "Sách sạch sẽ, tặng kèm sơ đồ tư duy ôn thi. Mới 100% chưa bóc tem, mua dư đầu học kỳ nên nhượng lại. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Giáo trình và sách tham khảo",
+    "condition": "new",
+    "price": 40000
+  },
+  {
+    "id": 23,
+    "title": "Cần nhượng Giáo trình Mạng máy tính và Truyền thông dữ liệu",
+    "description": "Sách chuyên ngành Công nghệ thông tin, đầy đủ chương. Vừa mua nhưng không có nhu cầu dùng tới, còn nguyên seal. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Giáo trình và sách tham khảo",
+    "condition": "new",
+    "price": 75000
+  },
+  {
+    "id": 24,
+    "title": "Thanh lý Giáo trình Nguyên lý kế toán doanh nghiệp",
+    "description": "Kèm mẫu sổ sách và đề thi thử các năm trước. Vừa mua nhưng không có nhu cầu dùng tới, còn nguyên seal. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Giáo trình và sách tham khảo",
+    "condition": "new",
+    "price": 60000
+  },
+  {
+    "id": 25,
+    "title": "Sách tham khảo Lập trình hướng đối tượng Java giá sinh viên",
+    "description": "Giải thích dễ hiểu, nhiều ví dụ code thực hành. Hàng mới nguyên hộp, chưa qua sử dụng lần nào. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Giáo trình và sách tham khảo",
+    "condition": "new",
+    "price": 90000
+  },
+  {
+    "id": 26,
+    "title": "Dư dùng bán Giáo trình Xác suất thống kê ứng dụng",
+    "description": "Có bảng tra phân phối chuẩn và bài giải mẫu. Sử dụng ít, sạch sẽ như mới, đầy đủ phụ kiện đi kèm. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Giáo trình và sách tham khảo",
+    "condition": "like_new",
+    "price": 50000
+  },
+  {
+    "id": 27,
+    "title": "Cần nhượng Giáo trình Hệ điều hành Linux và Windows giá sinh viên",
+    "description": "Tài liệu học phần chuyên ngành kỹ thuật phần mềm. Ngoại hình cũ khoảng 65%, vẫn xài tốt cho nhu cầu cơ bản. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Giáo trình và sách tham khảo",
+    "condition": "worn",
+    "price": 35000
+  },
+  {
+    "id": 28,
+    "title": "Pass Sách tham khảo Marketing căn bản Philip Kotler giao khu KTX",
+    "description": "Bản dịch tiếng Việt đầy đủ, giấy đẹp dễ đọc. Dùng lâu nên hơi cũ bên ngoài, chức năng vẫn hoạt động bình thường. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Giáo trình và sách tham khảo",
+    "condition": "worn",
+    "price": 45000
+  },
+  {
+    "id": 29,
+    "title": "Bán nhanh Giáo trình Cấu trúc dữ liệu và Giải thuật còn tốt",
+    "description": "Có ghi chú các dạng bài tập thi cuối kỳ, không rách trang. Ngoại hình cũ khoảng 65%, vẫn xài tốt cho nhu cầu cơ bản. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Giáo trình và sách tham khảo",
+    "condition": "worn",
+    "price": 30000
+  },
+  {
+    "id": 30,
+    "title": "Pass Giáo trình Giải tích 1 và Giải tích 2 ĐHQG giao khu KTX",
+    "description": "Kèm tập đề cương ôn thi giữa kỳ và cuối kỳ đại cương. Ngoại hình cũ khoảng 65%, vẫn xài tốt cho nhu cầu cơ bản. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Giáo trình và sách tham khảo",
+    "condition": "worn",
+    "price": 30000
+  },
+  {
+    "id": 31,
+    "title": "Cần nhượng Giáo trình Đại số tuyến tính",
+    "description": "Dùng ổn định, ngoại hình khoảng 80%, phù hợp sinh viên tiết kiệm. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Giáo trình và sách tham khảo",
+    "condition": "used",
+    "price": 40000
+  },
+  {
+    "id": 32,
+    "title": "Dư dùng bán Giáo trình Cơ sở dữ liệu và SQL giao khu KTX",
+    "description": "Phù hợp sinh viên CNTT năm 2, có bài tập thiết kế ERD. Dùng lâu nên hơi cũ bên ngoài, chức năng vẫn hoạt động bình thường. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Giáo trình và sách tham khảo",
+    "condition": "worn",
+    "price": 30000
+  },
+  {
+    "id": 33,
+    "title": "Giáo trình Kinh tế vi mô trường Kinh tế",
+    "description": "Sách bản in chính thức, không gạch xóa bằng bút bi. Vừa mua nhưng không có nhu cầu dùng tới, còn nguyên seal. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Giáo trình và sách tham khảo",
+    "condition": "new",
+    "price": 65000
+  },
+  {
+    "id": 34,
+    "title": "Cần nhượng Giáo trình Kinh tế vĩ mô kèm sách bài tập giao khu KTX",
+    "description": "Combo 2 quyển lý thuyết và trắc nghiệm ôn thi. Dùng ổn định, ngoại hình khoảng 80%, phù hợp sinh viên tiết kiệm. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Giáo trình và sách tham khảo",
+    "condition": "used",
+    "price": 45000
+  },
+  {
+    "id": 35,
+    "title": "Cần nhượng Giáo trình Triết học Mác Lênin bộ mới còn tốt",
+    "description": "Bản xuất bản mới nhất, đã bọc bìa nilon cẩn thận. Có dấu hiệu dùng nhẹ nhưng vẫn chắc chắn và bền đẹp. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Giáo trình và sách tham khảo",
+    "condition": "used",
+    "price": 25000
+  },
+  {
+    "id": 36,
+    "title": "Cần nhượng Giáo trình Tư tưởng Hồ Chí Minh đại cương còn tốt",
+    "description": "Sách sạch sẽ, tặng kèm sơ đồ tư duy ôn thi. Đã qua sử dụng 1 học kỳ, còn dùng rất tốt, không lỗi vặt. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Giáo trình và sách tham khảo",
+    "condition": "used",
+    "price": 25000
+  },
+  {
+    "id": 37,
+    "title": "Cần nhượng Giáo trình Mạng máy tính và Truyền thông dữ liệu",
+    "description": "Sách chuyên ngành Công nghệ thông tin, đầy đủ chương. Ngoại hình cũ khoảng 65%, vẫn xài tốt cho nhu cầu cơ bản. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Giáo trình và sách tham khảo",
+    "condition": "worn",
+    "price": 40000
+  },
+  {
+    "id": 38,
+    "title": "Dư dùng bán Giáo trình Nguyên lý kế toán doanh nghiệp giá sinh viên",
+    "description": "Kèm mẫu sổ sách và đề thi thử các năm trước. Dùng lâu nên hơi cũ bên ngoài, chức năng vẫn hoạt động bình thường. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Giáo trình và sách tham khảo",
+    "condition": "worn",
+    "price": 30000
+  },
+  {
+    "id": 39,
+    "title": "Pass Sách tham khảo Lập trình hướng đối tượng Java",
+    "description": "Giải thích dễ hiểu, nhiều ví dụ code thực hành. Có dấu hiệu dùng nhẹ nhưng vẫn chắc chắn và bền đẹp. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Giáo trình và sách tham khảo",
+    "condition": "used",
+    "price": 65000
+  },
+  {
+    "id": 40,
+    "title": "Giáo trình Xác suất thống kê ứng dụng giao khu KTX",
+    "description": "Có bảng tra phân phối chuẩn và bài giải mẫu. Mới 100% chưa bóc tem, mua dư đầu học kỳ nên nhượng lại. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Giáo trình và sách tham khảo",
+    "condition": "new",
+    "price": 60000
+  },
+  {
+    "id": 41,
+    "title": "Dư dùng bán Combo sách ETS TOEIC 2024 Listening và Reading",
+    "description": "In rõ nét, chưa khoanh đáp án, kèm link file nghe audio. Mới 100% chưa bóc tem, mua dư đầu học kỳ nên nhượng lại. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Sách ngoại ngữ",
+    "condition": "new",
+    "price": 115000
+  },
+  {
+    "id": 42,
+    "title": "Bán nhanh Bộ sách IELTS Cambridge 15 16 17 18 giao khu KTX",
+    "description": "Trọn bộ 4 quyển luyện đề IELTS chuẩn, tặng đáp án chi tiết. Ngoại hình cũ khoảng 65%, vẫn xài tốt cho nhu cầu cơ bản. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Sách ngoại ngữ",
+    "condition": "worn",
+    "price": 55000
+  },
+  {
+    "id": 43,
+    "title": "Giáo trình tiếng Nhật Minna no Nihongo Sơ cấp 1 ở Quy Nhơn",
+    "description": "Kèm quyển bản dịch và giải thích ngữ pháp tiếng Việt. Còn mới 95%, giữ gìn rất cẩn thận, gần như không trầy xước. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Sách ngoại ngữ",
+    "condition": "like_new",
+    "price": 70000
+  },
+  {
+    "id": 44,
+    "title": "Bán nhanh Sách luyện thi IELTS Writing Task 1 và Task 2 còn tốt",
+    "description": "Tổng hợp bài mẫu band 7.5 và từ vựng học thuật. Sử dụng ít, sạch sẽ như mới, đầy đủ phụ kiện đi kèm. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Sách ngoại ngữ",
+    "condition": "like_new",
+    "price": 70000
+  },
+  {
+    "id": 45,
+    "title": "Pass Giáo trình Hán ngữ 6 quyển tập 1 và 2",
+    "description": "Phù hợp người mới bắt đầu học tiếng Trung HSK1 HSK2. Ngoại hình cũ khoảng 65%, vẫn xài tốt cho nhu cầu cơ bản. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Sách ngoại ngữ",
+    "condition": "worn",
+    "price": 40000
+  },
+  {
+    "id": 46,
+    "title": "Pass Sách Hackers TOEIC Reading và Listening",
+    "description": "Sách luyện mục tiêu 750+ TOEIC, trình bày khoa học. Hàng mới nguyên hộp, chưa qua sử dụng lần nào. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Sách ngoại ngữ",
+    "condition": "new",
+    "price": 120000
+  },
+  {
+    "id": 47,
+    "title": "Thanh lý Giáo trình tiếng Hàn tổng hợp sơ cấp 1 cho SV",
+    "description": "Kèm sách bài tập và bảng chữ cái Hangul. Còn mới 95%, giữ gìn rất cẩn thận, gần như không trầy xước. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Sách ngoại ngữ",
+    "condition": "like_new",
+    "price": 75000
+  },
+  {
+    "id": 48,
+    "title": "Thanh lý Sách ngữ pháp tiếng Anh Mai Lan Hương còn tốt",
+    "description": "Giải thích ngữ pháp cơ bản kèm bài tập tự luyện. Mới dùng vài tuần, ngoại hình như mới, hoạt động hoàn hảo. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Sách ngoại ngữ",
+    "condition": "like_new",
+    "price": 50000
+  },
+  {
+    "id": 49,
+    "title": "Sách 600 từ vựng thiết yếu cho kỳ thi TOEIC cho SV",
+    "description": "Có phiên âm quốc tế và ví dụ câu thực tế. Ngoại hình cũ khoảng 65%, vẫn xài tốt cho nhu cầu cơ bản. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Sách ngoại ngữ",
+    "condition": "worn",
+    "price": 25000
+  },
+  {
+    "id": 50,
+    "title": "Sách luyện nghe IELTS Listening Tactics",
+    "description": "Chia theo chủ đề, phù hợp luyện thi chứng chỉ tiếng Anh. Ngoại hình cũ khoảng 65%, vẫn xài tốt cho nhu cầu cơ bản. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Sách ngoại ngữ",
+    "condition": "worn",
+    "price": 35000
+  },
+  {
+    "id": 51,
+    "title": "Pass Từ điển Anh Việt bỏ túi cho sinh viên giao khu KTX",
+    "description": "Hơn 50.000 mục từ, tiện mang lên giảng đường. Dùng ổn định, ngoại hình khoảng 80%, phù hợp sinh viên tiết kiệm. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Sách ngoại ngữ",
+    "condition": "used",
+    "price": 40000
+  },
+  {
+    "id": 52,
+    "title": "Bán nhanh Sách luyện đề JLPT N4 N5 tiếng Nhật",
+    "description": "Gồm đề đọc hiểu, Kanji và ngữ pháp sát đề thật. Hàng mới nguyên hộp, chưa qua sử dụng lần nào. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Sách ngoại ngữ",
+    "condition": "new",
+    "price": 70000
+  },
+  {
+    "id": 53,
+    "title": "Bán nhanh Combo sách ETS TOEIC 2024 Listening và Reading cho SV",
+    "description": "In rõ nét, chưa khoanh đáp án, kèm link file nghe audio. Mới dùng vài tuần, ngoại hình như mới, hoạt động hoàn hảo. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Sách ngoại ngữ",
+    "condition": "like_new",
+    "price": 80000
+  },
+  {
+    "id": 54,
+    "title": "Thanh lý Bộ sách IELTS Cambridge 15 16 17 18",
+    "description": "Trọn bộ 4 quyển luyện đề IELTS chuẩn, tặng đáp án chi tiết. Vừa mua nhưng không có nhu cầu dùng tới, còn nguyên seal. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Sách ngoại ngữ",
+    "condition": "new",
+    "price": 130000
+  },
+  {
+    "id": 55,
+    "title": "Giáo trình tiếng Nhật Minna no Nihongo Sơ cấp 1 giá sinh viên",
+    "description": "Kèm quyển bản dịch và giải thích ngữ pháp tiếng Việt. Dùng lâu nên hơi cũ bên ngoài, chức năng vẫn hoạt động bình thường. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Sách ngoại ngữ",
+    "condition": "worn",
+    "price": 40000
+  },
+  {
+    "id": 56,
+    "title": "Bán nhanh Sách luyện thi IELTS Writing Task 1",
+    "description": "Vừa mua nhưng không có nhu cầu dùng tới, còn nguyên seal. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Sách ngoại ngữ",
+    "condition": "new",
+    "price": 85000
+  },
+  {
+    "id": 57,
+    "title": "Giáo trình Hán ngữ 6 quyển tập 1 và 2 còn tốt",
+    "description": "Phù hợp người mới bắt đầu học tiếng Trung HSK1 HSK2. Có dấu hiệu dùng nhẹ nhưng vẫn chắc chắn và bền đẹp. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Sách ngoại ngữ",
+    "condition": "used",
+    "price": 55000
+  },
+  {
+    "id": 58,
+    "title": "Pass Sách Hackers TOEIC Reading và Listening giá sinh viên",
+    "description": "Sách luyện mục tiêu 750+ TOEIC, trình bày khoa học. Mới 100% chưa bóc tem, mua dư đầu học kỳ nên nhượng lại. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Sách ngoại ngữ",
+    "condition": "new",
+    "price": 120000
+  },
+  {
+    "id": 59,
+    "title": "Cần nhượng Giáo trình tiếng Hàn tổng hợp sơ cấp 1 còn tốt",
+    "description": "Kèm sách bài tập và bảng chữ cái Hangul. Còn mới 95%, giữ gìn rất cẩn thận, gần như không trầy xước. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Sách ngoại ngữ",
+    "condition": "like_new",
+    "price": 65000
+  },
+  {
+    "id": 60,
+    "title": "Sách ngữ pháp tiếng Anh Mai Lan Hương ở Quy Nhơn",
+    "description": "Giải thích ngữ pháp cơ bản kèm bài tập tự luyện. Có vết trầy xước và hao mòn theo thời gian, để giá mềm cho sinh viên. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Sách ngoại ngữ",
+    "condition": "worn",
+    "price": 25000
+  },
+  {
+    "id": 61,
+    "title": "Sách 600 từ vựng thiết yếu cho kỳ thi TOEIC cho SV",
+    "description": "Có phiên âm quốc tế và ví dụ câu thực tế. Sử dụng ít, sạch sẽ như mới, đầy đủ phụ kiện đi kèm. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Sách ngoại ngữ",
+    "condition": "like_new",
+    "price": 50000
+  },
+  {
+    "id": 62,
+    "title": "Pass Sách luyện nghe IELTS Listening Tactics còn tốt",
+    "description": "Chia theo chủ đề, phù hợp luyện thi chứng chỉ tiếng Anh. Còn mới 95%, giữ gìn rất cẩn thận, gần như không trầy xước. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Sách ngoại ngữ",
+    "condition": "like_new",
+    "price": 70000
+  },
+  {
+    "id": 63,
+    "title": "Bán nhanh Từ điển Anh Việt bỏ túi",
+    "description": "Có vết trầy xước và hao mòn theo thời gian, để giá mềm cho sinh viên. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Sách ngoại ngữ",
+    "condition": "worn",
+    "price": 25000
+  },
+  {
+    "id": 64,
+    "title": "Cần nhượng Sách luyện đề JLPT N4 N5 tiếng Nhật",
+    "description": "Gồm đề đọc hiểu, Kanji và ngữ pháp sát đề thật. Dùng ổn định, ngoại hình khoảng 80%, phù hợp sinh viên tiết kiệm. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Sách ngoại ngữ",
+    "condition": "used",
+    "price": 50000
+  },
+  {
+    "id": 65,
+    "title": "Dư dùng bán Combo sách ETS TOEIC 2024 Listening và Reading giao khu KTX",
+    "description": "In rõ nét, chưa khoanh đáp án, kèm link file nghe audio. Có vết trầy xước và hao mòn theo thời gian, để giá mềm cho sinh viên. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Sách ngoại ngữ",
+    "condition": "worn",
+    "price": 50000
+  },
+  {
+    "id": 66,
+    "title": "Dư dùng bán Bộ sách IELTS Cambridge 15 16 17 18 ở Quy Nhơn",
+    "description": "Trọn bộ 4 quyển luyện đề IELTS chuẩn, tặng đáp án chi tiết. Mới dùng vài tuần, ngoại hình như mới, hoạt động hoàn hảo. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Sách ngoại ngữ",
+    "condition": "like_new",
+    "price": 110000
+  },
+  {
+    "id": 67,
+    "title": "Giáo trình tiếng Nhật Minna no Nihongo Sơ cấp 1",
+    "description": "Kèm quyển bản dịch và giải thích ngữ pháp tiếng Việt. Vừa mua nhưng không có nhu cầu dùng tới, còn nguyên seal. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Sách ngoại ngữ",
+    "condition": "new",
+    "price": 90000
+  },
+  {
+    "id": 68,
+    "title": "Thanh lý Sách luyện thi IELTS Writing Task 1 và Task 2",
+    "description": "Tổng hợp bài mẫu band 7.5 và từ vựng học thuật. Đã qua sử dụng 1 học kỳ, còn dùng rất tốt, không lỗi vặt. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Sách ngoại ngữ",
+    "condition": "used",
+    "price": 55000
+  },
+  {
+    "id": 69,
+    "title": "Thanh lý Giáo trình Hán ngữ 6 quyển tập 1 và 2 giá sinh viên",
+    "description": "Phù hợp người mới bắt đầu học tiếng Trung HSK1 HSK2. Đã qua sử dụng 1 học kỳ, còn dùng rất tốt, không lỗi vặt. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Sách ngoại ngữ",
+    "condition": "used",
+    "price": 65000
+  },
+  {
+    "id": 70,
+    "title": "Sách Hackers TOEIC Reading và Listening giao khu KTX",
+    "description": "Sách luyện mục tiêu 750+ TOEIC, trình bày khoa học. Vừa mua nhưng không có nhu cầu dùng tới, còn nguyên seal. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Sách ngoại ngữ",
+    "condition": "new",
+    "price": 135000
+  },
+  {
+    "id": 71,
+    "title": "Giáo trình tiếng Hàn tổng hợp sơ cấp 1",
+    "description": "Kèm sách bài tập và bảng chữ cái Hangul. Còn mới 95%, giữ gìn rất cẩn thận, gần như không trầy xước. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Sách ngoại ngữ",
+    "condition": "like_new",
+    "price": 60000
+  },
+  {
+    "id": 72,
+    "title": "Pass Sách ngữ pháp tiếng Anh Mai Lan Hương giao khu KTX",
+    "description": "Giải thích ngữ pháp cơ bản kèm bài tập tự luyện. Mới dùng vài tuần, ngoại hình như mới, hoạt động hoàn hảo. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Sách ngoại ngữ",
+    "condition": "like_new",
+    "price": 55000
+  },
+  {
+    "id": 73,
+    "title": "Sách 600 từ vựng thiết yếu cho kỳ thi TOEIC",
+    "description": "Có phiên âm quốc tế và ví dụ câu thực tế. Đã qua sử dụng 1 học kỳ, còn dùng rất tốt, không lỗi vặt. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Sách ngoại ngữ",
+    "condition": "used",
+    "price": 35000
+  },
+  {
+    "id": 74,
+    "title": "Pass Sách luyện nghe IELTS Listening Tactics giao khu KTX",
+    "description": "Chia theo chủ đề, phù hợp luyện thi chứng chỉ tiếng Anh. Dùng ổn định, ngoại hình khoảng 80%, phù hợp sinh viên tiết kiệm. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Sách ngoại ngữ",
+    "condition": "used",
+    "price": 50000
+  },
+  {
+    "id": 75,
+    "title": "Pass Từ điển Anh Việt bỏ túi cho sinh viên",
+    "description": "Hơn 50.000 mục từ, tiện mang lên giảng đường. Mới dùng vài tuần, ngoại hình như mới, hoạt động hoàn hảo. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Sách ngoại ngữ",
+    "condition": "like_new",
+    "price": 55000
+  },
+  {
+    "id": 76,
+    "title": "Sách luyện đề JLPT N4 N5 tiếng Nhật còn tốt",
+    "description": "Gồm đề đọc hiểu, Kanji và ngữ pháp sát đề thật. Có vết trầy xước và hao mòn theo thời gian, để giá mềm cho sinh viên. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Sách ngoại ngữ",
+    "condition": "worn",
+    "price": 30000
+  },
+  {
+    "id": 77,
+    "title": "Can nhuong Combo sach ETS TOEIC 2024 Listening va Reading cho SV",
+    "description": "In rõ nét, chưa khoanh đáp án, kèm link file nghe audio. Hàng mới nguyên hộp, chưa qua sử dụng lần nào. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Sách ngoại ngữ",
+    "condition": "new",
+    "price": 115000
+  },
+  {
+    "id": 78,
+    "title": "Bộ sách IELTS Cambridge 15 16",
+    "description": "Hàng mới nguyên hộp, chưa qua sử dụng lần nào. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Sách ngoại ngữ",
+    "condition": "new",
+    "price": 115000
+  },
+  {
+    "id": 79,
+    "title": "Giáo trình tiếng Nhật Minna no Nihongo Sơ cấp 1 còn tốt",
+    "description": "Kèm quyển bản dịch và giải thích ngữ pháp tiếng Việt. Có vết trầy xước và hao mòn theo thời gian, để giá mềm cho sinh viên. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Sách ngoại ngữ",
+    "condition": "worn",
+    "price": 35000
+  },
+  {
+    "id": 80,
+    "title": "Thanh lý Sách luyện thi IELTS Writing Task 1 và Task 2 ở Quy Nhơn",
+    "description": "Tổng hợp bài mẫu band 7.5 và từ vựng học thuật. Mới 100% chưa bóc tem, mua dư đầu học kỳ nên nhượng lại. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Sách ngoại ngữ",
+    "condition": "new",
+    "price": 95000
+  },
+  {
+    "id": 81,
+    "title": "Thanh lý Bàn học gỗ gấp gọn sinh viên 60x40cm",
+    "description": "Mặt bàn phủ melamine chống nước, chân thép gấp gọn tiện lợi. Đã qua sử dụng 1 học kỳ, còn dùng rất tốt, không lỗi vặt. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Bàn ghế, giường và kệ",
+    "condition": "used",
+    "price": 80000
+  },
+  {
+    "id": 82,
+    "title": "Cần nhượng Kệ sách gỗ 4 tầng lắp ghép phòng trọ còn tốt",
+    "description": "Cao 1m2, chịu lực tốt đựng nhiều giáo trình, dễ tháo lắp. Mới 100% chưa bóc tem, mua dư đầu học kỳ nên nhượng lại. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Bàn ghế, giường và kệ",
+    "condition": "new",
+    "price": 240000
+  },
+  {
+    "id": 83,
+    "title": "Thanh lý Ghế xoay văn phòng lưng lưới thoáng khí giá sinh viên",
+    "description": "Nâng hạ thủy lực êm ái, bánh xe di chuyển nhẹ nhàng. Hàng mới nguyên hộp, chưa qua sử dụng lần nào. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Bàn ghế, giường và kệ",
+    "condition": "new",
+    "price": 480000
+  },
+  {
+    "id": 84,
+    "title": "Can nhuong Ban hoc chan sat chu K mat go MDF 1m2 con tot",
+    "description": "Rộng rãi để laptop và màn hình rời, khung sắt sơn tĩnh điện. Sử dụng ít, sạch sẽ như mới, đầy đủ phụ kiện đi kèm. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Bàn ghế, giường và kệ",
+    "condition": "like_new",
+    "price": 370000
+  },
+  {
+    "id": 85,
+    "title": "Pass Ghế tựa nhựa cao cấp ngồi học bài ở Quy Nhơn",
+    "description": "Nhựa PP dày dặn, tựa lưng thoải mái cho phòng trọ. Vừa mua nhưng không có nhu cầu dùng tới, còn nguyên seal. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Bàn ghế, giường và kệ",
+    "condition": "new",
+    "price": 95000
+  },
+  {
+    "id": 86,
+    "title": "Ke dep inox 4 tang de cua phong tro gia sinh vien",
+    "description": "Nhỏ gọn, chống gỉ sét, chứa được 12 đôi giày dép. Ngoại hình cũ khoảng 65%, vẫn xài tốt cho nhu cầu cơ bản. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Bàn ghế, giường và kệ",
+    "condition": "worn",
+    "price": 60000
+  },
+  {
+    "id": 87,
+    "title": "Pass Giường xếp gấp gọn khung thép",
+    "description": "Dùng ổn định, ngoại hình khoảng 80%, phù hợp sinh viên tiết kiệm. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Bàn ghế, giường và kệ",
+    "condition": "used",
+    "price": 325000
+  },
+  {
+    "id": 88,
+    "title": "Tủ vải đựng quần áo khung thép 3 buồng",
+    "description": "Khớp nối chắc chắn, vải không dệt chống bụi ẩm. Dùng lâu nên hơi cũ bên ngoài, chức năng vẫn hoạt động bình thường. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Bàn ghế, giường và kệ",
+    "condition": "worn",
+    "price": 95000
+  },
+  {
+    "id": 89,
+    "title": "Thanh lý Kệ đa năng 3 tầng có bánh xe đẩy giao khu KTX",
+    "description": "Đựng sách vở, mỹ phẩm hoặc đồ bếp rất gọn gàng. Có vết trầy xước và hao mòn theo thời gian, để giá mềm cho sinh viên. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Bàn ghế, giường và kệ",
+    "condition": "worn",
+    "price": 75000
+  },
+  {
+    "id": 90,
+    "title": "Bàn trà ngồi bệt kiểu Nhật gỗ thông giao khu KTX",
+    "description": "Gỗ tự nhiên đã bào nhẵn, chắc chắn không rung lắc. Có vết trầy xước và hao mòn theo thời gian, để giá mềm cho sinh viên. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Bàn ghế, giường và kệ",
+    "condition": "worn",
+    "price": 80000
+  },
+  {
+    "id": 91,
+    "title": "Cần nhượng Ghế đôn inox tròn sinh viên ở Quy Nhơn",
+    "description": "Chân inox chắc chắn, dễ xếp chồng gọn gàng. Còn mới 95%, giữ gìn rất cẩn thận, gần như không trầy xước. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Bàn ghế, giường và kệ",
+    "condition": "like_new",
+    "price": 65000
+  },
+  {
+    "id": 92,
+    "title": "Dư dùng bán Kệ để màn hình máy tính kèm hộc kéo còn tốt",
+    "description": "Nâng tầm mắt chống mỏi cổ, có ngăn để bàn phím bên dưới. Có dấu hiệu dùng nhẹ nhưng vẫn chắc chắn và bền đẹp. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Bàn ghế, giường và kệ",
+    "condition": "used",
+    "price": 100000
+  },
+  {
+    "id": 93,
+    "title": "Bàn học gỗ gấp gọn sinh viên 60x40cm giao khu KTX",
+    "description": "Mặt bàn phủ melamine chống nước, chân thép gấp gọn tiện lợi. Vừa mua nhưng không có nhu cầu dùng tới, còn nguyên seal. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Bàn ghế, giường và kệ",
+    "condition": "new",
+    "price": 130000
+  },
+  {
+    "id": 94,
+    "title": "Pass Ke sach go 4 tang lap ghep phong tro con tot",
+    "description": "Cao 1m2, chịu lực tốt đựng nhiều giáo trình, dễ tháo lắp. Vừa mua nhưng không có nhu cầu dùng tới, còn nguyên seal. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Bàn ghế, giường và kệ",
+    "condition": "new",
+    "price": 215000
+  },
+  {
+    "id": 95,
+    "title": "Thanh lý Ghế xoay văn phòng lưng lưới thoáng khí giá sinh viên",
+    "description": "Nâng hạ thủy lực êm ái, bánh xe di chuyển nhẹ nhàng. Dùng ổn định, ngoại hình khoảng 80%, phù hợp sinh viên tiết kiệm. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Bàn ghế, giường và kệ",
+    "condition": "used",
+    "price": 345000
+  },
+  {
+    "id": 96,
+    "title": "Dư dùng bán Bàn học chân sắt chữ K mặt gỗ MDF 1m2 giao khu KTX",
+    "description": "Rộng rãi để laptop và màn hình rời, khung sắt sơn tĩnh điện. Vừa mua nhưng không có nhu cầu dùng tới, còn nguyên seal. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Bàn ghế, giường và kệ",
+    "condition": "new",
+    "price": 415000
+  },
+  {
+    "id": 97,
+    "title": "Pass Ghế tựa nhựa cao cấp ngồi học bài giá sinh viên",
+    "description": "Nhựa PP dày dặn, tựa lưng thoải mái cho phòng trọ. Mới 100% chưa bóc tem, mua dư đầu học kỳ nên nhượng lại. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Bàn ghế, giường và kệ",
+    "condition": "new",
+    "price": 100000
+  },
+  {
+    "id": 98,
+    "title": "Kệ dép inox 4 tầng để cửa phòng trọ giá sinh viên",
+    "description": "Nhỏ gọn, chống gỉ sét, chứa được 12 đôi giày dép. Mới dùng vài tuần, ngoại hình như mới, hoạt động hoàn hảo. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Bàn ghế, giường và kệ",
+    "condition": "like_new",
+    "price": 115000
+  },
+  {
+    "id": 99,
+    "title": "Thanh lý Giường xếp gấp gọn khung thép có nệm",
+    "description": "Gấp lại tiết kiệm diện tích phòng trọ, nằm êm lưng. Sử dụng ít, sạch sẽ như mới, đầy đủ phụ kiện đi kèm. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Bàn ghế, giường và kệ",
+    "condition": "like_new",
+    "price": 475000
+  },
+  {
+    "id": 100,
+    "title": "Ban nhanh Tu vai dung quan ao khung thep 3 buong",
+    "description": "Khớp nối chắc chắn, vải không dệt chống bụi ẩm. Ngoại hình cũ khoảng 65%, vẫn xài tốt cho nhu cầu cơ bản. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Bàn ghế, giường và kệ",
+    "condition": "worn",
+    "price": 105000
+  },
+  {
+    "id": 101,
+    "title": "Kệ đa năng 3 tầng có bánh xe đẩy cho SV",
+    "description": "Đựng sách vở, mỹ phẩm hoặc đồ bếp rất gọn gàng. Ngoại hình cũ khoảng 65%, vẫn xài tốt cho nhu cầu cơ bản. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Bàn ghế, giường và kệ",
+    "condition": "worn",
+    "price": 90000
+  },
+  {
+    "id": 102,
+    "title": "Bàn trà ngồi bệt kiểu Nhật gỗ thông ở Quy Nhơn",
+    "description": "Gỗ tự nhiên đã bào nhẵn, chắc chắn không rung lắc. Mới 100% chưa bóc tem, mua dư đầu học kỳ nên nhượng lại. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Bàn ghế, giường và kệ",
+    "condition": "new",
+    "price": 195000
+  },
+  {
+    "id": 103,
+    "title": "Ghe don inox tron sinh vien cho SV",
+    "description": "Chân inox chắc chắn, dễ xếp chồng gọn gàng. Dùng lâu nên hơi cũ bên ngoài, chức năng vẫn hoạt động bình thường. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Bàn ghế, giường và kệ",
+    "condition": "worn",
+    "price": 35000
+  },
+  {
+    "id": 104,
+    "title": "Bán nhanh Kệ để màn hình máy tính kèm hộc kéo cho SV",
+    "description": "Nâng tầm mắt chống mỏi cổ, có ngăn để bàn phím bên dưới. Ngoại hình cũ khoảng 65%, vẫn xài tốt cho nhu cầu cơ bản. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Bàn ghế, giường và kệ",
+    "condition": "worn",
+    "price": 75000
+  },
+  {
+    "id": 105,
+    "title": "Bán nhanh Bàn học gỗ gấp gọn sinh viên 60x40cm còn tốt",
+    "description": "Mặt bàn phủ melamine chống nước, chân thép gấp gọn tiện lợi. Đã qua sử dụng 1 học kỳ, còn dùng rất tốt, không lỗi vặt. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Bàn ghế, giường và kệ",
+    "condition": "used",
+    "price": 95000
+  },
+  {
+    "id": 106,
+    "title": "Bán nhanh Kệ sách gỗ 4 tầng lắp ghép phòng trọ giá sinh viên",
+    "description": "Cao 1m2, chịu lực tốt đựng nhiều giáo trình, dễ tháo lắp. Ngoại hình cũ khoảng 65%, vẫn xài tốt cho nhu cầu cơ bản. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Bàn ghế, giường và kệ",
+    "condition": "worn",
+    "price": 80000
+  },
+  {
+    "id": 107,
+    "title": "Cần nhượng Ghế xoay văn phòng lưng lưới",
+    "description": "Còn mới 95%, giữ gìn rất cẩn thận, gần như không trầy xước. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Bàn ghế, giường và kệ",
+    "condition": "like_new",
+    "price": 365000
+  },
+  {
+    "id": 108,
+    "title": "Bán nhanh Bàn học chân sắt chữ K mặt gỗ MDF 1m2 ở Quy Nhơn",
+    "description": "Rộng rãi để laptop và màn hình rời, khung sắt sơn tĩnh điện. Còn mới 95%, giữ gìn rất cẩn thận, gần như không trầy xước. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Bàn ghế, giường và kệ",
+    "condition": "like_new",
+    "price": 355000
+  },
+  {
+    "id": 109,
+    "title": "Thanh lý Ghế tựa nhựa cao cấp ngồi học bài còn tốt",
+    "description": "Nhựa PP dày dặn, tựa lưng thoải mái cho phòng trọ. Dùng lâu nên hơi cũ bên ngoài, chức năng vẫn hoạt động bình thường. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Bàn ghế, giường và kệ",
+    "condition": "worn",
+    "price": 50000
+  },
+  {
+    "id": 110,
+    "title": "Pass Kệ dép inox 4 tầng để cửa phòng trọ giao khu KTX",
+    "description": "Nhỏ gọn, chống gỉ sét, chứa được 12 đôi giày dép. Mới 100% chưa bóc tem, mua dư đầu học kỳ nên nhượng lại. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Bàn ghế, giường và kệ",
+    "condition": "new",
+    "price": 110000
+  },
+  {
+    "id": 111,
+    "title": "Ban nhanh Giuong xep gap gon khung thep co nem",
+    "description": "Gấp lại tiết kiệm diện tích phòng trọ, nằm êm lưng. Còn mới 95%, giữ gìn rất cẩn thận, gần như không trầy xước. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Bàn ghế, giường và kệ",
+    "condition": "like_new",
+    "price": 520000
+  },
+  {
+    "id": 112,
+    "title": "Cần nhượng Tủ vải đựng quần áo khung thép 3 buồng còn tốt",
+    "description": "Khớp nối chắc chắn, vải không dệt chống bụi ẩm. Sử dụng ít, sạch sẽ như mới, đầy đủ phụ kiện đi kèm. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Bàn ghế, giường và kệ",
+    "condition": "like_new",
+    "price": 225000
+  },
+  {
+    "id": 113,
+    "title": "Cần nhượng Kệ đa năng 3 tầng có bánh xe đẩy giá sinh viên",
+    "description": "Đựng sách vở, mỹ phẩm hoặc đồ bếp rất gọn gàng. Sử dụng ít, sạch sẽ như mới, đầy đủ phụ kiện đi kèm. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Bàn ghế, giường và kệ",
+    "condition": "like_new",
+    "price": 160000
+  },
+  {
+    "id": 114,
+    "title": "Bàn trà ngồi bệt kiểu Nhật",
+    "description": "Ngoại hình cũ khoảng 65%, vẫn xài tốt cho nhu cầu cơ bản. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Bàn ghế, giường và kệ",
+    "condition": "worn",
+    "price": 85000
+  },
+  {
+    "id": 115,
+    "title": "Pass Ghế đôn inox tròn sinh viên giá sinh viên",
+    "description": "Chân inox chắc chắn, dễ xếp chồng gọn gàng. Mới dùng vài tuần, ngoại hình như mới, hoạt động hoàn hảo. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Bàn ghế, giường và kệ",
+    "condition": "like_new",
+    "price": 70000
+  },
+  {
+    "id": 116,
+    "title": "Thanh lý Kệ để màn hình máy tính",
+    "description": "Mới dùng vài tuần, ngoại hình như mới, hoạt động hoàn hảo. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Bàn ghế, giường và kệ",
+    "condition": "like_new",
+    "price": 140000
+  },
+  {
+    "id": 117,
+    "title": "Pass Bàn học gỗ gấp gọn sinh",
+    "description": "Vừa mua nhưng không có nhu cầu dùng tới, còn nguyên seal. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Bàn ghế, giường và kệ",
+    "condition": "new",
+    "price": 120000
+  },
+  {
+    "id": 118,
+    "title": "Dư dùng bán Kệ sách gỗ 4 tầng lắp ghép phòng trọ còn tốt",
+    "description": "Cao 1m2, chịu lực tốt đựng nhiều giáo trình, dễ tháo lắp. Có vết trầy xước và hao mòn theo thời gian, để giá mềm cho sinh viên. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Bàn ghế, giường và kệ",
+    "condition": "worn",
+    "price": 100000
+  },
+  {
+    "id": 119,
+    "title": "Ghế xoay văn phòng lưng lưới thoáng khí còn tốt",
+    "description": "Nâng hạ thủy lực êm ái, bánh xe di chuyển nhẹ nhàng. Có vết trầy xước và hao mòn theo thời gian, để giá mềm cho sinh viên. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Bàn ghế, giường và kệ",
+    "condition": "worn",
+    "price": 205000
+  },
+  {
+    "id": 120,
+    "title": "Pass Bàn học chân sắt chữ K mặt gỗ MDF 1m2 cho SV",
+    "description": "Rộng rãi để laptop và màn hình rời, khung sắt sơn tĩnh điện. Ngoại hình cũ khoảng 65%, vẫn xài tốt cho nhu cầu cơ bản. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Bàn ghế, giường và kệ",
+    "condition": "worn",
+    "price": 215000
+  },
+  {
+    "id": 121,
+    "title": "Pass Quạt đứng Senko 3 cấp",
+    "description": "Sử dụng ít, sạch sẽ như mới, đầy đủ phụ kiện đi kèm. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Quạt, đèn và thiết bị điện",
+    "condition": "like_new",
+    "price": 220000
+  },
+  {
+    "id": 122,
+    "title": "Dư dùng bán Đèn bàn học LED chống cận Rạng Đông",
+    "description": "Ánh sáng vàng dịu bảo vệ mắt, cần đèn gập linh hoạt. Dùng ổn định, ngoại hình khoảng 80%, phù hợp sinh viên tiết kiệm. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Quạt, đèn và thiết bị điện",
+    "condition": "used",
+    "price": 80000
+  },
+  {
+    "id": 123,
+    "title": "Bán nhanh Ổ cắm điện đa năng Lioa 4 lỗ kèm cổng USB cho SV",
+    "description": "Dây dài 3m lõi đồng, có công tắc riêng an toàn chống quá tải. Vừa mua nhưng không có nhu cầu dùng tới, còn nguyên seal. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Quạt, đèn và thiết bị điện",
+    "condition": "new",
+    "price": 95000
+  },
+  {
+    "id": 124,
+    "title": "Quạt hộp tản gió nhỏ gọn",
+    "description": "Có dấu hiệu dùng nhẹ nhưng vẫn chắc chắn và bền đẹp. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Quạt, đèn và thiết bị điện",
+    "condition": "used",
+    "price": 130000
+  },
+  {
+    "id": 125,
+    "title": "Bán nhanh Quạt tích điện mini kẹp bàn dùng khi mất điện cho SV",
+    "description": "Pin sạc cổng Type-C, chạy liên tục 6 tiếng. Ngoại hình cũ khoảng 65%, vẫn xài tốt cho nhu cầu cơ bản. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Quạt, đèn và thiết bị điện",
+    "condition": "worn",
+    "price": 65000
+  },
+  {
+    "id": 126,
+    "title": "Pass Den hoc kep ban cam ung 3 che do mau giao khu KTX",
+    "description": "Chỉnh độ sáng tùy ý, kẹp chắc chắn vào cạnh bàn học. Mới dùng vài tuần, ngoại hình như mới, hoạt động hoàn hảo. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Quạt, đèn và thiết bị điện",
+    "condition": "like_new",
+    "price": 100000
+  },
+  {
+    "id": 127,
+    "title": "Cần nhượng Ổ cắm điện kéo dài Điện Quang 5m 6 lỗ giá sinh viên",
+    "description": "Chịu tải 2500W, dùng được cho nồi cơm và ấm siêu tốc. Có vết trầy xước và hao mòn theo thời gian, để giá mềm cho sinh viên. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Quạt, đèn và thiết bị điện",
+    "condition": "worn",
+    "price": 50000
+  },
+  {
+    "id": 128,
+    "title": "Cần nhượng Đèn ngủ LED cảm biến ánh sáng hình nấm",
+    "description": "Tự bật khi tắt đèn phòng, ánh sáng dịu không chói mắt. Dùng ổn định, ngoại hình khoảng 80%, phù hợp sinh viên tiết kiệm. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Quạt, đèn và thiết bị điện",
+    "condition": "used",
+    "price": 45000
+  },
+  {
+    "id": 129,
+    "title": "Thanh lý Bàn ủi hơi nước cầm tay mini du lịch giá sinh viên",
+    "description": "Làm nóng nhanh 30 giây, ủi phẳng áo sơ mi đi học. Mới dùng vài tuần, ngoại hình như mới, hoạt động hoàn hảo. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Quạt, đèn và thiết bị điện",
+    "condition": "like_new",
+    "price": 185000
+  },
+  {
+    "id": 130,
+    "title": "Quạt treo tường điều khiển từ",
+    "description": "Mới 100% chưa bóc tem, mua dư đầu học kỳ nên nhượng lại. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Quạt, đèn và thiết bị điện",
+    "condition": "new",
+    "price": 340000
+  },
+  {
+    "id": 131,
+    "title": "Pass Máy sấy tóc 2 chiều nóng lạnh Panasonic",
+    "description": "Gió mạnh sấy khô nhanh, có chế độ bảo vệ tóc. Dùng ổn định, ngoại hình khoảng 80%, phù hợp sinh viên tiết kiệm. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Quạt, đèn và thiết bị điện",
+    "condition": "used",
+    "price": 110000
+  },
+  {
+    "id": 132,
+    "title": "Bán nhanh Vợt bắt muỗi sạc điện kèm đèn LED còn tốt",
+    "description": "Lưới 3 lớp an toàn, pin cầm lâu. Dùng ổn định, ngoại hình khoảng 80%, phù hợp sinh viên tiết kiệm. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Quạt, đèn và thiết bị điện",
+    "condition": "used",
+    "price": 65000
+  },
+  {
+    "id": 133,
+    "title": "Dư dùng bán Quạt đứng Senko 3 cấp độ gió",
+    "description": "Động cơ chạy êm, gió mát sâu, đã vệ sinh cánh quạt sạch sẽ. Có dấu hiệu dùng nhẹ nhưng vẫn chắc chắn và bền đẹp. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Quạt, đèn và thiết bị điện",
+    "condition": "used",
+    "price": 200000
+  },
+  {
+    "id": 134,
+    "title": "Pass Đèn bàn học LED chống cận Rạng Đông cho SV",
+    "description": "Ánh sáng vàng dịu bảo vệ mắt, cần đèn gập linh hoạt. Có dấu hiệu dùng nhẹ nhưng vẫn chắc chắn và bền đẹp. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Quạt, đèn và thiết bị điện",
+    "condition": "used",
+    "price": 80000
+  },
+  {
+    "id": 135,
+    "title": "Pass Ổ cắm điện đa năng Lioa 4 lỗ kèm cổng USB ở Quy Nhơn",
+    "description": "Dây dài 3m lõi đồng, có công tắc riêng an toàn chống quá tải. Mới 100% chưa bóc tem, mua dư đầu học kỳ nên nhượng lại. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Quạt, đèn và thiết bị điện",
+    "condition": "new",
+    "price": 85000
+  },
+  {
+    "id": 136,
+    "title": "Dư dùng bán Quạt hộp tản gió nhỏ gọn",
+    "description": "Dùng ổn định, ngoại hình khoảng 80%, phù hợp sinh viên tiết kiệm. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Quạt, đèn và thiết bị điện",
+    "condition": "used",
+    "price": 120000
+  },
+  {
+    "id": 137,
+    "title": "Dư dùng bán Quạt tích điện mini kẹp bàn dùng khi mất điện giao khu KTX",
+    "description": "Pin sạc cổng Type-C, chạy liên tục 6 tiếng. Vừa mua nhưng không có nhu cầu dùng tới, còn nguyên seal. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Quạt, đèn và thiết bị điện",
+    "condition": "new",
+    "price": 165000
+  },
+  {
+    "id": 138,
+    "title": "Cần nhượng Đèn học kẹp bàn cảm ứng 3 chế độ màu giá sinh viên",
+    "description": "Chỉnh độ sáng tùy ý, kẹp chắc chắn vào cạnh bàn học. Sử dụng ít, sạch sẽ như mới, đầy đủ phụ kiện đi kèm. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Quạt, đèn và thiết bị điện",
+    "condition": "like_new",
+    "price": 120000
+  },
+  {
+    "id": 139,
+    "title": "Cần nhượng Ổ cắm điện kéo dài Điện Quang 5m 6 lỗ ở Quy Nhơn",
+    "description": "Chịu tải 2500W, dùng được cho nồi cơm và ấm siêu tốc. Đã qua sử dụng 1 học kỳ, còn dùng rất tốt, không lỗi vặt. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Quạt, đèn và thiết bị điện",
+    "condition": "used",
+    "price": 70000
+  },
+  {
+    "id": 140,
+    "title": "Đèn ngủ LED cảm biến ánh sáng hình nấm giao khu KTX",
+    "description": "Tự bật khi tắt đèn phòng, ánh sáng dịu không chói mắt. Còn mới 95%, giữ gìn rất cẩn thận, gần như không trầy xước. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Quạt, đèn và thiết bị điện",
+    "condition": "like_new",
+    "price": 50000
+  },
+  {
+    "id": 141,
+    "title": "Bán nhanh Bàn ủi hơi nước cầm tay",
+    "description": "Có vết trầy xước và hao mòn theo thời gian, để giá mềm cho sinh viên. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Quạt, đèn và thiết bị điện",
+    "condition": "worn",
+    "price": 105000
+  },
+  {
+    "id": 142,
+    "title": "Dư dùng bán Quạt treo tường điều khiển từ xa Asia",
+    "description": "Có remote tiện lợi, tiết kiệm không gian phòng trọ. Có vết trầy xước và hao mòn theo thời gian, để giá mềm cho sinh viên. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Quạt, đèn và thiết bị điện",
+    "condition": "worn",
+    "price": 165000
+  },
+  {
+    "id": 143,
+    "title": "Cần nhượng Máy sấy tóc 2 chiều nóng lạnh Panasonic",
+    "description": "Gió mạnh sấy khô nhanh, có chế độ bảo vệ tóc. Còn mới 95%, giữ gìn rất cẩn thận, gần như không trầy xước. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Quạt, đèn và thiết bị điện",
+    "condition": "like_new",
+    "price": 155000
+  },
+  {
+    "id": 144,
+    "title": "Pass Vợt bắt muỗi sạc điện kèm đèn LED còn tốt",
+    "description": "Lưới 3 lớp an toàn, pin cầm lâu. Hàng mới nguyên hộp, chưa qua sử dụng lần nào. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Quạt, đèn và thiết bị điện",
+    "condition": "new",
+    "price": 80000
+  },
+  {
+    "id": 145,
+    "title": "Dư dùng bán Quạt đứng Senko 3 cấp độ gió còn tốt",
+    "description": "Động cơ chạy êm, gió mát sâu, đã vệ sinh cánh quạt sạch sẽ. Mới dùng vài tuần, ngoại hình như mới, hoạt động hoàn hảo. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Quạt, đèn và thiết bị điện",
+    "condition": "like_new",
+    "price": 250000
+  },
+  {
+    "id": 146,
+    "title": "Bán nhanh Đèn bàn học LED chống cận",
+    "description": "Ngoại hình cũ khoảng 65%, vẫn xài tốt cho nhu cầu cơ bản. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Quạt, đèn và thiết bị điện",
+    "condition": "worn",
+    "price": 55000
+  },
+  {
+    "id": 147,
+    "title": "Ổ cắm điện đa năng Lioa 4 lỗ",
+    "description": "Mới dùng vài tuần, ngoại hình như mới, hoạt động hoàn hảo. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Quạt, đèn và thiết bị điện",
+    "condition": "like_new",
+    "price": 80000
+  },
+  {
+    "id": 148,
+    "title": "Dư dùng bán Quạt hộp tản gió nhỏ gọn để bàn học",
+    "description": "Tiết kiệm điện, an toàn, có hẹn giờ tắt ban đêm. Hàng mới nguyên hộp, chưa qua sử dụng lần nào. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Quạt, đèn và thiết bị điện",
+    "condition": "new",
+    "price": 185000
+  },
+  {
+    "id": 149,
+    "title": "Du dung ban Quat tich dien mini kep ban dung khi mat dien",
+    "description": "Pin sạc cổng Type-C, chạy liên tục 6 tiếng. Dùng lâu nên hơi cũ bên ngoài, chức năng vẫn hoạt động bình thường. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Quạt, đèn và thiết bị điện",
+    "condition": "worn",
+    "price": 65000
+  },
+  {
+    "id": 150,
+    "title": "Đèn học kẹp bàn cảm ứng 3 chế độ màu ở Quy Nhơn",
+    "description": "Chỉnh độ sáng tùy ý, kẹp chắc chắn vào cạnh bàn học. Có vết trầy xước và hao mòn theo thời gian, để giá mềm cho sinh viên. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Quạt, đèn và thiết bị điện",
+    "condition": "worn",
+    "price": 55000
+  },
+  {
+    "id": 151,
+    "title": "Can nhuong O cam dien keo dai Dien Quang 5m 6 lo cho SV",
+    "description": "Chịu tải 2500W, dùng được cho nồi cơm và ấm siêu tốc. Hàng mới nguyên hộp, chưa qua sử dụng lần nào. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Quạt, đèn và thiết bị điện",
+    "condition": "new",
+    "price": 120000
+  },
+  {
+    "id": 152,
+    "title": "Đèn ngủ LED cảm biến ánh sáng hình nấm còn tốt",
+    "description": "Tự bật khi tắt đèn phòng, ánh sáng dịu không chói mắt. Sử dụng ít, sạch sẽ như mới, đầy đủ phụ kiện đi kèm. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Quạt, đèn và thiết bị điện",
+    "condition": "like_new",
+    "price": 60000
+  },
+  {
+    "id": 153,
+    "title": "Bàn ủi hơi nước cầm tay mini du lịch còn tốt",
+    "description": "Làm nóng nhanh 30 giây, ủi phẳng áo sơ mi đi học. Còn mới 95%, giữ gìn rất cẩn thận, gần như không trầy xước. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Quạt, đèn và thiết bị điện",
+    "condition": "like_new",
+    "price": 180000
+  },
+  {
+    "id": 154,
+    "title": "Quạt treo tường điều khiển từ xa Asia giá sinh viên",
+    "description": "Có remote tiện lợi, tiết kiệm không gian phòng trọ. Còn mới 95%, giữ gìn rất cẩn thận, gần như không trầy xước. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Quạt, đèn và thiết bị điện",
+    "condition": "like_new",
+    "price": 300000
+  },
+  {
+    "id": 155,
+    "title": "Cần nhượng Máy sấy tóc 2 chiều nóng lạnh Panasonic cho SV",
+    "description": "Gió mạnh sấy khô nhanh, có chế độ bảo vệ tóc. Có dấu hiệu dùng nhẹ nhưng vẫn chắc chắn và bền đẹp. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Quạt, đèn và thiết bị điện",
+    "condition": "used",
+    "price": 135000
+  },
+  {
+    "id": 156,
+    "title": "Bán nhanh Vợt bắt muỗi sạc điện kèm đèn LED giao khu KTX",
+    "description": "Lưới 3 lớp an toàn, pin cầm lâu. Có vết trầy xước và hao mòn theo thời gian, để giá mềm cho sinh viên. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Quạt, đèn và thiết bị điện",
+    "condition": "worn",
+    "price": 40000
+  },
+  {
+    "id": 157,
+    "title": "Quạt đứng Senko 3 cấp độ gió",
+    "description": "Động cơ chạy êm, gió mát sâu, đã vệ sinh cánh quạt sạch sẽ. Vừa mua nhưng không có nhu cầu dùng tới, còn nguyên seal. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Quạt, đèn và thiết bị điện",
+    "condition": "new",
+    "price": 315000
+  },
+  {
+    "id": 158,
+    "title": "Đèn bàn học LED chống cận Rạng Đông cho SV",
+    "description": "Ánh sáng vàng dịu bảo vệ mắt, cần đèn gập linh hoạt. Dùng ổn định, ngoại hình khoảng 80%, phù hợp sinh viên tiết kiệm. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Quạt, đèn và thiết bị điện",
+    "condition": "used",
+    "price": 65000
+  },
+  {
+    "id": 159,
+    "title": "Pass Ổ cắm điện đa năng Lioa 4 lỗ kèm cổng USB",
+    "description": "Dây dài 3m lõi đồng, có công tắc riêng an toàn chống quá tải. Có vết trầy xước và hao mòn theo thời gian, để giá mềm cho sinh viên. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Quạt, đèn và thiết bị điện",
+    "condition": "worn",
+    "price": 40000
+  },
+  {
+    "id": 160,
+    "title": "Du dung ban Quat hop tan gio nho gon de ban hoc",
+    "description": "Tiết kiệm điện, an toàn, có hẹn giờ tắt ban đêm. Sử dụng ít, sạch sẽ như mới, đầy đủ phụ kiện đi kèm. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Quạt, đèn và thiết bị điện",
+    "condition": "like_new",
+    "price": 155000
+  },
+  {
+    "id": 161,
+    "title": "Pass Noi com dien mini 1.2L cho 1 den 2 nguoi gia sinh vien",
+    "description": "Lòng nồi chống dính còn nguyên, nấu cơm chín đều tiết kiệm điện. Sử dụng ít, sạch sẽ như mới, đầy đủ phụ kiện đi kèm. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Đồ dùng nhà bếp",
+    "condition": "like_new",
+    "price": 270000
+  },
+  {
+    "id": 162,
+    "title": "Bán nhanh Ấm siêu tốc inox 1.8L Sunhouse giao khu KTX",
+    "description": "Đun sôi nhanh trong 3 phút, tự động ngắt điện khi sôi. Sử dụng ít, sạch sẽ như mới, đầy đủ phụ kiện đi kèm. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Đồ dùng nhà bếp",
+    "condition": "like_new",
+    "price": 110000
+  },
+  {
+    "id": 163,
+    "title": "Dư dùng bán Bếp từ đơn mặt kính cường lực kèm nồi lẩu giá sinh viên",
+    "description": "Công suất 2000W, nhiều chế độ nấu lẩu chiên xào cho phòng trọ. Mới dùng vài tuần, ngoại hình như mới, hoạt động hoàn hảo. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Đồ dùng nhà bếp",
+    "condition": "like_new",
+    "price": 435000
+  },
+  {
+    "id": 164,
+    "title": "Chảo chống dính đáy từ 24cm Elmich cho SV",
+    "description": "Lớp chống dính bền, chiên trứng rán đậu không bị sát. Mới dùng vài tuần, ngoại hình như mới, hoạt động hoàn hảo. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Đồ dùng nhà bếp",
+    "condition": "like_new",
+    "price": 150000
+  },
+  {
+    "id": 165,
+    "title": "Cần nhượng Ca nấu mì điện mini đa năng có xửng hấp ở Quy Nhơn",
+    "description": "Vừa nấu mì, luộc trứng vừa hấp bánh bao tiện lợi. Mới 100% chưa bóc tem, mua dư đầu học kỳ nên nhượng lại. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Đồ dùng nhà bếp",
+    "condition": "new",
+    "price": 145000
+  },
+  {
+    "id": 166,
+    "title": "Dư dùng bán Bộ hộp cơm giữ nhiệt 3 tầng inox kèm túi còn tốt",
+    "description": "Giữ ấm thức ăn mang đi học cả ngày, ron chống tràn. Sử dụng ít, sạch sẽ như mới, đầy đủ phụ kiện đi kèm. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Đồ dùng nhà bếp",
+    "condition": "like_new",
+    "price": 150000
+  },
+  {
+    "id": 167,
+    "title": "Nồi inox 3 đáy nắp kính 18cm nấu canh ở Quy Nhơn",
+    "description": "Dùng được trên bếp từ và bếp gas mini. Mới dùng vài tuần, ngoại hình như mới, hoạt động hoàn hảo. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Đồ dùng nhà bếp",
+    "condition": "like_new",
+    "price": 110000
+  },
+  {
+    "id": 168,
+    "title": "Bán nhanh Bếp gas mini Namilux chống nổ",
+    "description": "Dùng ổn định, ngoại hình khoảng 80%, phù hợp sinh viên tiết kiệm. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Đồ dùng nhà bếp",
+    "condition": "used",
+    "price": 135000
+  },
+  {
+    "id": 169,
+    "title": "Thanh lý Bộ dao thớt inox và kệ úp chén bát phòng trọ giao khu KTX",
+    "description": "Đầy đủ dụng cụ nấu ăn cơ bản cho tân sinh viên. Mới dùng vài tuần, ngoại hình như mới, hoạt động hoàn hảo. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Đồ dùng nhà bếp",
+    "condition": "like_new",
+    "price": 120000
+  },
+  {
+    "id": 170,
+    "title": "Máy xay sinh tố mini cầm tay sạc USB giá sinh viên",
+    "description": "6 lưỡi dao inox sắc bén, xay đá nhỏ và trái cây nhanh. Vừa mua nhưng không có nhu cầu dùng tới, còn nguyên seal. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Đồ dùng nhà bếp",
+    "condition": "new",
+    "price": 180000
+  },
+  {
+    "id": 171,
+    "title": "Bán nhanh Rổ nhựa, thau rửa rau và bộ tô chén sứ giá sinh viên",
+    "description": "Combo đồ bếp sạch sẽ, không sứt mẻ. Ngoại hình cũ khoảng 65%, vẫn xài tốt cho nhu cầu cơ bản. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Đồ dùng nhà bếp",
+    "condition": "worn",
+    "price": 35000
+  },
+  {
+    "id": 172,
+    "title": "Bán nhanh Nồi chiên không dầu 3.5L Lock and Lock",
+    "description": "Chiên nướng đồ ăn nhanh gọn không tốn dầu mỡ. Hàng mới nguyên hộp, chưa qua sử dụng lần nào. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Đồ dùng nhà bếp",
+    "condition": "new",
+    "price": 775000
+  },
+  {
+    "id": 173,
+    "title": "Bán nhanh Nồi cơm điện mini 1.2L cho 1 đến 2 người",
+    "description": "Lòng nồi chống dính còn nguyên, nấu cơm chín đều tiết kiệm điện. Có dấu hiệu dùng nhẹ nhưng vẫn chắc chắn và bền đẹp. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Đồ dùng nhà bếp",
+    "condition": "used",
+    "price": 200000
+  },
+  {
+    "id": 174,
+    "title": "Pass Ấm siêu tốc inox 1.8L Sunhouse còn tốt",
+    "description": "Đun sôi nhanh trong 3 phút, tự động ngắt điện khi sôi. Sử dụng ít, sạch sẽ như mới, đầy đủ phụ kiện đi kèm. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Đồ dùng nhà bếp",
+    "condition": "like_new",
+    "price": 130000
+  },
+  {
+    "id": 175,
+    "title": "Cần nhượng Bếp từ đơn mặt kính cường lực kèm nồi lẩu còn tốt",
+    "description": "Công suất 2000W, nhiều chế độ nấu lẩu chiên xào cho phòng trọ. Hàng mới nguyên hộp, chưa qua sử dụng lần nào. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Đồ dùng nhà bếp",
+    "condition": "new",
+    "price": 485000
+  },
+  {
+    "id": 176,
+    "title": "Chảo chống dính đáy từ 24cm Elmich giao khu KTX",
+    "description": "Lớp chống dính bền, chiên trứng rán đậu không bị sát. Ngoại hình cũ khoảng 65%, vẫn xài tốt cho nhu cầu cơ bản. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Đồ dùng nhà bếp",
+    "condition": "worn",
+    "price": 70000
+  },
+  {
+    "id": 177,
+    "title": "Cần nhượng Ca nấu mì điện mini đa năng có xửng hấp giao khu KTX",
+    "description": "Vừa nấu mì, luộc trứng vừa hấp bánh bao tiện lợi. Sử dụng ít, sạch sẽ như mới, đầy đủ phụ kiện đi kèm. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Đồ dùng nhà bếp",
+    "condition": "like_new",
+    "price": 120000
+  },
+  {
+    "id": 178,
+    "title": "Bán nhanh Bộ hộp cơm giữ nhiệt 3 tầng inox kèm túi cho SV",
+    "description": "Giữ ấm thức ăn mang đi học cả ngày, ron chống tràn. Dùng ổn định, ngoại hình khoảng 80%, phù hợp sinh viên tiết kiệm. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Đồ dùng nhà bếp",
+    "condition": "used",
+    "price": 115000
+  },
+  {
+    "id": 179,
+    "title": "Nồi inox 3 đáy nắp kính 18cm nấu canh",
+    "description": "Dùng được trên bếp từ và bếp gas mini. Mới 100% chưa bóc tem, mua dư đầu học kỳ nên nhượng lại. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Đồ dùng nhà bếp",
+    "condition": "new",
+    "price": 150000
+  },
+  {
+    "id": 180,
+    "title": "Thanh lý Bếp gas mini Namilux chống nổ an toàn giao khu KTX",
+    "description": "Đánh lửa nhạy, lửa xanh tiết kiệm gas. Hàng mới nguyên hộp, chưa qua sử dụng lần nào. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Đồ dùng nhà bếp",
+    "condition": "new",
+    "price": 225000
+  },
+  {
+    "id": 181,
+    "title": "Bán nhanh Bộ dao thớt inox và kệ úp chén bát phòng trọ ở Quy Nhơn",
+    "description": "Đầy đủ dụng cụ nấu ăn cơ bản cho tân sinh viên. Dùng lâu nên hơi cũ bên ngoài, chức năng vẫn hoạt động bình thường. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Đồ dùng nhà bếp",
+    "condition": "worn",
+    "price": 55000
+  },
+  {
+    "id": 182,
+    "title": "Pass Máy xay sinh tố mini cầm tay sạc USB ở Quy Nhơn",
+    "description": "6 lưỡi dao inox sắc bén, xay đá nhỏ và trái cây nhanh. Dùng ổn định, ngoại hình khoảng 80%, phù hợp sinh viên tiết kiệm. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Đồ dùng nhà bếp",
+    "condition": "used",
+    "price": 125000
+  },
+  {
+    "id": 183,
+    "title": "Thanh lý Rổ nhựa, thau rửa rau và bộ tô chén sứ giao khu KTX",
+    "description": "Combo đồ bếp sạch sẽ, không sứt mẻ. Dùng lâu nên hơi cũ bên ngoài, chức năng vẫn hoạt động bình thường. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Đồ dùng nhà bếp",
+    "condition": "worn",
+    "price": 45000
+  },
+  {
+    "id": 184,
+    "title": "Pass Nồi chiên không dầu 3.5L Lock and Lock",
+    "description": "Chiên nướng đồ ăn nhanh gọn không tốn dầu mỡ. Mới 100% chưa bóc tem, mua dư đầu học kỳ nên nhượng lại. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Đồ dùng nhà bếp",
+    "condition": "new",
+    "price": 685000
+  },
+  {
+    "id": 185,
+    "title": "Nồi cơm điện mini 1.2L cho 1 đến 2 người giao khu KTX",
+    "description": "Lòng nồi chống dính còn nguyên, nấu cơm chín đều tiết kiệm điện. Ngoại hình cũ khoảng 65%, vẫn xài tốt cho nhu cầu cơ bản. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Đồ dùng nhà bếp",
+    "condition": "worn",
+    "price": 140000
+  },
+  {
+    "id": 186,
+    "title": "Thanh lý Ấm siêu tốc inox 1.8L Sunhouse giá sinh viên",
+    "description": "Đun sôi nhanh trong 3 phút, tự động ngắt điện khi sôi. Dùng lâu nên hơi cũ bên ngoài, chức năng vẫn hoạt động bình thường. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Đồ dùng nhà bếp",
+    "condition": "worn",
+    "price": 55000
+  },
+  {
+    "id": 187,
+    "title": "Bán nhanh Bếp từ đơn mặt kính cường lực kèm nồi lẩu ở Quy Nhơn",
+    "description": "Công suất 2000W, nhiều chế độ nấu lẩu chiên xào cho phòng trọ. Đã qua sử dụng 1 học kỳ, còn dùng rất tốt, không lỗi vặt. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Đồ dùng nhà bếp",
+    "condition": "used",
+    "price": 340000
+  },
+  {
+    "id": 188,
+    "title": "Thanh lý Chảo chống dính đáy từ 24cm Elmich giá sinh viên",
+    "description": "Lớp chống dính bền, chiên trứng rán đậu không bị sát. Còn mới 95%, giữ gìn rất cẩn thận, gần như không trầy xước. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Đồ dùng nhà bếp",
+    "condition": "like_new",
+    "price": 135000
+  },
+  {
+    "id": 189,
+    "title": "Bán nhanh Ca nấu mì điện mini đa năng có xửng hấp",
+    "description": "Vừa nấu mì, luộc trứng vừa hấp bánh bao tiện lợi. Hàng mới nguyên hộp, chưa qua sử dụng lần nào. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Đồ dùng nhà bếp",
+    "condition": "new",
+    "price": 165000
+  },
+  {
+    "id": 190,
+    "title": "Bộ hộp cơm giữ nhiệt 3 tầng inox kèm túi giao khu KTX",
+    "description": "Giữ ấm thức ăn mang đi học cả ngày, ron chống tràn. Có dấu hiệu dùng nhẹ nhưng vẫn chắc chắn và bền đẹp. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Đồ dùng nhà bếp",
+    "condition": "used",
+    "price": 120000
+  },
+  {
+    "id": 191,
+    "title": "Thanh lý Nồi inox 3 đáy nắp kính 18cm nấu canh còn tốt",
+    "description": "Dùng được trên bếp từ và bếp gas mini. Mới 100% chưa bóc tem, mua dư đầu học kỳ nên nhượng lại. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Đồ dùng nhà bếp",
+    "condition": "new",
+    "price": 155000
+  },
+  {
+    "id": 192,
+    "title": "Bán nhanh Bếp gas mini Namilux chống nổ an toàn",
+    "description": "Đánh lửa nhạy, lửa xanh tiết kiệm gas. Vừa mua nhưng không có nhu cầu dùng tới, còn nguyên seal. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Đồ dùng nhà bếp",
+    "condition": "new",
+    "price": 220000
+  },
+  {
+    "id": 193,
+    "title": "Dư dùng bán Bộ dao thớt inox và kệ úp chén bát phòng trọ cho SV",
+    "description": "Đầy đủ dụng cụ nấu ăn cơ bản cho tân sinh viên. Mới dùng vài tuần, ngoại hình như mới, hoạt động hoàn hảo. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Đồ dùng nhà bếp",
+    "condition": "like_new",
+    "price": 105000
+  },
+  {
+    "id": 194,
+    "title": "Máy xay sinh tố mini cầm tay sạc USB giá sinh viên",
+    "description": "6 lưỡi dao inox sắc bén, xay đá nhỏ và trái cây nhanh. Dùng lâu nên hơi cũ bên ngoài, chức năng vẫn hoạt động bình thường. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Đồ dùng nhà bếp",
+    "condition": "worn",
+    "price": 70000
+  },
+  {
+    "id": 195,
+    "title": "Rổ nhựa, thau rửa rau và bộ tô chén sứ giá sinh viên",
+    "description": "Combo đồ bếp sạch sẽ, không sứt mẻ. Sử dụng ít, sạch sẽ như mới, đầy đủ phụ kiện đi kèm. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Đồ dùng nhà bếp",
+    "condition": "like_new",
+    "price": 75000
+  },
+  {
+    "id": 196,
+    "title": "Dư dùng bán Nồi chiên không dầu 3.5L Lock and Lock",
+    "description": "Chiên nướng đồ ăn nhanh gọn không tốn dầu mỡ. Còn mới 95%, giữ gìn rất cẩn thận, gần như không trầy xước. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Đồ dùng nhà bếp",
+    "condition": "like_new",
+    "price": 590000
+  },
+  {
+    "id": 197,
+    "title": "Nồi cơm điện mini 1.2L cho 1",
+    "description": "Vừa mua nhưng không có nhu cầu dùng tới, còn nguyên seal. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Đồ dùng nhà bếp",
+    "condition": "new",
+    "price": 325000
+  },
+  {
+    "id": 198,
+    "title": "Bán nhanh Ấm siêu tốc inox 1.8L Sunhouse giao khu KTX",
+    "description": "Đun sôi nhanh trong 3 phút, tự động ngắt điện khi sôi. Dùng lâu nên hơi cũ bên ngoài, chức năng vẫn hoạt động bình thường. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Đồ dùng nhà bếp",
+    "condition": "worn",
+    "price": 60000
+  },
+  {
+    "id": 199,
+    "title": "Cần nhượng Bếp từ đơn mặt kính cường lực kèm nồi lẩu còn tốt",
+    "description": "Công suất 2000W, nhiều chế độ nấu lẩu chiên xào cho phòng trọ. Còn mới 95%, giữ gìn rất cẩn thận, gần như không trầy xước. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Đồ dùng nhà bếp",
+    "condition": "like_new",
+    "price": 460000
+  },
+  {
+    "id": 200,
+    "title": "Chao chong dinh day tu 24cm Elmich",
+    "description": "Lớp chống dính bền, chiên trứng rán đậu không bị sát. Hàng mới nguyên hộp, chưa qua sử dụng lần nào. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Đồ dùng nhà bếp",
+    "condition": "new",
+    "price": 145000
+  },
+  {
+    "id": 201,
+    "title": "Balo laptop 15.6 inch chống nước nhiều ngăn",
+    "description": "Đệm vai êm ái, ngăn chống sốc dày dặn cho laptop. Dùng ổn định, ngoại hình khoảng 80%, phù hợp sinh viên tiết kiệm. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Balo và túi xách",
+    "condition": "used",
+    "price": 140000
+  },
+  {
+    "id": 202,
+    "title": "Pass Túi đeo chéo vải canvas đi học nhỏ gọn cho SV",
+    "description": "Đựng vừa iPad 11 inch, sổ tay, ví tiền và hộp bút. Có vết trầy xước và hao mòn theo thời gian, để giá mềm cho sinh viên. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Balo và túi xách",
+    "condition": "worn",
+    "price": 40000
+  },
+  {
+    "id": 203,
+    "title": "Túi tote vải bố dày in chữ tối giản ở Quy Nhơn",
+    "description": "Có khóa kéo miệng và ngăn phụ nhỏ bên trong. Dùng ổn định, ngoại hình khoảng 80%, phù hợp sinh viên tiết kiệm. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Balo và túi xách",
+    "condition": "used",
+    "price": 50000
+  },
+  {
+    "id": 204,
+    "title": "Dư dùng bán Balo thời trang Hàn Quốc đi học đại học giao khu KTX",
+    "description": "Form đứng đẹp, đựng vừa tập A4 và giáo trình dày. Dùng lâu nên hơi cũ bên ngoài, chức năng vẫn hoạt động bình thường. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Balo và túi xách",
+    "condition": "worn",
+    "price": 75000
+  },
+  {
+    "id": 205,
+    "title": "Thanh lý Túi chống sốc laptop 14 inch lót lông mềm ở Quy Nhơn",
+    "description": "Chống trầy xước máy, có thêm ngăn đựng sạc chuột. Dùng ổn định, ngoại hình khoảng 80%, phù hợp sinh viên tiết kiệm. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Balo và túi xách",
+    "condition": "used",
+    "price": 70000
+  },
+  {
+    "id": 206,
+    "title": "Can nhuong Balo the thao Nike dung tich lon di tap gym",
+    "description": "Chất vải bền bỉ, có ngăn riêng đựng giày. Hàng mới nguyên hộp, chưa qua sử dụng lần nào. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Balo và túi xách",
+    "condition": "new",
+    "price": 255000
+  },
+  {
+    "id": 207,
+    "title": "Bán nhanh Cặp xách công sở đựng tài liệu và laptop",
+    "description": "Kèm dây đeo vai tháo rời, phù hợp đi thực tập. Vừa mua nhưng không có nhu cầu dùng tới, còn nguyên seal. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Balo và túi xách",
+    "condition": "new",
+    "price": 210000
+  },
+  {
+    "id": 208,
+    "title": "Túi bao tử đeo ngực chống",
+    "description": "Có dấu hiệu dùng nhẹ nhưng vẫn chắc chắn và bền đẹp. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Balo và túi xách",
+    "condition": "used",
+    "price": 65000
+  },
+  {
+    "id": 209,
+    "title": "Vali kéo cabin size 20 inch nhựa ABS",
+    "description": "4 bánh xoay 360 độ, khóa số an toàn để về quê. Có dấu hiệu dùng nhẹ nhưng vẫn chắc chắn và bền đẹp. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Balo và túi xách",
+    "condition": "used",
+    "price": 325000
+  },
+  {
+    "id": 210,
+    "title": "Thanh lý Balo dây rút vải dù chống nước",
+    "description": "Vừa mua nhưng không có nhu cầu dùng tới, còn nguyên seal. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Balo và túi xách",
+    "condition": "new",
+    "price": 50000
+  },
+  {
+    "id": 211,
+    "title": "Túi đựng mỹ phẩm và đồ cá nhân du lịch",
+    "description": "Nhiều ngăn lưới phân loại gọn gàng. Hàng mới nguyên hộp, chưa qua sử dụng lần nào. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Balo và túi xách",
+    "condition": "new",
+    "price": 90000
+  },
+  {
+    "id": 212,
+    "title": "Pass Balo học sinh sinh viên SimpleCarry chính hãng",
+    "description": "Đường may chắc chắn, chống thấm trượt nước. Vừa mua nhưng không có nhu cầu dùng tới, còn nguyên seal. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Balo và túi xách",
+    "condition": "new",
+    "price": 400000
+  },
+  {
+    "id": 213,
+    "title": "Ban nhanh Balo laptop 15.6 inch chong nuoc nhieu ngan giao khu KTX",
+    "description": "Đệm vai êm ái, ngăn chống sốc dày dặn cho laptop. Sử dụng ít, sạch sẽ như mới, đầy đủ phụ kiện đi kèm. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Balo và túi xách",
+    "condition": "like_new",
+    "price": 160000
+  },
+  {
+    "id": 214,
+    "title": "Dư dùng bán Túi đeo chéo vải canvas đi học nhỏ gọn",
+    "description": "Đựng vừa iPad 11 inch, sổ tay, ví tiền và hộp bút. Dùng ổn định, ngoại hình khoảng 80%, phù hợp sinh viên tiết kiệm. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Balo và túi xách",
+    "condition": "used",
+    "price": 55000
+  },
+  {
+    "id": 215,
+    "title": "Pass Túi tote vải bố dày in chữ tối giản",
+    "description": "Có khóa kéo miệng và ngăn phụ nhỏ bên trong. Có dấu hiệu dùng nhẹ nhưng vẫn chắc chắn và bền đẹp. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Balo và túi xách",
+    "condition": "used",
+    "price": 45000
+  },
+  {
+    "id": 216,
+    "title": "Dư dùng bán Balo thời trang Hàn Quốc đi học đại học cho SV",
+    "description": "Form đứng đẹp, đựng vừa tập A4 và giáo trình dày. Có dấu hiệu dùng nhẹ nhưng vẫn chắc chắn và bền đẹp. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Balo và túi xách",
+    "condition": "used",
+    "price": 105000
+  },
+  {
+    "id": 217,
+    "title": "Bán nhanh Túi chống sốc laptop 14 inch lót lông mềm ở Quy Nhơn",
+    "description": "Chống trầy xước máy, có thêm ngăn đựng sạc chuột. Có vết trầy xước và hao mòn theo thời gian, để giá mềm cho sinh viên. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Balo và túi xách",
+    "condition": "worn",
+    "price": 55000
+  },
+  {
+    "id": 218,
+    "title": "Balo thể thao Nike dung tích lớn đi tập gym giao khu KTX",
+    "description": "Chất vải bền bỉ, có ngăn riêng đựng giày. Dùng lâu nên hơi cũ bên ngoài, chức năng vẫn hoạt động bình thường. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Balo và túi xách",
+    "condition": "worn",
+    "price": 125000
+  },
+  {
+    "id": 219,
+    "title": "Bán nhanh Cặp xách công sở đựng tài liệu và laptop giá sinh viên",
+    "description": "Kèm dây đeo vai tháo rời, phù hợp đi thực tập. Có dấu hiệu dùng nhẹ nhưng vẫn chắc chắn và bền đẹp. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Balo và túi xách",
+    "condition": "used",
+    "price": 170000
+  },
+  {
+    "id": 220,
+    "title": "Thanh lý Túi bao tử đeo ngực chống thấm nước còn tốt",
+    "description": "Khóa kéo mượt, tiện đựng điện thoại và chìa khóa. Sử dụng ít, sạch sẽ như mới, đầy đủ phụ kiện đi kèm. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Balo và túi xách",
+    "condition": "like_new",
+    "price": 85000
+  },
+  {
+    "id": 221,
+    "title": "Bán nhanh Vali kéo cabin size 20 inch nhựa ABS còn tốt",
+    "description": "4 bánh xoay 360 độ, khóa số an toàn để về quê. Mới 100% chưa bóc tem, mua dư đầu học kỳ nên nhượng lại. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Balo và túi xách",
+    "condition": "new",
+    "price": 450000
+  },
+  {
+    "id": 222,
+    "title": "Dư dùng bán Balo dây rút vải dù chống nước đi thể dục giao khu KTX",
+    "description": "Gọn nhẹ, dễ giặt sạch, dây đeo chắc chắn. Mới dùng vài tuần, ngoại hình như mới, hoạt động hoàn hảo. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Balo và túi xách",
+    "condition": "like_new",
+    "price": 55000
+  },
+  {
+    "id": 223,
+    "title": "Thanh lý Túi đựng mỹ phẩm và đồ cá nhân du lịch ở Quy Nhơn",
+    "description": "Nhiều ngăn lưới phân loại gọn gàng. Có vết trầy xước và hao mòn theo thời gian, để giá mềm cho sinh viên. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Balo và túi xách",
+    "condition": "worn",
+    "price": 35000
+  },
+  {
+    "id": 224,
+    "title": "Cần nhượng Balo học sinh sinh viên SimpleCarry chính hãng",
+    "description": "Đường may chắc chắn, chống thấm trượt nước. Mới 100% chưa bóc tem, mua dư đầu học kỳ nên nhượng lại. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Balo và túi xách",
+    "condition": "new",
+    "price": 365000
+  },
+  {
+    "id": 225,
+    "title": "Cần nhượng Balo laptop 15.6 inch chống nước",
+    "description": "Ngoại hình cũ khoảng 65%, vẫn xài tốt cho nhu cầu cơ bản. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Balo và túi xách",
+    "condition": "worn",
+    "price": 110000
+  },
+  {
+    "id": 226,
+    "title": "Thanh lý Túi đeo chéo vải canvas đi học nhỏ gọn ở Quy Nhơn",
+    "description": "Đựng vừa iPad 11 inch, sổ tay, ví tiền và hộp bút. Sử dụng ít, sạch sẽ như mới, đầy đủ phụ kiện đi kèm. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Balo và túi xách",
+    "condition": "like_new",
+    "price": 70000
+  },
+  {
+    "id": 227,
+    "title": "Dư dùng bán Túi tote vải bố dày in",
+    "description": "Ngoại hình cũ khoảng 65%, vẫn xài tốt cho nhu cầu cơ bản. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Balo và túi xách",
+    "condition": "worn",
+    "price": 30000
+  },
+  {
+    "id": 228,
+    "title": "Balo thoi trang Han Quoc di hoc dai hoc",
+    "description": "Form đứng đẹp, đựng vừa tập A4 và giáo trình dày. Mới dùng vài tuần, ngoại hình như mới, hoạt động hoàn hảo. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Balo và túi xách",
+    "condition": "like_new",
+    "price": 150000
+  },
+  {
+    "id": 229,
+    "title": "Pass Túi chống sốc laptop 14 inch lót lông mềm cho SV",
+    "description": "Chống trầy xước máy, có thêm ngăn đựng sạc chuột. Dùng lâu nên hơi cũ bên ngoài, chức năng vẫn hoạt động bình thường. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Balo và túi xách",
+    "condition": "worn",
+    "price": 50000
+  },
+  {
+    "id": 230,
+    "title": "Balo thể thao Nike dung tích lớn đi tập gym",
+    "description": "Chất vải bền bỉ, có ngăn riêng đựng giày. Còn mới 95%, giữ gìn rất cẩn thận, gần như không trầy xước. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Balo và túi xách",
+    "condition": "like_new",
+    "price": 215000
+  },
+  {
+    "id": 231,
+    "title": "Ban nhanh Cap xach cong so dung tai lieu va laptop",
+    "description": "Kèm dây đeo vai tháo rời, phù hợp đi thực tập. Còn mới 95%, giữ gìn rất cẩn thận, gần như không trầy xước. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Balo và túi xách",
+    "condition": "like_new",
+    "price": 175000
+  },
+  {
+    "id": 232,
+    "title": "Bán nhanh Túi bao tử đeo ngực chống thấm nước",
+    "description": "Khóa kéo mượt, tiện đựng điện thoại và chìa khóa. Sử dụng ít, sạch sẽ như mới, đầy đủ phụ kiện đi kèm. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Balo và túi xách",
+    "condition": "like_new",
+    "price": 90000
+  },
+  {
+    "id": 233,
+    "title": "Vali kéo cabin size 20 inch nhựa ABS cho SV",
+    "description": "4 bánh xoay 360 độ, khóa số an toàn để về quê. Có dấu hiệu dùng nhẹ nhưng vẫn chắc chắn và bền đẹp. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Balo và túi xách",
+    "condition": "used",
+    "price": 345000
+  },
+  {
+    "id": 234,
+    "title": "Cần nhượng Balo dây rút vải dù chống nước đi thể dục",
+    "description": "Gọn nhẹ, dễ giặt sạch, dây đeo chắc chắn. Hàng mới nguyên hộp, chưa qua sử dụng lần nào. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Balo và túi xách",
+    "condition": "new",
+    "price": 65000
+  },
+  {
+    "id": 235,
+    "title": "Bán nhanh Túi đựng mỹ phẩm và đồ cá nhân du lịch",
+    "description": "Nhiều ngăn lưới phân loại gọn gàng. Dùng lâu nên hơi cũ bên ngoài, chức năng vẫn hoạt động bình thường. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Balo và túi xách",
+    "condition": "worn",
+    "price": 35000
+  },
+  {
+    "id": 236,
+    "title": "Pass Balo học sinh sinh viên SimpleCarry chính hãng còn tốt",
+    "description": "Đường may chắc chắn, chống thấm trượt nước. Dùng lâu nên hơi cũ bên ngoài, chức năng vẫn hoạt động bình thường. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Balo và túi xách",
+    "condition": "worn",
+    "price": 170000
+  },
+  {
+    "id": 237,
+    "title": "Thanh lý Balo laptop 15.6 inch chống nước nhiều ngăn còn tốt",
+    "description": "Đệm vai êm ái, ngăn chống sốc dày dặn cho laptop. Dùng ổn định, ngoại hình khoảng 80%, phù hợp sinh viên tiết kiệm. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Balo và túi xách",
+    "condition": "used",
+    "price": 145000
+  },
+  {
+    "id": 238,
+    "title": "Cần nhượng Túi đeo chéo vải canvas đi",
+    "description": "Dùng lâu nên hơi cũ bên ngoài, chức năng vẫn hoạt động bình thường. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Balo và túi xách",
+    "condition": "worn",
+    "price": 45000
+  },
+  {
+    "id": 239,
+    "title": "Túi tote vải bố dày in chữ tối giản ở Quy Nhơn",
+    "description": "Có khóa kéo miệng và ngăn phụ nhỏ bên trong. Mới 100% chưa bóc tem, mua dư đầu học kỳ nên nhượng lại. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Balo và túi xách",
+    "condition": "new",
+    "price": 65000
+  },
+  {
+    "id": 240,
+    "title": "Balo thời trang Hàn Quốc đi học đại học",
+    "description": "Form đứng đẹp, đựng vừa tập A4 và giáo trình dày. Dùng lâu nên hơi cũ bên ngoài, chức năng vẫn hoạt động bình thường. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Balo và túi xách",
+    "condition": "worn",
+    "price": 75000
+  },
+  {
+    "id": 241,
+    "title": "May tinh khoa hoc Casio FX-580VN X chinh hang",
+    "description": "Còn tem chống giả Bitex, phím bấm nảy, pin mới thay. Dùng ổn định, ngoại hình khoảng 80%, phù hợp sinh viên tiết kiệm. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Đồ dùng học tập",
+    "condition": "used",
+    "price": 355000
+  },
+  {
+    "id": 242,
+    "title": "Thanh lý Máy tính bỏ túi Casio FX-570VN Plus cho SV",
+    "description": "Màn hình hiển thị rõ nét, giải phương trình ma trận nhanh. Vừa mua nhưng không có nhu cầu dùng tới, còn nguyên seal. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Đồ dùng học tập",
+    "condition": "new",
+    "price": 310000
+  },
+  {
+    "id": 243,
+    "title": "Dư dùng bán Combo 5 quyển vở Campus B5",
+    "description": "Dùng ổn định, ngoại hình khoảng 80%, phù hợp sinh viên tiết kiệm. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Đồ dùng học tập",
+    "condition": "used",
+    "price": 35000
+  },
+  {
+    "id": 244,
+    "title": "Cần nhượng Bảng vẽ kỹ thuật A3 kèm thước T cho kiến trúc giao khu KTX",
+    "description": "Mặt bảng phẳng, kẹp giấy chắc chắn không xê dịch. Mới dùng vài tuần, ngoại hình như mới, hoạt động hoàn hảo. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Đồ dùng học tập",
+    "condition": "like_new",
+    "price": 235000
+  },
+  {
+    "id": 245,
+    "title": "Thanh lý Bộ thước kỹ thuật, compa và bút kim vẽ đồ án",
+    "description": "Đầy đủ dụng cụ vẽ hình học họa hình. Vừa mua nhưng không có nhu cầu dùng tới, còn nguyên seal. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Đồ dùng học tập",
+    "condition": "new",
+    "price": 85000
+  },
+  {
+    "id": 246,
+    "title": "Dư dùng bán Hộp bút vải nhiều ngăn kèm bộ bút",
+    "description": "Mới dùng vài tuần, ngoại hình như mới, hoạt động hoàn hảo. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Đồ dùng học tập",
+    "condition": "like_new",
+    "price": 50000
+  },
+  {
+    "id": 247,
+    "title": "Bán nhanh Kẹp tài liệu nhựa A4 và bìa trình ký đồ án",
+    "description": "Combo 10 bìa lỗ và 2 kẹp file sạch đẹp. Có vết trầy xước và hao mòn theo thời gian, để giá mềm cho sinh viên. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Đồ dùng học tập",
+    "condition": "worn",
+    "price": 20000
+  },
+  {
+    "id": 248,
+    "title": "Cần nhượng Bảng trắng mini viết bút lông 40x60cm còn tốt",
+    "description": "Tặng kèm 2 bút lông bảng và đồ lau nam châm. Mới dùng vài tuần, ngoại hình như mới, hoạt động hoàn hảo. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Đồ dùng học tập",
+    "condition": "like_new",
+    "price": 95000
+  },
+  {
+    "id": 249,
+    "title": "Dư dùng bán Sổ tay kế hoạch Planner và giấy ghi chú sticky note cho SV",
+    "description": "Giấy định lượng 100gsm, giúp quản lý deadline học tập. Có dấu hiệu dùng nhẹ nhưng vẫn chắc chắn và bền đẹp. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Đồ dùng học tập",
+    "condition": "used",
+    "price": 40000
+  },
+  {
+    "id": 250,
+    "title": "Máy tính khoa học Vinacal 570ES Plus II",
+    "description": "Hoạt động ổn định, được phép mang vào phòng thi đại học. Có dấu hiệu dùng nhẹ nhưng vẫn chắc chắn và bền đẹp. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Đồ dùng học tập",
+    "condition": "used",
+    "price": 165000
+  },
+  {
+    "id": 251,
+    "title": "Cần nhượng Bộ bút màu marker 48 màu vẽ phác thảo cho SV",
+    "description": "Mực còn đầy, hai đầu ngòi tiện tô mảng và đi nét. Còn mới 95%, giữ gìn rất cẩn thận, gần như không trầy xước. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Đồ dùng học tập",
+    "condition": "like_new",
+    "price": 135000
+  },
+  {
+    "id": 252,
+    "title": "Cần nhượng Giá đỡ sách đọc bài chống gù có kẹp trang cho SV",
+    "description": "Điều chỉnh nhiều góc nghiêng, giữ giáo trình dày. Hàng mới nguyên hộp, chưa qua sử dụng lần nào. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Đồ dùng học tập",
+    "condition": "new",
+    "price": 100000
+  },
+  {
+    "id": 253,
+    "title": "Máy tính khoa học Casio FX-580VN X chính hãng",
+    "description": "Còn tem chống giả Bitex, phím bấm nảy, pin mới thay. Đã qua sử dụng 1 học kỳ, còn dùng rất tốt, không lỗi vặt. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Đồ dùng học tập",
+    "condition": "used",
+    "price": 375000
+  },
+  {
+    "id": 254,
+    "title": "Bán nhanh Máy tính bỏ túi Casio FX-570VN Plus còn tốt",
+    "description": "Màn hình hiển thị rõ nét, giải phương trình ma trận nhanh. Hàng mới nguyên hộp, chưa qua sử dụng lần nào. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Đồ dùng học tập",
+    "condition": "new",
+    "price": 285000
+  },
+  {
+    "id": 255,
+    "title": "Thanh lý Combo 5 quyển vở Campus B5 kèm bút highlight giao khu KTX",
+    "description": "Giấy dày chống lem mực, phù hợp ghi chép giảng đường. Mới 100% chưa bóc tem, mua dư đầu học kỳ nên nhượng lại. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Đồ dùng học tập",
+    "condition": "new",
+    "price": 50000
+  },
+  {
+    "id": 256,
+    "title": "Ban nhanh Bang ve ky thuat A3 kem thuoc T cho kien truc cho SV",
+    "description": "Mặt bảng phẳng, kẹp giấy chắc chắn không xê dịch. Còn mới 95%, giữ gìn rất cẩn thận, gần như không trầy xước. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Đồ dùng học tập",
+    "condition": "like_new",
+    "price": 245000
+  },
+  {
+    "id": 257,
+    "title": "Bán nhanh Bộ thước kỹ thuật, compa và bút kim vẽ đồ án còn tốt",
+    "description": "Đầy đủ dụng cụ vẽ hình học họa hình. Mới 100% chưa bóc tem, mua dư đầu học kỳ nên nhượng lại. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Đồ dùng học tập",
+    "condition": "new",
+    "price": 90000
+  },
+  {
+    "id": 258,
+    "title": "Hộp bút vải nhiều ngăn kèm bộ bút bi Thiên Long giá sinh viên",
+    "description": "Đựng được máy tính cầm tay và 30 cây bút. Mới 100% chưa bóc tem, mua dư đầu học kỳ nên nhượng lại. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Đồ dùng học tập",
+    "condition": "new",
+    "price": 65000
+  },
+  {
+    "id": 259,
+    "title": "Pass Kẹp tài liệu nhựa A4 và bìa trình ký đồ án còn tốt",
+    "description": "Combo 10 bìa lỗ và 2 kẹp file sạch đẹp. Sử dụng ít, sạch sẽ như mới, đầy đủ phụ kiện đi kèm. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Đồ dùng học tập",
+    "condition": "like_new",
+    "price": 40000
+  },
+  {
+    "id": 260,
+    "title": "Dư dùng bán Bảng trắng mini viết bút lông 40x60cm cho SV",
+    "description": "Tặng kèm 2 bút lông bảng và đồ lau nam châm. Ngoại hình cũ khoảng 65%, vẫn xài tốt cho nhu cầu cơ bản. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Đồ dùng học tập",
+    "condition": "worn",
+    "price": 60000
+  },
+  {
+    "id": 261,
+    "title": "Sổ tay kế hoạch Planner và giấy ghi chú sticky note ở Quy Nhơn",
+    "description": "Giấy định lượng 100gsm, giúp quản lý deadline học tập. Vừa mua nhưng không có nhu cầu dùng tới, còn nguyên seal. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Đồ dùng học tập",
+    "condition": "new",
+    "price": 75000
+  },
+  {
+    "id": 262,
+    "title": "Máy tính khoa học Vinacal 570ES Plus II",
+    "description": "Hoạt động ổn định, được phép mang vào phòng thi đại học. Mới dùng vài tuần, ngoại hình như mới, hoạt động hoàn hảo. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Đồ dùng học tập",
+    "condition": "like_new",
+    "price": 235000
+  },
+  {
+    "id": 263,
+    "title": "Cần nhượng Bộ bút màu marker 48 màu vẽ phác thảo",
+    "description": "Mực còn đầy, hai đầu ngòi tiện tô mảng và đi nét. Dùng lâu nên hơi cũ bên ngoài, chức năng vẫn hoạt động bình thường. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Đồ dùng học tập",
+    "condition": "worn",
+    "price": 70000
+  },
+  {
+    "id": 264,
+    "title": "Cần nhượng Giá đỡ sách đọc bài chống gù có kẹp trang giá sinh viên",
+    "description": "Điều chỉnh nhiều góc nghiêng, giữ giáo trình dày. Hàng mới nguyên hộp, chưa qua sử dụng lần nào. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Đồ dùng học tập",
+    "condition": "new",
+    "price": 120000
+  },
+  {
+    "id": 265,
+    "title": "Máy tính khoa học Casio FX-580VN X chính hãng giá sinh viên",
+    "description": "Còn tem chống giả Bitex, phím bấm nảy, pin mới thay. Dùng ổn định, ngoại hình khoảng 80%, phù hợp sinh viên tiết kiệm. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Đồ dùng học tập",
+    "condition": "used",
+    "price": 350000
+  },
+  {
+    "id": 266,
+    "title": "Dư dùng bán Máy tính bỏ túi Casio FX-570VN Plus",
+    "description": "Màn hình hiển thị rõ nét, giải phương trình ma trận nhanh. Sử dụng ít, sạch sẽ như mới, đầy đủ phụ kiện đi kèm. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Đồ dùng học tập",
+    "condition": "like_new",
+    "price": 275000
+  },
+  {
+    "id": 267,
+    "title": "Du dung ban Combo 5 quyen vo Campus B5 kem but highlight gia sinh vien",
+    "description": "Giấy dày chống lem mực, phù hợp ghi chép giảng đường. Ngoại hình cũ khoảng 65%, vẫn xài tốt cho nhu cầu cơ bản. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Đồ dùng học tập",
+    "condition": "worn",
+    "price": 25000
+  },
+  {
+    "id": 268,
+    "title": "Cần nhượng Bảng vẽ kỹ thuật A3 kèm thước T cho kiến trúc còn tốt",
+    "description": "Mặt bảng phẳng, kẹp giấy chắc chắn không xê dịch. Sử dụng ít, sạch sẽ như mới, đầy đủ phụ kiện đi kèm. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Đồ dùng học tập",
+    "condition": "like_new",
+    "price": 230000
+  },
+  {
+    "id": 269,
+    "title": "Thanh lý Bộ thước kỹ thuật, compa và bút kim",
+    "description": "Dùng ổn định, ngoại hình khoảng 80%, phù hợp sinh viên tiết kiệm. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Đồ dùng học tập",
+    "condition": "used",
+    "price": 60000
+  },
+  {
+    "id": 270,
+    "title": "Thanh lý Hộp bút vải nhiều ngăn kèm bộ bút bi Thiên Long ở Quy Nhơn",
+    "description": "Đựng được máy tính cầm tay và 30 cây bút. Mới dùng vài tuần, ngoại hình như mới, hoạt động hoàn hảo. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Đồ dùng học tập",
+    "condition": "like_new",
+    "price": 45000
+  },
+  {
+    "id": 271,
+    "title": "Pass Kẹp tài liệu nhựa A4 và bìa trình",
+    "description": "Dùng ổn định, ngoại hình khoảng 80%, phù hợp sinh viên tiết kiệm. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Đồ dùng học tập",
+    "condition": "used",
+    "price": 30000
+  },
+  {
+    "id": 272,
+    "title": "Thanh lý Bảng trắng mini viết bút",
+    "description": "Dùng ổn định, ngoại hình khoảng 80%, phù hợp sinh viên tiết kiệm. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Đồ dùng học tập",
+    "condition": "used",
+    "price": 85000
+  },
+  {
+    "id": 273,
+    "title": "Sổ tay kế hoạch Planner và giấy ghi chú sticky note còn tốt",
+    "description": "Giấy định lượng 100gsm, giúp quản lý deadline học tập. Dùng lâu nên hơi cũ bên ngoài, chức năng vẫn hoạt động bình thường. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Đồ dùng học tập",
+    "condition": "worn",
+    "price": 30000
+  },
+  {
+    "id": 274,
+    "title": "Máy tính khoa học Vinacal 570ES Plus II ở Quy Nhơn",
+    "description": "Hoạt động ổn định, được phép mang vào phòng thi đại học. Vừa mua nhưng không có nhu cầu dùng tới, còn nguyên seal. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Đồ dùng học tập",
+    "condition": "new",
+    "price": 285000
+  },
+  {
+    "id": 275,
+    "title": "Cần nhượng Bộ bút màu marker 48 màu vẽ phác thảo còn tốt",
+    "description": "Mực còn đầy, hai đầu ngòi tiện tô mảng và đi nét. Có vết trầy xước và hao mòn theo thời gian, để giá mềm cho sinh viên. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Đồ dùng học tập",
+    "condition": "worn",
+    "price": 60000
+  },
+  {
+    "id": 276,
+    "title": "Pass Giá đỡ sách đọc bài chống gù có kẹp trang cho SV",
+    "description": "Điều chỉnh nhiều góc nghiêng, giữ giáo trình dày. Hàng mới nguyên hộp, chưa qua sử dụng lần nào. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Đồ dùng học tập",
+    "condition": "new",
+    "price": 100000
+  },
+  {
+    "id": 277,
+    "title": "Pass Máy tính khoa học Casio FX-580VN",
+    "description": "Có dấu hiệu dùng nhẹ nhưng vẫn chắc chắn và bền đẹp. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Đồ dùng học tập",
+    "condition": "used",
+    "price": 330000
+  },
+  {
+    "id": 278,
+    "title": "Máy tính bỏ túi Casio FX-570VN Plus ở Quy Nhơn",
+    "description": "Màn hình hiển thị rõ nét, giải phương trình ma trận nhanh. Đã qua sử dụng 1 học kỳ, còn dùng rất tốt, không lỗi vặt. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Đồ dùng học tập",
+    "condition": "used",
+    "price": 215000
+  },
+  {
+    "id": 279,
+    "title": "Cần nhượng Combo 5 quyển vở Campus B5 kèm bút highlight",
+    "description": "Giấy dày chống lem mực, phù hợp ghi chép giảng đường. Vừa mua nhưng không có nhu cầu dùng tới, còn nguyên seal. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Đồ dùng học tập",
+    "condition": "new",
+    "price": 50000
+  },
+  {
+    "id": 280,
+    "title": "Pass Bảng vẽ kỹ thuật A3 kèm thước T cho kiến trúc ở Quy Nhơn",
+    "description": "Mặt bảng phẳng, kẹp giấy chắc chắn không xê dịch. Có vết trầy xước và hao mòn theo thời gian, để giá mềm cho sinh viên. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Đồ dùng học tập",
+    "condition": "worn",
+    "price": 110000
+  },
+  {
+    "id": 281,
+    "title": "Pass Chuột không dây Logitech M331 Silent chống ồn",
+    "description": "Click siêu êm dùng ở thư viện, kèm đầu thu USB receiver. Có dấu hiệu dùng nhẹ nhưng vẫn chắc chắn và bền đẹp. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Thiết bị điện tử",
+    "condition": "used",
+    "price": 180000
+  },
+  {
+    "id": 282,
+    "title": "Pass Bàn phím cơ DareU EK87 switch Blue có LED cho SV",
+    "description": "Gõ nảy đầm tay, phù hợp sinh viên lập trình code đồ án. Có vết trầy xước và hao mòn theo thời gian, để giá mềm cho sinh viên. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Thiết bị điện tử",
+    "condition": "worn",
+    "price": 200000
+  },
+  {
+    "id": 283,
+    "title": "Cần nhượng Tai nghe chụp tai Bluetooth Sony chống ồn giá sinh viên",
+    "description": "Pin nghe liên tục 20 giờ, đệm tai êm không đau tai. Có dấu hiệu dùng nhẹ nhưng vẫn chắc chắn và bền đẹp. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Thiết bị điện tử",
+    "condition": "used",
+    "price": 430000
+  },
+  {
+    "id": 284,
+    "title": "Thanh lý Giá đỡ laptop hợp kim nhôm tản nhiệt gấp gọn cho SV",
+    "description": "Nâng cao góc nhìn chống mỏi cổ, chắc chắn cho máy 15 inch. Hàng mới nguyên hộp, chưa qua sử dụng lần nào. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Thiết bị điện tử",
+    "condition": "new",
+    "price": 155000
+  },
+  {
+    "id": 285,
+    "title": "Pass USB Sandisk 64GB chuẩn 3.0 tốc độ cao ở Quy Nhơn",
+    "description": "Sao chép slide và bài tập nhóm nhanh chóng. Còn mới 95%, giữ gìn rất cẩn thận, gần như không trầy xước. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Thiết bị điện tử",
+    "condition": "like_new",
+    "price": 100000
+  },
+  {
+    "id": 286,
+    "title": "Pin sạc dự phòng Anker 10000mAh sạc nhanh PD",
+    "description": "Sạc đầy điện thoại 2 đến 3 lần, nhỏ gọn bỏ túi. Còn mới 95%, giữ gìn rất cẩn thận, gần như không trầy xước. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Thiết bị điện tử",
+    "condition": "like_new",
+    "price": 335000
+  },
+  {
+    "id": 287,
+    "title": "Loa Bluetooth mini JBL Go âm bass ấm giao khu KTX",
+    "description": "Kết nối Bluetooth 5.0 ổn định, chống nước nhẹ. Dùng lâu nên hơi cũ bên ngoài, chức năng vẫn hoạt động bình thường. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Thiết bị điện tử",
+    "condition": "worn",
+    "price": 190000
+  },
+  {
+    "id": 288,
+    "title": "Hub chuyển đổi Type-C ra HDMI và 3 cổng USB ở Quy Nhơn",
+    "description": "Tiện cắm máy chiếu thuyết trình trên lớp cho MacBook. Đã qua sử dụng 1 học kỳ, còn dùng rất tốt, không lỗi vặt. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Thiết bị điện tử",
+    "condition": "used",
+    "price": 175000
+  },
+  {
+    "id": 289,
+    "title": "Cần nhượng Chuột gaming có dây Logitech G102 Lightsync",
+    "description": "Cảm biến chính xác, LED RGB đẹp mắt. Mới 100% chưa bóc tem, mua dư đầu học kỳ nên nhượng lại. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Thiết bị điện tử",
+    "condition": "new",
+    "price": 285000
+  },
+  {
+    "id": 290,
+    "title": "Tai nghe nhét tai không dây TWS Bluetooth 5.3 giao khu KTX",
+    "description": "Nghe nhạc học tiếng Anh rõ nét, kèm dock sạc. Vừa mua nhưng không có nhu cầu dùng tới, còn nguyên seal. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Thiết bị điện tử",
+    "condition": "new",
+    "price": 245000
+  },
+  {
+    "id": 291,
+    "title": "Pass Đế tản nhiệt laptop 2 quạt lớn có đèn LED",
+    "description": "Giảm nhiệt độ máy khi render video hoặc chạy code nặng. Có dấu hiệu dùng nhẹ nhưng vẫn chắc chắn và bền đẹp. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Thiết bị điện tử",
+    "condition": "used",
+    "price": 105000
+  },
+  {
+    "id": 292,
+    "title": "Ban nhanh Webcam Full HD 1080p co mic hoc online",
+    "description": "Cắm cổng USB nhận ngay, hình ảnh sắc nét. Hàng mới nguyên hộp, chưa qua sử dụng lần nào. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Thiết bị điện tử",
+    "condition": "new",
+    "price": 275000
+  },
+  {
+    "id": 293,
+    "title": "Chuột không dây Logitech M331 Silent chống ồn",
+    "description": "Click siêu êm dùng ở thư viện, kèm đầu thu USB receiver. Vừa mua nhưng không có nhu cầu dùng tới, còn nguyên seal. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Thiết bị điện tử",
+    "condition": "new",
+    "price": 255000
+  },
+  {
+    "id": 294,
+    "title": "Thanh lý Bàn phím cơ DareU EK87 switch Blue có LED giao khu KTX",
+    "description": "Gõ nảy đầm tay, phù hợp sinh viên lập trình code đồ án. Có vết trầy xước và hao mòn theo thời gian, để giá mềm cho sinh viên. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Thiết bị điện tử",
+    "condition": "worn",
+    "price": 180000
+  },
+  {
+    "id": 295,
+    "title": "Tai nghe chụp tai Bluetooth Sony chống ồn",
+    "description": "Pin nghe liên tục 20 giờ, đệm tai êm không đau tai. Dùng ổn định, ngoại hình khoảng 80%, phù hợp sinh viên tiết kiệm. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Thiết bị điện tử",
+    "condition": "used",
+    "price": 485000
+  },
+  {
+    "id": 296,
+    "title": "Giá đỡ laptop hợp kim nhôm tản nhiệt gấp gọn cho SV",
+    "description": "Nâng cao góc nhìn chống mỏi cổ, chắc chắn cho máy 15 inch. Sử dụng ít, sạch sẽ như mới, đầy đủ phụ kiện đi kèm. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Thiết bị điện tử",
+    "condition": "like_new",
+    "price": 135000
+  },
+  {
+    "id": 297,
+    "title": "Pass USB Sandisk 64GB chuẩn 3.0 tốc độ cao còn tốt",
+    "description": "Sao chép slide và bài tập nhóm nhanh chóng. Dùng ổn định, ngoại hình khoảng 80%, phù hợp sinh viên tiết kiệm. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Thiết bị điện tử",
+    "condition": "used",
+    "price": 75000
+  },
+  {
+    "id": 298,
+    "title": "Pin sạc dự phòng Anker 10000mAh sạc nhanh PD ở Quy Nhơn",
+    "description": "Sạc đầy điện thoại 2 đến 3 lần, nhỏ gọn bỏ túi. Còn mới 95%, giữ gìn rất cẩn thận, gần như không trầy xước. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Thiết bị điện tử",
+    "condition": "like_new",
+    "price": 340000
+  },
+  {
+    "id": 299,
+    "title": "Loa Bluetooth mini JBL Go am bass am con tot",
+    "description": "Kết nối Bluetooth 5.0 ổn định, chống nước nhẹ. Dùng lâu nên hơi cũ bên ngoài, chức năng vẫn hoạt động bình thường. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Thiết bị điện tử",
+    "condition": "worn",
+    "price": 210000
+  },
+  {
+    "id": 300,
+    "title": "Pass Hub chuyển đổi Type-C ra HDMI và 3 cổng USB còn tốt",
+    "description": "Tiện cắm máy chiếu thuyết trình trên lớp cho MacBook. Mới 100% chưa bóc tem, mua dư đầu học kỳ nên nhượng lại. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Thiết bị điện tử",
+    "condition": "new",
+    "price": 265000
+  },
+  {
+    "id": 301,
+    "title": "Pass Chuột gaming có dây Logitech G102 Lightsync giá sinh viên",
+    "description": "Cảm biến chính xác, LED RGB đẹp mắt. Đã qua sử dụng 1 học kỳ, còn dùng rất tốt, không lỗi vặt. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Thiết bị điện tử",
+    "condition": "used",
+    "price": 200000
+  },
+  {
+    "id": 302,
+    "title": "Cần nhượng Tai nghe nhét tai không dây TWS Bluetooth 5.3 còn tốt",
+    "description": "Nghe nhạc học tiếng Anh rõ nét, kèm dock sạc. Mới dùng vài tuần, ngoại hình như mới, hoạt động hoàn hảo. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Thiết bị điện tử",
+    "condition": "like_new",
+    "price": 250000
+  },
+  {
+    "id": 303,
+    "title": "Đế tản nhiệt laptop 2 quạt lớn có đèn LED cho SV",
+    "description": "Giảm nhiệt độ máy khi render video hoặc chạy code nặng. Có dấu hiệu dùng nhẹ nhưng vẫn chắc chắn và bền đẹp. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Thiết bị điện tử",
+    "condition": "used",
+    "price": 100000
+  },
+  {
+    "id": 304,
+    "title": "Bán nhanh Webcam Full HD 1080p có mic học online",
+    "description": "Cắm cổng USB nhận ngay, hình ảnh sắc nét. Sử dụng ít, sạch sẽ như mới, đầy đủ phụ kiện đi kèm. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Thiết bị điện tử",
+    "condition": "like_new",
+    "price": 240000
+  },
+  {
+    "id": 305,
+    "title": "Dư dùng bán Chuột không dây Logitech M331 Silent chống ồn cho SV",
+    "description": "Click siêu êm dùng ở thư viện, kèm đầu thu USB receiver. Hàng mới nguyên hộp, chưa qua sử dụng lần nào. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Thiết bị điện tử",
+    "condition": "new",
+    "price": 305000
+  },
+  {
+    "id": 306,
+    "title": "Ban nhanh Ban phim co DareU EK87 switch Blue co LED",
+    "description": "Gõ nảy đầm tay, phù hợp sinh viên lập trình code đồ án. Dùng ổn định, ngoại hình khoảng 80%, phù hợp sinh viên tiết kiệm. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Thiết bị điện tử",
+    "condition": "used",
+    "price": 265000
+  },
+  {
+    "id": 307,
+    "title": "Cần nhượng Tai nghe chụp tai Bluetooth Sony chống ồn còn tốt",
+    "description": "Pin nghe liên tục 20 giờ, đệm tai êm không đau tai. Sử dụng ít, sạch sẽ như mới, đầy đủ phụ kiện đi kèm. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Thiết bị điện tử",
+    "condition": "like_new",
+    "price": 545000
+  },
+  {
+    "id": 308,
+    "title": "Giá đỡ laptop hợp kim nhôm tản nhiệt gấp gọn",
+    "description": "Nâng cao góc nhìn chống mỏi cổ, chắc chắn cho máy 15 inch. Dùng lâu nên hơi cũ bên ngoài, chức năng vẫn hoạt động bình thường. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Thiết bị điện tử",
+    "condition": "worn",
+    "price": 60000
+  },
+  {
+    "id": 309,
+    "title": "USB Sandisk 64GB chuẩn 3.0 tốc độ cao giá sinh viên",
+    "description": "Sao chép slide và bài tập nhóm nhanh chóng. Hàng mới nguyên hộp, chưa qua sử dụng lần nào. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Thiết bị điện tử",
+    "condition": "new",
+    "price": 140000
+  },
+  {
+    "id": 310,
+    "title": "Bán nhanh Pin sạc dự phòng Anker 10000mAh sạc nhanh PD ở Quy Nhơn",
+    "description": "Sạc đầy điện thoại 2 đến 3 lần, nhỏ gọn bỏ túi. Có vết trầy xước và hao mòn theo thời gian, để giá mềm cho sinh viên. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Thiết bị điện tử",
+    "condition": "worn",
+    "price": 185000
+  },
+  {
+    "id": 311,
+    "title": "Du dung ban Loa Bluetooth mini JBL Go am bass am o Quy Nhon",
+    "description": "Kết nối Bluetooth 5.0 ổn định, chống nước nhẹ. Sử dụng ít, sạch sẽ như mới, đầy đủ phụ kiện đi kèm. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Thiết bị điện tử",
+    "condition": "like_new",
+    "price": 365000
+  },
+  {
+    "id": 312,
+    "title": "Cần nhượng Hub chuyển đổi Type-C ra HDMI và 3 cổng USB",
+    "description": "Tiện cắm máy chiếu thuyết trình trên lớp cho MacBook. Ngoại hình cũ khoảng 65%, vẫn xài tốt cho nhu cầu cơ bản. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Thiết bị điện tử",
+    "condition": "worn",
+    "price": 95000
+  },
+  {
+    "id": 313,
+    "title": "Dư dùng bán Chuột gaming có dây Logitech G102 Lightsync còn tốt",
+    "description": "Cảm biến chính xác, LED RGB đẹp mắt. Có dấu hiệu dùng nhẹ nhưng vẫn chắc chắn và bền đẹp. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Thiết bị điện tử",
+    "condition": "used",
+    "price": 235000
+  },
+  {
+    "id": 314,
+    "title": "Thanh lý Tai nghe nhét tai không dây TWS Bluetooth 5.3",
+    "description": "Nghe nhạc học tiếng Anh rõ nét, kèm dock sạc. Mới dùng vài tuần, ngoại hình như mới, hoạt động hoàn hảo. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Thiết bị điện tử",
+    "condition": "like_new",
+    "price": 200000
+  },
+  {
+    "id": 315,
+    "title": "Thanh lý Đế tản nhiệt laptop 2 quạt lớn có đèn LED",
+    "description": "Giảm nhiệt độ máy khi render video hoặc chạy code nặng. Dùng ổn định, ngoại hình khoảng 80%, phù hợp sinh viên tiết kiệm. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Thiết bị điện tử",
+    "condition": "used",
+    "price": 105000
+  },
+  {
+    "id": 316,
+    "title": "Cần nhượng Webcam Full HD 1080p có mic học online",
+    "description": "Cắm cổng USB nhận ngay, hình ảnh sắc nét. Hàng mới nguyên hộp, chưa qua sử dụng lần nào. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Thiết bị điện tử",
+    "condition": "new",
+    "price": 320000
+  },
+  {
+    "id": 317,
+    "title": "Chuột không dây Logitech M331 Silent chống ồn giá sinh viên",
+    "description": "Click siêu êm dùng ở thư viện, kèm đầu thu USB receiver. Đã qua sử dụng 1 học kỳ, còn dùng rất tốt, không lỗi vặt. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Thiết bị điện tử",
+    "condition": "used",
+    "price": 195000
+  },
+  {
+    "id": 318,
+    "title": "Bàn phím cơ DareU EK87 switch Blue có LED còn tốt",
+    "description": "Gõ nảy đầm tay, phù hợp sinh viên lập trình code đồ án. Còn mới 95%, giữ gìn rất cẩn thận, gần như không trầy xước. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Thiết bị điện tử",
+    "condition": "like_new",
+    "price": 350000
+  },
+  {
+    "id": 319,
+    "title": "Pass Tai nghe chụp tai Bluetooth Sony chống ồn cho SV",
+    "description": "Pin nghe liên tục 20 giờ, đệm tai êm không đau tai. Vừa mua nhưng không có nhu cầu dùng tới, còn nguyên seal. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Thiết bị điện tử",
+    "condition": "new",
+    "price": 675000
+  },
+  {
+    "id": 320,
+    "title": "Cần nhượng Giá đỡ laptop hợp kim nhôm tản nhiệt gấp gọn giá sinh viên",
+    "description": "Nâng cao góc nhìn chống mỏi cổ, chắc chắn cho máy 15 inch. Hàng mới nguyên hộp, chưa qua sử dụng lần nào. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Thiết bị điện tử",
+    "condition": "new",
+    "price": 155000
+  },
+  {
+    "id": 321,
+    "title": "Binh giu nhiet inox 304 Lock and Lock 500ml",
+    "description": "Giữ đá lạnh 12 tiếng, giữ nóng 8 tiếng, nắp kín không rỉ nước. Hàng mới nguyên hộp, chưa qua sử dụng lần nào. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Đồ dùng sinh hoạt cá nhân",
+    "condition": "new",
+    "price": 210000
+  },
+  {
+    "id": 322,
+    "title": "Cần nhượng Gương soi toàn thân khung gỗ để phòng trọ cho SV",
+    "description": "Gương trong không méo hình, có chân đứng gấp gọn. Vừa mua nhưng không có nhu cầu dùng tới, còn nguyên seal. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Đồ dùng sinh hoạt cá nhân",
+    "condition": "new",
+    "price": 235000
+  },
+  {
+    "id": 323,
+    "title": "Dư dùng bán Combo 20 móc phơi quần áo inox chống gỉ ở Quy Nhơn",
+    "description": "Móc dày dặn không cong vênh khi phơi áo khoác. Dùng lâu nên hơi cũ bên ngoài, chức năng vẫn hoạt động bình thường. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Đồ dùng sinh hoạt cá nhân",
+    "condition": "worn",
+    "price": 35000
+  },
+  {
+    "id": 324,
+    "title": "Bán nhanh Giỏ nhựa đựng quần áo bẩn có quai xách",
+    "description": "Lưới thoáng khí chống ẩm mốc, dung tích lớn. Vừa mua nhưng không có nhu cầu dùng tới, còn nguyên seal. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Đồ dùng sinh hoạt cá nhân",
+    "condition": "new",
+    "price": 85000
+  },
+  {
+    "id": 325,
+    "title": "Bán nhanh Bộ chăn ga gối cotton thoáng mát 1m6",
+    "description": "Đã giặt sạch thơm tho, chất vải mềm mịn không xù lông. Mới 100% chưa bóc tem, mua dư đầu học kỳ nên nhượng lại. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Đồ dùng sinh hoạt cá nhân",
+    "condition": "new",
+    "price": 320000
+  },
+  {
+    "id": 326,
+    "title": "Màn chụp tự bung chống muỗi cho giường đơn giá sinh viên",
+    "description": "Bung ra trong 3 giây, gấp gọn dễ dàng. Dùng ổn định, ngoại hình khoảng 80%, phù hợp sinh viên tiết kiệm. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Đồ dùng sinh hoạt cá nhân",
+    "condition": "used",
+    "price": 105000
+  },
+  {
+    "id": 327,
+    "title": "Bán nhanh Ô dù gấp gọn tự động chống tia UV đi mưa nắng",
+    "description": "Khung 8 nan chắc chắn chịu gió tốt. Ngoại hình cũ khoảng 65%, vẫn xài tốt cho nhu cầu cơ bản. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Đồ dùng sinh hoạt cá nhân",
+    "condition": "worn",
+    "price": 45000
+  },
+  {
+    "id": 328,
+    "title": "Thanh lý Áo mưa cánh dơi vải dù siêu nhẹ chống thấm ở Quy Nhơn",
+    "description": "Có kính chắn đèn xe máy, không mùi nhựa. Dùng lâu nên hơi cũ bên ngoài, chức năng vẫn hoạt động bình thường. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Đồ dùng sinh hoạt cá nhân",
+    "condition": "worn",
+    "price": 45000
+  },
+  {
+    "id": 329,
+    "title": "Cần nhượng Kệ nhựa đựng sữa tắm dầu gội góc nhà tắm",
+    "description": "Dán tường chịu lực tốt không cần khoan. Hàng mới nguyên hộp, chưa qua sử dụng lần nào. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Đồ dùng sinh hoạt cá nhân",
+    "condition": "new",
+    "price": 70000
+  },
+  {
+    "id": 330,
+    "title": "Pass Bộ cây lau nhà thông minh tự",
+    "description": "Hàng mới nguyên hộp, chưa qua sử dụng lần nào. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Đồ dùng sinh hoạt cá nhân",
+    "condition": "new",
+    "price": 185000
+  },
+  {
+    "id": 331,
+    "title": "Thảm trải sàn phòng ngủ lông ngắn chống trượt giao khu KTX",
+    "description": "Kích thước 1m2 x 1m6, dễ giặt sạch. Dùng ổn định, ngoại hình khoảng 80%, phù hợp sinh viên tiết kiệm. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Đồ dùng sinh hoạt cá nhân",
+    "condition": "used",
+    "price": 115000
+  },
+  {
+    "id": 332,
+    "title": "Gối nằm cao su non hỗ trợ cổ vai gáy còn tốt",
+    "description": "Vỏ gối tháo giặt được, nằm êm không bị xẹp. Mới dùng vài tuần, ngoại hình như mới, hoạt động hoàn hảo. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Đồ dùng sinh hoạt cá nhân",
+    "condition": "like_new",
+    "price": 150000
+  },
+  {
+    "id": 333,
+    "title": "Thanh lý Bình giữ nhiệt inox 304 Lock",
+    "description": "Vừa mua nhưng không có nhu cầu dùng tới, còn nguyên seal. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Đồ dùng sinh hoạt cá nhân",
+    "condition": "new",
+    "price": 220000
+  },
+  {
+    "id": 334,
+    "title": "Bán nhanh Gương soi toàn thân khung gỗ để phòng trọ còn tốt",
+    "description": "Gương trong không méo hình, có chân đứng gấp gọn. Mới dùng vài tuần, ngoại hình như mới, hoạt động hoàn hảo. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Đồ dùng sinh hoạt cá nhân",
+    "condition": "like_new",
+    "price": 185000
+  },
+  {
+    "id": 335,
+    "title": "Ban nhanh Combo 20 moc phoi quan ao inox chong gi gia sinh vien",
+    "description": "Móc dày dặn không cong vênh khi phơi áo khoác. Còn mới 95%, giữ gìn rất cẩn thận, gần như không trầy xước. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Đồ dùng sinh hoạt cá nhân",
+    "condition": "like_new",
+    "price": 65000
+  },
+  {
+    "id": 336,
+    "title": "Pass Giỏ nhựa đựng quần áo bẩn có quai xách giá sinh viên",
+    "description": "Lưới thoáng khí chống ẩm mốc, dung tích lớn. Hàng mới nguyên hộp, chưa qua sử dụng lần nào. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Đồ dùng sinh hoạt cá nhân",
+    "condition": "new",
+    "price": 95000
+  },
+  {
+    "id": 337,
+    "title": "Can nhuong Bo chan ga goi cotton thoang mat 1m6",
+    "description": "Đã giặt sạch thơm tho, chất vải mềm mịn không xù lông. Ngoại hình cũ khoảng 65%, vẫn xài tốt cho nhu cầu cơ bản. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Đồ dùng sinh hoạt cá nhân",
+    "condition": "worn",
+    "price": 155000
+  },
+  {
+    "id": 338,
+    "title": "Màn chụp tự bung chống muỗi cho giường đơn cho SV",
+    "description": "Bung ra trong 3 giây, gấp gọn dễ dàng. Dùng lâu nên hơi cũ bên ngoài, chức năng vẫn hoạt động bình thường. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Đồ dùng sinh hoạt cá nhân",
+    "condition": "worn",
+    "price": 75000
+  },
+  {
+    "id": 339,
+    "title": "Ô dù gấp gọn tự động chống tia UV đi mưa nắng giao khu KTX",
+    "description": "Khung 8 nan chắc chắn chịu gió tốt. Vừa mua nhưng không có nhu cầu dùng tới, còn nguyên seal. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Đồ dùng sinh hoạt cá nhân",
+    "condition": "new",
+    "price": 120000
+  },
+  {
+    "id": 340,
+    "title": "Áo mưa cánh dơi vải dù siêu nhẹ chống thấm giá sinh viên",
+    "description": "Có kính chắn đèn xe máy, không mùi nhựa. Mới dùng vài tuần, ngoại hình như mới, hoạt động hoàn hảo. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Đồ dùng sinh hoạt cá nhân",
+    "condition": "like_new",
+    "price": 75000
+  },
+  {
+    "id": 341,
+    "title": "Thanh lý Kệ nhựa đựng sữa tắm dầu gội góc nhà tắm còn tốt",
+    "description": "Dán tường chịu lực tốt không cần khoan. Còn mới 95%, giữ gìn rất cẩn thận, gần như không trầy xước. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Đồ dùng sinh hoạt cá nhân",
+    "condition": "like_new",
+    "price": 55000
+  },
+  {
+    "id": 342,
+    "title": "Dư dùng bán Bộ cây lau nhà thông minh tự vắt kèm thùng giao khu KTX",
+    "description": "Bông lau microfiber thấm hút tốt, dễ vệ sinh phòng. Mới dùng vài tuần, ngoại hình như mới, hoạt động hoàn hảo. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Đồ dùng sinh hoạt cá nhân",
+    "condition": "like_new",
+    "price": 150000
+  },
+  {
+    "id": 343,
+    "title": "Thanh lý Thảm trải sàn phòng ngủ lông ngắn chống trượt giá sinh viên",
+    "description": "Kích thước 1m2 x 1m6, dễ giặt sạch. Có dấu hiệu dùng nhẹ nhưng vẫn chắc chắn và bền đẹp. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Đồ dùng sinh hoạt cá nhân",
+    "condition": "used",
+    "price": 100000
+  },
+  {
+    "id": 344,
+    "title": "Pass Gối nằm cao su non hỗ trợ cổ vai gáy cho SV",
+    "description": "Vỏ gối tháo giặt được, nằm êm không bị xẹp. Mới 100% chưa bóc tem, mua dư đầu học kỳ nên nhượng lại. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Đồ dùng sinh hoạt cá nhân",
+    "condition": "new",
+    "price": 185000
+  },
+  {
+    "id": 345,
+    "title": "Thanh lý Bình giữ nhiệt inox 304 Lock and Lock 500ml",
+    "description": "Giữ đá lạnh 12 tiếng, giữ nóng 8 tiếng, nắp kín không rỉ nước. Ngoại hình cũ khoảng 65%, vẫn xài tốt cho nhu cầu cơ bản. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Đồ dùng sinh hoạt cá nhân",
+    "condition": "worn",
+    "price": 105000
+  },
+  {
+    "id": 346,
+    "title": "Gương soi toàn thân khung gỗ để phòng trọ còn tốt",
+    "description": "Gương trong không méo hình, có chân đứng gấp gọn. Có dấu hiệu dùng nhẹ nhưng vẫn chắc chắn và bền đẹp. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Đồ dùng sinh hoạt cá nhân",
+    "condition": "used",
+    "price": 155000
+  },
+  {
+    "id": 347,
+    "title": "Dư dùng bán Combo 20 móc phơi quần áo inox chống gỉ ở Quy Nhơn",
+    "description": "Móc dày dặn không cong vênh khi phơi áo khoác. Hàng mới nguyên hộp, chưa qua sử dụng lần nào. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Đồ dùng sinh hoạt cá nhân",
+    "condition": "new",
+    "price": 70000
+  },
+  {
+    "id": 348,
+    "title": "Dư dùng bán Giỏ nhựa đựng quần áo bẩn có quai xách",
+    "description": "Lưới thoáng khí chống ẩm mốc, dung tích lớn. Hàng mới nguyên hộp, chưa qua sử dụng lần nào. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Đồ dùng sinh hoạt cá nhân",
+    "condition": "new",
+    "price": 80000
+  },
+  {
+    "id": 349,
+    "title": "Bộ chăn ga gối cotton thoáng mát 1m6 cho SV",
+    "description": "Đã giặt sạch thơm tho, chất vải mềm mịn không xù lông. Dùng ổn định, ngoại hình khoảng 80%, phù hợp sinh viên tiết kiệm. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Đồ dùng sinh hoạt cá nhân",
+    "condition": "used",
+    "price": 235000
+  },
+  {
+    "id": 350,
+    "title": "Màn chụp tự bung chống muỗi cho giường đơn",
+    "description": "Bung ra trong 3 giây, gấp gọn dễ dàng. Còn mới 95%, giữ gìn rất cẩn thận, gần như không trầy xước. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Đồ dùng sinh hoạt cá nhân",
+    "condition": "like_new",
+    "price": 130000
+  },
+  {
+    "id": 351,
+    "title": "Ô dù gấp gọn tự động chống tia UV đi mưa nắng",
+    "description": "Khung 8 nan chắc chắn chịu gió tốt. Vừa mua nhưng không có nhu cầu dùng tới, còn nguyên seal. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Đồ dùng sinh hoạt cá nhân",
+    "condition": "new",
+    "price": 100000
+  },
+  {
+    "id": 352,
+    "title": "Áo mưa cánh dơi vải dù siêu nhẹ chống thấm",
+    "description": "Có kính chắn đèn xe máy, không mùi nhựa. Dùng ổn định, ngoại hình khoảng 80%, phù hợp sinh viên tiết kiệm. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Đồ dùng sinh hoạt cá nhân",
+    "condition": "used",
+    "price": 65000
+  },
+  {
+    "id": 353,
+    "title": "Cần nhượng Kệ nhựa đựng sữa tắm dầu gội góc nhà tắm cho SV",
+    "description": "Dán tường chịu lực tốt không cần khoan. Dùng lâu nên hơi cũ bên ngoài, chức năng vẫn hoạt động bình thường. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Đồ dùng sinh hoạt cá nhân",
+    "condition": "worn",
+    "price": 30000
+  },
+  {
+    "id": 354,
+    "title": "Pass Bộ cây lau nhà thông minh tự vắt kèm thùng",
+    "description": "Bông lau microfiber thấm hút tốt, dễ vệ sinh phòng. Đã qua sử dụng 1 học kỳ, còn dùng rất tốt, không lỗi vặt. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Đồ dùng sinh hoạt cá nhân",
+    "condition": "used",
+    "price": 115000
+  },
+  {
+    "id": 355,
+    "title": "Thanh ly Tham trai san phong ngu long ngan chong truot o Quy Nhon",
+    "description": "Kích thước 1m2 x 1m6, dễ giặt sạch. Dùng lâu nên hơi cũ bên ngoài, chức năng vẫn hoạt động bình thường. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Đồ dùng sinh hoạt cá nhân",
+    "condition": "worn",
+    "price": 70000
+  },
+  {
+    "id": 356,
+    "title": "Thanh ly Goi nam cao su non ho tro co vai gay con tot",
+    "description": "Vỏ gối tháo giặt được, nằm êm không bị xẹp. Có vết trầy xước và hao mòn theo thời gian, để giá mềm cho sinh viên. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Đồ dùng sinh hoạt cá nhân",
+    "condition": "worn",
+    "price": 80000
+  },
+  {
+    "id": 357,
+    "title": "Bình giữ nhiệt inox 304 Lock and Lock 500ml giao khu KTX",
+    "description": "Giữ đá lạnh 12 tiếng, giữ nóng 8 tiếng, nắp kín không rỉ nước. Ngoại hình cũ khoảng 65%, vẫn xài tốt cho nhu cầu cơ bản. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Đồ dùng sinh hoạt cá nhân",
+    "condition": "worn",
+    "price": 90000
+  },
+  {
+    "id": 358,
+    "title": "Pass Gương soi toàn thân khung gỗ để phòng trọ",
+    "description": "Gương trong không méo hình, có chân đứng gấp gọn. Còn mới 95%, giữ gìn rất cẩn thận, gần như không trầy xước. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Đồ dùng sinh hoạt cá nhân",
+    "condition": "like_new",
+    "price": 175000
+  },
+  {
+    "id": 359,
+    "title": "Cần nhượng Combo 20 móc phơi quần áo inox chống gỉ giao khu KTX",
+    "description": "Móc dày dặn không cong vênh khi phơi áo khoác. Ngoại hình cũ khoảng 65%, vẫn xài tốt cho nhu cầu cơ bản. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Đồ dùng sinh hoạt cá nhân",
+    "condition": "worn",
+    "price": 30000
+  },
+  {
+    "id": 360,
+    "title": "Giỏ nhựa đựng quần áo bẩn",
+    "description": "Sử dụng ít, sạch sẽ như mới, đầy đủ phụ kiện đi kèm. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Đồ dùng sinh hoạt cá nhân",
+    "condition": "like_new",
+    "price": 75000
+  },
+  {
+    "id": 361,
+    "title": "Ban nhanh Dan guitar acoustic go thong cho nguoi moi tap giao khu KTX",
+    "description": "Âm vang ấm, action thấp bấm êm tay, tặng kèm bao đàn và capo. Còn mới 95%, giữ gìn rất cẩn thận, gần như không trầy xước. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Các sản phẩm khác",
+    "condition": "like_new",
+    "price": 645000
+  },
+  {
+    "id": 362,
+    "title": "Bán nhanh Vợt cầu lông Yonex kèm 2 ống cầu tập luyện giá sinh viên",
+    "description": "Khung carbon nhẹ, lưới căng sẵn 10.5kg đánh rất thoát cầu. Còn mới 95%, giữ gìn rất cẩn thận, gần như không trầy xước. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Các sản phẩm khác",
+    "condition": "like_new",
+    "price": 360000
+  },
+  {
+    "id": 363,
+    "title": "Thanh lý Xe đạp thể thao đi học trong khu đại học còn tốt",
+    "description": "Bộ đề Shimano sang số mượt, phanh đĩa an toàn, có khóa dây. Mới dùng vài tuần, ngoại hình như mới, hoạt động hoàn hảo. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Các sản phẩm khác",
+    "condition": "like_new",
+    "price": 1100000
+  },
+  {
+    "id": 364,
+    "title": "Pass Mũ bảo hiểm 3/4 có kính chắn gió Royal",
+    "description": "Đạt chuẩn CR, mút lót tháo giặt được. Dùng ổn định, ngoại hình khoảng 80%, phù hợp sinh viên tiết kiệm. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Các sản phẩm khác",
+    "condition": "used",
+    "price": 175000
+  },
+  {
+    "id": 365,
+    "title": "Pass Thảm tập yoga TPE 6mm kèm túi dây đeo còn tốt",
+    "description": "Chống trơn trượt hai mặt, đàn hồi tốt. Dùng ổn định, ngoại hình khoảng 80%, phù hợp sinh viên tiết kiệm. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Các sản phẩm khác",
+    "condition": "used",
+    "price": 125000
+  },
+  {
+    "id": 366,
+    "title": "Thanh lý Dây nhảy thể dục có bộ đếm vòng và tạ tay 2kg",
+    "description": "Phù hợp tự rèn luyện thể lực tại phòng trọ. Mới dùng vài tuần, ngoại hình như mới, hoạt động hoàn hảo. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Các sản phẩm khác",
+    "condition": "like_new",
+    "price": 130000
+  },
+  {
+    "id": 367,
+    "title": "Dư dùng bán Bộ cờ vua nam châm gấp gọn giải trí cho SV",
+    "description": "Quân cờ có nam châm hút chắc, chơi cùng bạn cùng phòng. Có dấu hiệu dùng nhẹ nhưng vẫn chắc chắn và bền đẹp. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Các sản phẩm khác",
+    "condition": "used",
+    "price": 65000
+  },
+  {
+    "id": 368,
+    "title": "Khóa chữ U thép tôi chống cắt cho xe máy xe đạp giao khu KTX",
+    "description": "Kèm 2 chìa khóa rãnh phay an toàn. Hàng mới nguyên hộp, chưa qua sử dụng lần nào. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Các sản phẩm khác",
+    "condition": "new",
+    "price": 170000
+  },
+  {
+    "id": 369,
+    "title": "Chậu cây sen đá và xương rồng mini để bàn học cho SV",
+    "description": "Dễ chăm sóc, trang trí góc học tập xanh mát. Dùng lâu nên hơi cũ bên ngoài, chức năng vẫn hoạt động bình thường. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Các sản phẩm khác",
+    "condition": "worn",
+    "price": 25000
+  },
+  {
+    "id": 370,
+    "title": "Bong da size 5 da mem khau tay tang bom kim cho SV",
+    "description": "Đá sân cỏ nhân tạo rất đầm chân. Có dấu hiệu dùng nhẹ nhưng vẫn chắc chắn và bền đẹp. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Các sản phẩm khác",
+    "condition": "used",
+    "price": 125000
+  },
+  {
+    "id": 371,
+    "title": "Thanh ly Gay chup anh tripod bluetooth 3 chan gap gon giao khu KTX",
+    "description": "Có remote điều khiển từ xa chụp ảnh kỷ yếu nhóm. Đã qua sử dụng 1 học kỳ, còn dùng rất tốt, không lỗi vặt. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Các sản phẩm khác",
+    "condition": "used",
+    "price": 85000
+  },
+  {
+    "id": 372,
+    "title": "Pass Đàn ukulele soprano 21 inch kèm túi vải giao khu KTX",
+    "description": "Dây nylon mềm không đau tay, phù hợp sinh viên giải trí. Có vết trầy xước và hao mòn theo thời gian, để giá mềm cho sinh viên. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Các sản phẩm khác",
+    "condition": "worn",
+    "price": 165000
+  },
+  {
+    "id": 373,
+    "title": "Đàn guitar acoustic gỗ thông cho người mới tập giao khu KTX",
+    "description": "Âm vang ấm, action thấp bấm êm tay, tặng kèm bao đàn và capo. Có vết trầy xước và hao mòn theo thời gian, để giá mềm cho sinh viên. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Các sản phẩm khác",
+    "condition": "worn",
+    "price": 355000
+  },
+  {
+    "id": 374,
+    "title": "Cần nhượng Vợt cầu lông Yonex kèm 2 ống cầu tập luyện còn tốt",
+    "description": "Khung carbon nhẹ, lưới căng sẵn 10.5kg đánh rất thoát cầu. Vừa mua nhưng không có nhu cầu dùng tới, còn nguyên seal. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Các sản phẩm khác",
+    "condition": "new",
+    "price": 460000
+  },
+  {
+    "id": 375,
+    "title": "Thanh lý Xe đạp thể thao đi học trong khu đại học còn tốt",
+    "description": "Bộ đề Shimano sang số mượt, phanh đĩa an toàn, có khóa dây. Có vết trầy xước và hao mòn theo thời gian, để giá mềm cho sinh viên. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Các sản phẩm khác",
+    "condition": "worn",
+    "price": 580000
+  },
+  {
+    "id": 376,
+    "title": "Thanh lý Mũ bảo hiểm 3/4 có kính chắn gió Royal",
+    "description": "Đạt chuẩn CR, mút lót tháo giặt được. Có vết trầy xước và hao mòn theo thời gian, để giá mềm cho sinh viên. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Các sản phẩm khác",
+    "condition": "worn",
+    "price": 150000
+  },
+  {
+    "id": 377,
+    "title": "Thảm tập yoga TPE 6mm kèm túi dây đeo ở Quy Nhơn",
+    "description": "Chống trơn trượt hai mặt, đàn hồi tốt. Mới dùng vài tuần, ngoại hình như mới, hoạt động hoàn hảo. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Các sản phẩm khác",
+    "condition": "like_new",
+    "price": 160000
+  },
+  {
+    "id": 378,
+    "title": "Dư dùng bán Dây nhảy thể dục có bộ đếm vòng và tạ tay 2kg giá sinh viên",
+    "description": "Phù hợp tự rèn luyện thể lực tại phòng trọ. Có dấu hiệu dùng nhẹ nhưng vẫn chắc chắn và bền đẹp. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Các sản phẩm khác",
+    "condition": "used",
+    "price": 90000
+  },
+  {
+    "id": 379,
+    "title": "Cần nhượng Bộ cờ vua nam châm gấp gọn giải trí còn tốt",
+    "description": "Quân cờ có nam châm hút chắc, chơi cùng bạn cùng phòng. Ngoại hình cũ khoảng 65%, vẫn xài tốt cho nhu cầu cơ bản. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Các sản phẩm khác",
+    "condition": "worn",
+    "price": 45000
+  },
+  {
+    "id": 380,
+    "title": "Thanh lý Khóa chữ U thép tôi chống cắt cho xe máy xe đạp",
+    "description": "Kèm 2 chìa khóa rãnh phay an toàn. Hàng mới nguyên hộp, chưa qua sử dụng lần nào. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Các sản phẩm khác",
+    "condition": "new",
+    "price": 175000
+  },
+  {
+    "id": 381,
+    "title": "Thanh lý Chậu cây sen đá và xương rồng mini để bàn học còn tốt",
+    "description": "Dễ chăm sóc, trang trí góc học tập xanh mát. Còn mới 95%, giữ gìn rất cẩn thận, gần như không trầy xước. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Các sản phẩm khác",
+    "condition": "like_new",
+    "price": 60000
+  },
+  {
+    "id": 382,
+    "title": "Bán nhanh Bóng đá size 5 da mềm khâu tay tặng bơm kim giao khu KTX",
+    "description": "Đá sân cỏ nhân tạo rất đầm chân. Sử dụng ít, sạch sẽ như mới, đầy đủ phụ kiện đi kèm. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Các sản phẩm khác",
+    "condition": "like_new",
+    "price": 155000
+  },
+  {
+    "id": 383,
+    "title": "Gậy chụp ảnh tripod bluetooth 3 chân gấp gọn còn tốt",
+    "description": "Có remote điều khiển từ xa chụp ảnh kỷ yếu nhóm. Ngoại hình cũ khoảng 65%, vẫn xài tốt cho nhu cầu cơ bản. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Các sản phẩm khác",
+    "condition": "worn",
+    "price": 65000
+  },
+  {
+    "id": 384,
+    "title": "Dư dùng bán Đàn ukulele soprano 21 inch kèm túi vải giá sinh viên",
+    "description": "Dây nylon mềm không đau tay, phù hợp sinh viên giải trí. Dùng lâu nên hơi cũ bên ngoài, chức năng vẫn hoạt động bình thường. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Các sản phẩm khác",
+    "condition": "worn",
+    "price": 165000
+  },
+  {
+    "id": 385,
+    "title": "Thanh lý Đàn guitar acoustic gỗ thông cho người mới tập",
+    "description": "Âm vang ấm, action thấp bấm êm tay, tặng kèm bao đàn và capo. Có vết trầy xước và hao mòn theo thời gian, để giá mềm cho sinh viên. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Các sản phẩm khác",
+    "condition": "worn",
+    "price": 425000
+  },
+  {
+    "id": 386,
+    "title": "Cần nhượng Vợt cầu lông Yonex kèm 2 ống",
+    "description": "Có vết trầy xước và hao mòn theo thời gian, để giá mềm cho sinh viên. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Các sản phẩm khác",
+    "condition": "worn",
+    "price": 180000
+  },
+  {
+    "id": 387,
+    "title": "Xe dap the thao di hoc trong khu dai hoc o Quy Nhon",
+    "description": "Bộ đề Shimano sang số mượt, phanh đĩa an toàn, có khóa dây. Mới 100% chưa bóc tem, mua dư đầu học kỳ nên nhượng lại. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Các sản phẩm khác",
+    "condition": "new",
+    "price": 1255000
+  },
+  {
+    "id": 388,
+    "title": "Dư dùng bán Mũ bảo hiểm 3/4 có kính chắn gió Royal giá sinh viên",
+    "description": "Đạt chuẩn CR, mút lót tháo giặt được. Sử dụng ít, sạch sẽ như mới, đầy đủ phụ kiện đi kèm. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Các sản phẩm khác",
+    "condition": "like_new",
+    "price": 250000
+  },
+  {
+    "id": 389,
+    "title": "Dư dùng bán Thảm tập yoga TPE 6mm kèm túi dây đeo",
+    "description": "Chống trơn trượt hai mặt, đàn hồi tốt. Có vết trầy xước và hao mòn theo thời gian, để giá mềm cho sinh viên. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Các sản phẩm khác",
+    "condition": "worn",
+    "price": 70000
+  },
+  {
+    "id": 390,
+    "title": "Dây nhảy thể dục có bộ đếm vòng và tạ tay 2kg ở Quy Nhơn",
+    "description": "Phù hợp tự rèn luyện thể lực tại phòng trọ. Mới 100% chưa bóc tem, mua dư đầu học kỳ nên nhượng lại. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Các sản phẩm khác",
+    "condition": "new",
+    "price": 130000
+  },
+  {
+    "id": 391,
+    "title": "Bộ cờ vua nam châm gấp gọn giải trí giao khu KTX",
+    "description": "Quân cờ có nam châm hút chắc, chơi cùng bạn cùng phòng. Dùng ổn định, ngoại hình khoảng 80%, phù hợp sinh viên tiết kiệm. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Các sản phẩm khác",
+    "condition": "used",
+    "price": 70000
+  },
+  {
+    "id": 392,
+    "title": "Thanh lý Khóa chữ U thép tôi chống cắt cho xe máy xe đạp",
+    "description": "Kèm 2 chìa khóa rãnh phay an toàn. Đã qua sử dụng 1 học kỳ, còn dùng rất tốt, không lỗi vặt. Cần bán nhanh trong tuần để chuyển trọ.",
+    "category": "Các sản phẩm khác",
+    "condition": "used",
+    "price": 105000
+  },
+  {
+    "id": 393,
+    "title": "Cần nhượng Chậu cây sen đá và xương rồng mini để bàn học ở Quy Nhơn",
+    "description": "Dễ chăm sóc, trang trí góc học tập xanh mát. Có dấu hiệu dùng nhẹ nhưng vẫn chắc chắn và bền đẹp. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Các sản phẩm khác",
+    "condition": "used",
+    "price": 45000
+  },
+  {
+    "id": 394,
+    "title": "Cần nhượng Bóng đá size 5 da mềm khâu tay tặng bơm kim",
+    "description": "Đá sân cỏ nhân tạo rất đầm chân. Dùng ổn định, ngoại hình khoảng 80%, phù hợp sinh viên tiết kiệm. Giao dịch trực tiếp tại cổng trường hoặc KTX.",
+    "category": "Các sản phẩm khác",
+    "condition": "used",
+    "price": 130000
+  },
+  {
+    "id": 395,
+    "title": "Pass Gậy chụp ảnh tripod bluetooth 3 chân gấp gọn giao khu KTX",
+    "description": "Có remote điều khiển từ xa chụp ảnh kỷ yếu nhóm. Mới dùng vài tuần, ngoại hình như mới, hoạt động hoàn hảo. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Các sản phẩm khác",
+    "condition": "like_new",
+    "price": 105000
+  },
+  {
+    "id": 396,
+    "title": "Dư dùng bán Đàn ukulele soprano 21 inch kèm túi vải còn tốt",
+    "description": "Dây nylon mềm không đau tay, phù hợp sinh viên giải trí. Dùng ổn định, ngoại hình khoảng 80%, phù hợp sinh viên tiết kiệm. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Các sản phẩm khác",
+    "condition": "used",
+    "price": 270000
+  },
+  {
+    "id": 397,
+    "title": "Bán nhanh Đàn guitar acoustic gỗ thông cho người mới tập giao khu KTX",
+    "description": "Âm vang ấm, action thấp bấm êm tay, tặng kèm bao đàn và capo. Ngoại hình cũ khoảng 65%, vẫn xài tốt cho nhu cầu cơ bản. Hỗ trợ xem hàng trực tiếp trước khi nhận.",
+    "category": "Các sản phẩm khác",
+    "condition": "worn",
+    "price": 395000
+  },
+  {
+    "id": 398,
+    "title": "Pass Vợt cầu lông Yonex kèm 2 ống cầu tập luyện giá sinh viên",
+    "description": "Khung carbon nhẹ, lưới căng sẵn 10.5kg đánh rất thoát cầu. Còn mới 95%, giữ gìn rất cẩn thận, gần như không trầy xước. Có thể thương lượng nhẹ cho bạn nào qua lấy sớm.",
+    "category": "Các sản phẩm khác",
+    "condition": "like_new",
+    "price": 440000
+  },
+  {
+    "id": 399,
+    "title": "Cần nhượng Xe đạp thể thao đi học trong khu đại học giao khu KTX",
+    "description": "Bộ đề Shimano sang số mượt, phanh đĩa an toàn, có khóa dây. Mới dùng vài tuần, ngoại hình như mới, hoạt động hoàn hảo. Mình sắp ra trường nên dọn phòng nhượng lại giá mềm.",
+    "category": "Các sản phẩm khác",
+    "condition": "like_new",
+    "price": 1290000
+  },
+  {
+    "id": 400,
+    "title": "Mũ bảo hiểm 3/4 có kính chắn gió Royal ở Quy Nhơn",
+    "description": "Đạt chuẩn CR, mút lót tháo giặt được. Vừa mua nhưng không có nhu cầu dùng tới, còn nguyên seal. Ưu tiên sinh viên cùng trường, nhận trao đổi đồ tương đương.",
+    "category": "Các sản phẩm khác",
+    "condition": "new",
+    "price": 300000
+  }
+]

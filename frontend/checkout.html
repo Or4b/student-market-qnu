@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Đặt hàng – Student Market</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main>
+    <div class="container" style="max-width: 960px;">
+      <h1 class="section-title" style="margin-bottom: 20px;">Xác nhận đặt hàng</h1>
+      <div style="display: grid; grid-template-columns: 1.2fr 1fr; gap: 22px; align-items: start;">
+        <div class="card">
+          <div class="card-body">
+            <h3 style="margin-bottom: 14px;">Thông tin nhận hàng</h3>
+            <form id="checkout-form">
+              <div class="form-group">
+                <label class="form-label" for="contactName">Họ tên người nhận *</label>
+                <input class="form-control" type="text" id="contactName" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="contactPhone">Số điện thoại liên hệ *</label>
+                <input class="form-control" type="text" id="contactPhone" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="shippingAddress">Địa chỉ / Điểm hẹn giao nhận (ĐH Quy Nhơn) *</label>
+                <input class="form-control" type="text" id="shippingAddress" list="qnu-checkout-locations" required placeholder="Vd: Giảng đường A1, Thư viện ĐH Quy Nhơn, KTX C2 hoặc P. Ngô Mây" />
+                <datalist id="qnu-checkout-locations">
+                  <option value="Giảng đường A1 – ĐH Quy Nhơn"></option>
+                  <option value="Giảng đường A2 – ĐH Quy Nhơn"></option>
+                  <option value="Giảng đường A3 – ĐH Quy Nhơn"></option>
+                  <option value="Giảng đường A4 – ĐH Quy Nhơn"></option>
+                  <option value="Giảng đường A5 – ĐH Quy Nhơn"></option>
+                  <option value="Giảng đường A6 – ĐH Quy Nhơn"></option>
+                  <option value="Giảng đường A7 – ĐH Quy Nhơn"></option>
+                  <option value="Thư viện Trường ĐH Quy Nhơn"></option>
+                  <option value="Cổng chính 170 An Dương Vương, ĐH Quy Nhơn"></option>
+                  <option value="KTX C1 – ĐH Quy Nhơn"></option>
+                  <option value="KTX C2 – ĐH Quy Nhơn"></option>
+                  <option value="KTX C3 – ĐH Quy Nhơn"></option>
+                  <option value="KTX C4 – ĐH Quy Nhơn"></option>
+                  <option value="KTX C5 – ĐH Quy Nhơn"></option>
+                  <option value="KTX C6 – ĐH Quy Nhơn"></option>
+                  <option value="Phường Ngô Mây, Quy Nhơn"></option>
+                  <option value="Phường Nguyễn Văn Cừ, Quy Nhơn"></option>
+                  <option value="Đường An Dương Vương, Quy Nhơn"></option>
+                </datalist>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="note">Ghi chú cho người bán</label>
+                <textarea class="form-control" id="note" placeholder="Thời gian thuận tiện nhận đồ..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary" style="width: 100%;" id="place-order-btn">Xác nhận đặt hàng</button>
+            </form>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-body">
+            <h3 style="margin-bottom: 12px;">Sản phẩm đặt mua</h3>
+            <p style="font-size: 0.84rem; color: var(--text-muted); margin-bottom: 12px;">
+              Lưu ý: Nếu bạn mua từ nhiều người bán khác nhau, hệ thống sẽ tự động tách thành các đơn hàng riêng biệt.
+            </p>
+            <div id="checkout-summary">
+              <div class="loading-box"><div class="spinner"></div>Đang tải...</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/utils.js"></script>
+  <script src="/js/layout.js"></script>
+  <script src="/js/pages/checkout.js"></script>
+</body>
+</html>

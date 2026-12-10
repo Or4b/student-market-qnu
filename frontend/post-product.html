@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Đăng sản phẩm – Student Market</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main>
+    <div class="container" style="max-width: 760px;">
+      <div class="card">
+        <div class="card-body" style="padding: 28px;">
+          <h1 id="page-heading" style="font-size: 1.5rem; margin-bottom: 18px;">Đăng sản phẩm mới</h1>
+
+          <form id="product-form">
+            <div class="form-group">
+              <label class="form-label" for="title">Tên sản phẩm *</label>
+              <input class="form-control" type="text" id="title" required placeholder="Vd: Giáo trình Cấu trúc dữ liệu và Giải thuật" />
+            </div>
+
+            <!-- Khối Gợi ý danh mục & giá bán tự động -->
+            <div class="ai-assistant-box" id="ai-assistant-box">
+              <div class="ai-assistant-header">
+                <div>
+                  <div class="ai-assistant-title">✨ Gợi ý danh mục &amp; giá bán</div>
+                  <div class="ai-assistant-sub">Tự động đề xuất danh mục phù hợp và mức giá tham khảo dựa trên tên sản phẩm</div>
+                </div>
+                <button type="button" class="btn btn-primary btn-sm" id="ai-suggest-btn">✨ Gợi ý nhanh</button>
+              </div>
+              <div id="ai-suggest-result" class="ai-suggest-result" style="display: none;"></div>
+            </div>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px;">
+              <div class="form-group">
+                <label class="form-label" for="categoryId">Danh mục *</label>
+                <select class="form-control" id="categoryId" required></select>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="condition">Tình trạng sản phẩm *</label>
+                <select class="form-control" id="condition" required>
+                  <option value="new">Mới</option>
+                  <option value="like_new">Như mới</option>
+                  <option value="used" selected>Đã qua sử dụng</option>
+                  <option value="worn">Có dấu hiệu hao mòn</option>
+                </select>
+              </div>
+            </div>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px;">
+              <div class="form-group">
+                <label class="form-label" for="transactionType">Hình thức giao dịch *</label>
+                <select class="form-control" id="transactionType" required>
+                  <option value="sell_only">Chỉ bán</option>
+                  <option value="exchange_only">Chỉ trao đổi</option>
+                  <option value="both">Có thể bán hoặc trao đổi</option>
+                </select>
+              </div>
+              <div class="form-group" id="price-group">
+                <label class="form-label" for="price">Giá bán (VNĐ) *</label>
+                <input class="form-control" type="number" id="price" min="0" step="1000" placeholder="50000" />
+              </div>
+            </div>
+
+            <div class="form-group" id="exchange-pref-group" style="display: none;">
+              <label class="form-label" for="exchangePreference">Món đồ mong muốn nhận lại khi trao đổi</label>
+              <input class="form-control" type="text" id="exchangePreference" placeholder="Vd: Đèn bàn học hoặc giáo trình Tiếng Anh B1" />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="location">Khu vực giao dịch (ĐH Quy Nhơn)</label>
+              <input class="form-control" type="text" id="location" list="qnu-locations" value="Giảng đường A1 – ĐH Quy Nhơn" placeholder="Món nhỏ: Giảng đường A1–A7, Thư viện · Món lớn: KTX C1–C6, P. Ngô Mây..." />
+              <datalist id="qnu-locations">
+                <option value="Giảng đường A1 – ĐH Quy Nhơn"></option>
+                <option value="Giảng đường A2 – ĐH Quy Nhơn"></option>
+                <option value="Giảng đường A3 – ĐH Quy Nhơn"></option>
+                <option value="Giảng đường A4 – ĐH Quy Nhơn"></option>
+                <option value="Giảng đường A5 – ĐH Quy Nhơn"></option>
+                <option value="Giảng đường A6 – ĐH Quy Nhơn"></option>
+                <option value="Giảng đường A7 – ĐH Quy Nhơn"></option>
+                <option value="Thư viện Trường ĐH Quy Nhơn"></option>
+                <option value="Cổng chính 170 An Dương Vương, ĐH Quy Nhơn"></option>
+                <option value="KTX C1 – ĐH Quy Nhơn"></option>
+                <option value="KTX C2 – ĐH Quy Nhơn"></option>
+                <option value="KTX C3 – ĐH Quy Nhơn"></option>
+                <option value="KTX C4 – ĐH Quy Nhơn"></option>
+                <option value="KTX C5 – ĐH Quy Nhơn"></option>
+                <option value="KTX C6 – ĐH Quy Nhơn"></option>
+                <option value="Phường Ngô Mây, Quy Nhơn"></option>
+                <option value="Phường Nguyễn Văn Cừ, Quy Nhơn"></option>
+                <option value="Đường An Dương Vương, Quy Nhơn"></option>
+                <option value="Đường Nguyễn Thái Học, Quy Nhơn"></option>
+                <option value="Đường Hoàng Văn Thụ, Quy Nhơn"></option>
+              </datalist>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="description">Mô tả chi tiết *</label>
+              <textarea class="form-control" id="description" required placeholder="Mô tả tình trạng thực tế, năm xuất bản, phụ kiện đi kèm..."></textarea>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="images">Hình ảnh sản phẩm (tối đa 5 ảnh) *</label>
+              <input class="form-control" type="file" id="images" accept="image/*" multiple />
+              <div id="image-preview" style="display: flex; gap: 10px; flex-wrap: wrap; margin-top: 10px;"></div>
+            </div>
+
+            <div style="display: flex; gap: 10px;">
+              <button type="submit" class="btn btn-primary" id="submit-btn">Đăng sản phẩm</button>
+              <a href="/my-products.html" class="btn btn-outline">Hủy</a>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/utils.js"></script>
+  <script src="/js/layout.js"></script>
+  <script src="/js/pages/post-product.js"></script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hồ sơ cá nhân – Student Market</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main>
+    <div class="container" style="max-width: 760px;">
+      <h1 class="section-title" style="margin-bottom: 20px;">👤 Hồ sơ cá nhân</h1>
+
+      <div class="card" style="margin-bottom: 20px;">
+        <div class="card-body" style="display:flex; align-items:center; gap:18px; flex-wrap:wrap;">
+          <img id="profile-avatar-preview" src="/assets/images/default-avatar.svg" style="width:84px; height:84px; border-radius:50%; object-fit:cover; border:2px solid var(--border);" />
+          <div>
+            <h2 id="profile-name-title" style="font-size:1.25rem;"></h2>
+            <p id="profile-email-title" style="color:var(--text-muted); font-size:0.9rem;"></p>
+            <div id="profile-reputation-badge" style="margin-top:6px;"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-body">
+          <form id="profile-form">
+            <div class="form-group">
+              <label class="form-label" for="avatar">Cập nhật ảnh đại diện</label>
+              <input class="form-control" type="file" id="avatar" accept="image/*" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="fullName">Họ và tên *</label>
+              <input class="form-control" type="text" id="fullName" required />
+            </div>
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:14px;">
+              <div class="form-group">
+                <label class="form-label" for="phone">Số điện thoại</label>
+                <input class="form-control" type="text" id="phone" />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="studentId">Mã số sinh viên</label>
+                <input class="form-control" type="text" id="studentId" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="university">Trường đại học</label>
+              <input class="form-control" type="text" id="university" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="address">Địa chỉ / KTX</label>
+              <input class="form-control" type="text" id="address" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="bio">Giới thiệu bản thân</label>
+              <textarea class="form-control" id="bio"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" id="save-profile-btn">Lưu thông tin</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/utils.js"></script>
+  <script src="/js/layout.js"></script>
+  <script src="/js/pages/profile.js"></script>
+</body>
+</html>

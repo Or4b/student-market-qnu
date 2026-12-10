@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Market – Chợ trực tuyến dành cho sinh viên</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main>
+    <div class="container">
+      <section class="hero">
+        <div>
+          <div class="hero-eyebrow">🎓 Nền tảng Thương mại Điện tử C2C dành riêng cho Sinh viên</div>
+          <h1>Chợ Sinh Viên – Mua Bán &amp; Trao Đổi Đồ Cũ Tiết Kiệm</h1>
+          <p>Kết nối sinh viên thanh lý giáo trình, máy tính, đồ dùng phòng trọ và trao đổi 1–1 trực tiếp với lịch sử uy tín minh bạch.</p>
+          <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+            <a href="/products.html" class="btn btn-accent">Khám phá ngay →</a>
+            <a href="/post-product.html" class="btn btn-outline" style="background: rgba(255,255,255,0.14); color: #fff; border-color: rgba(255,255,255,0.38);">+ Đăng đồ thanh lý</a>
+          </div>
+          <div class="hero-quick-tags">
+            <span>Tìm nhanh:</span>
+            <a href="/products.html?search=Casio" class="hero-tag">Casio</a>
+            <a href="/products.html?search=Gi%C3%A1o%20tr%C3%ACnh" class="hero-tag">Giáo trình</a>
+            <a href="/products.html?search=Qu%E1%BA%A1t" class="hero-tag">Đồ phòng trọ</a>
+            <a href="/products.html?transactionType=exchange" class="hero-tag">🔄 Trao đổi 1–1</a>
+          </div>
+        </div>
+        <div class="hero-trust-card">
+          <div class="hero-trust-title">✨ Cam kết giao dịch an toàn</div>
+          <div class="hero-trust-list">
+            <div class="hero-trust-item"><span>🔒</span><span>Khóa nguyên tử chống đặt trùng</span></div>
+            <div class="hero-trust-item"><span>⭐</span><span>Điểm uy tín từ giao dịch thật</span></div>
+            <div class="hero-trust-item"><span>🔄</span><span>Trao đổi đồ 1–1 hoàn toàn miễn phí</span></div>
+            <div class="hero-trust-item"><span>💬</span><span>Nhắn tin thương lượng trực tiếp</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="section-header">
+          <h2 class="section-title">📂 Danh mục sản phẩm</h2>
+          <a href="/products.html" class="section-link">Xem tất cả →</a>
+        </div>
+        <div id="home-categories" class="category-grid">
+          <div class="loading-box" style="grid-column: 1 / -1;"><div class="spinner"></div>Đang tải danh mục...</div>
+        </div>
+      </section>
+
+      <section style="margin-bottom: 38px; display: none;" id="ai-for-you-section">
+        <div class="section-header">
+          <h2 class="section-title">✨ Gợi ý dành cho bạn</h2>
+          <a href="/products.html" class="section-link">Xem thêm →</a>
+        </div>
+        <div id="ai-for-you-products" class="product-grid"></div>
+      </section>
+
+      <section style="margin-bottom: 38px;">
+        <div class="section-header">
+          <h2 class="section-title">🔥 Sản phẩm nổi bật</h2>
+          <a href="/products.html?featured=true" class="section-link">Xem thêm →</a>
+        </div>
+        <div id="featured-products" class="product-grid">
+          <div class="loading-box" style="grid-column: 1 / -1;"><div class="spinner"></div>Đang tải sản phẩm...</div>
+        </div>
+      </section>
+
+      <section style="margin-bottom: 38px;">
+        <div class="section-header">
+          <h2 class="section-title">🆕 Sản phẩm mới đăng</h2>
+          <a href="/products.html?sort=newest" class="section-link">Xem thêm →</a>
+        </div>
+        <div id="newest-products" class="product-grid">
+          <div class="loading-box" style="grid-column: 1 / -1;"><div class="spinner"></div>Đang tải sản phẩm...</div>
+        </div>
+      </section>
+
+      <section style="margin-bottom: 38px;">
+        <div class="section-header">
+          <h2 class="section-title">💰 Sản phẩm giá tốt</h2>
+          <a href="/products.html?sort=price_asc" class="section-link">Xem thêm →</a>
+        </div>
+        <div id="budget-products" class="product-grid">
+          <div class="loading-box" style="grid-column: 1 / -1;"><div class="spinner"></div>Đang tải sản phẩm...</div>
+        </div>
+      </section>
+
+      <section>
+        <div class="section-header">
+          <h2 class="section-title">🔄 Sẵn sàng trao đổi cho sinh viên</h2>
+          <a href="/products.html?transactionType=exchange" class="section-link">Xem thêm →</a>
+        </div>
+        <div id="exchange-products" class="product-grid">
+          <div class="loading-box" style="grid-column: 1 / -1;"><div class="spinner"></div>Đang tải sản phẩm...</div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/utils.js"></script>
+  <script src="/js/layout.js"></script>
+  <script src="/js/pages/home.js"></script>
+</body>
+</html>
