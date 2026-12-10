@@ -118,7 +118,11 @@ async function initLayout() {
     notifBtn?.addEventListener('click', (e) => {
       e.stopPropagation();
       dropdown?.classList.remove('open');
+      const willOpen = !notifDropdown?.classList.contains('open');
       notifDropdown?.classList.toggle('open');
+      if (willOpen) {
+        markNotificationsSeen();
+      }
     });
 
     document.addEventListener('click', () => {
@@ -217,7 +221,7 @@ async function updateHeaderNotifications() {
     setMenuPill('menu-messages-badge', counts.messages || 0);
 
     if (summaryEl) {
-      summaryEl.textContent = counts.total > 0 ? `${counts.total} chưa xử lý` : 'Đã xem hết';
+      summaryEl.textContent = counts.total > 0 ? `${counts.total} thông báo mới` : 'Đã xem hết';
     }
 
     if (listEl) {
@@ -227,12 +231,12 @@ async function updateHeaderNotifications() {
         listEl.innerHTML = items
           .map(
             (it) => `
-            <a href="${escapeHtml(it.url)}" class="notif-item">
+            <a href="${escapeHtml(it.url)}" class="notif-item ${it.isUnread ? 'notif-unread' : ''}">
               <span class="notif-icon">${escapeHtml(it.icon)}</span>
               <div class="notif-body">
                 <div class="notif-title">${escapeHtml(it.title)}</div>
                 <div class="notif-text">${escapeHtml(it.text)}</div>
-                <div class="notif-time">${formatDate(it.createdAt)}</div>
+                <div class="notif-time">${formatDate(it.createdAt)} ${it.isUnread ? '· Mới' : '· Đã xem'}</div>
               </div>
             </a>
           `
@@ -242,5 +246,22 @@ async function updateHeaderNotifications() {
     }
   } catch {
     // Bỏ qua lỗi nền khi chưa đăng nhập hoặc mất mạng tạm thời
+  }
+}
+
+async function markNotificationsSeen() {
+  const badge = document.getElementById('header-notif-count');
+  const summaryEl = document.getElementById('notif-summary-text');
+  if (badge) {
+    badge.style.display = 'none';
+    badge.textContent = '0';
+  }
+  if (summaryEl) {
+    summaryEl.textContent = 'Đã xem hết';
+  }
+  try {
+    await apiRequest('/users/notifications/read', { method: 'PATCH' });
+  } catch {
+    // Bỏ qua nếu lỗi mạng tạm thời
   }
 }

@@ -59,6 +59,10 @@ const userSchema = new mongoose.Schema(
       enum: Object.values(ROLES),
       default: ROLES.USER
     },
+    lastNotifSeenAt: {
+      type: Date,
+      default: null
+    },
     isLocked: {
       type: Boolean,
       default: false

@@ -195,31 +195,52 @@ const getNotifications = asyncHandler(async (req, res) => {
 
   items.sort((a, b) => new Date(b.createdAt) - new Date(a.createdAt));
 
+  // So sánh với mốc thời gian người dùng mở chuông thông báo lần gần nhất (lastNotifSeenAt)
+  // Những thông báo cũ hơn mốc này được xem là "đã xem" (không còn hiện chấm đỏ trên chuông 🔔)
+  const seenAt = req.user.lastNotifSeenAt ? new Date(req.user.lastNotifSeenAt).getTime() : 0;
+  const annotatedItems = items.slice(0, 12).map((it) => {
+    const ts = new Date(it.createdAt).getTime();
+    const isUnread = ts > seenAt;
+    return { ...it, isUnread };
+  });
+
+  const unreadBellCount = annotatedItems.filter((it) => it.isUnread).length;
+
   const counts = {
     messages: unreadMessagesCount,
     exchanges: pendingExchanges.length,
     orders: pendingOrders.length,
     reviews: unreviewedOrders.length,
     receivedReviews: recentReceivedReviews.length,
-    total:
-      unreadMessagesCount +
-      pendingExchanges.length +
-      pendingOrders.length +
-      unreviewedOrders.length +
-      recentReceivedReviews.length
+    total: unreadBellCount
   };
 
   res.json({
     success: true,
     data: {
       counts,
-      items: items.slice(0, 12)
+      items: annotatedItems
     }
+  });
+});
+
+/**
+ * PATCH /api/users/notifications/read
+ * Đánh dấu đã xem tất cả thông báo trên chuông 🔔 (lưu mốc thời gian lastNotifSeenAt)
+ */
+const markNotificationsRead = asyncHandler(async (req, res) => {
+  const now = new Date();
+  await User.findByIdAndUpdate(req.user._id, { lastNotifSeenAt: now });
+  res.json({
+    success: true,
+    message: 'Đã đánh dấu đã xem thông báo',
+    data: { lastNotifSeenAt: now }
   });
 });
 
 module.exports = {
   updateProfile,
   getSellerProfile,
-  getNotifications
+  getNotifications,
+  markNotificationsRead
 };

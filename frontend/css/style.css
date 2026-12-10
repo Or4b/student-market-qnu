@@ -1356,3 +1356,8 @@ tbody tr:last-child td {
   padding: 1px 7px;
   border-radius: 999px;
 }
+
+.notif-item.notif-unread {
+  background: #eff6ff;
+  border-left: 3px solid var(--primary);
+}
