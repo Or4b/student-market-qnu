@@ -83,43 +83,56 @@ const getNotifications = asyncHandler(async (req, res) => {
   const userConvs = await Conversation.find({ participants: userId }).select('_id').lean();
   const convIds = userConvs.map((c) => c._id);
 
-  const [unreadMessagesCount, latestUnreadMessages, pendingExchanges, pendingOrders, unreviewedOrders] =
-    await Promise.all([
-      convIds.length
-        ? Message.countDocuments({
-            conversationId: { $in: convIds },
-            senderId: { $ne: userId },
-            isRead: false
-          })
-        : 0,
-      convIds.length
-        ? Message.find({
-            conversationId: { $in: convIds },
-            senderId: { $ne: userId },
-            isRead: false
-          })
-            .populate('senderId', 'fullName')
-            .sort({ createdAt: -1 })
-            .limit(4)
-            .lean()
-        : [],
-      ExchangeRequest.find({ receiverId: userId, status: EXCHANGE_STATUS.PENDING })
-        .populate('senderId', 'fullName')
-        .populate('targetProductId', 'title')
-        .sort({ createdAt: -1 })
-        .limit(5)
-        .lean(),
-      Order.find({ sellerId: userId, status: ORDER_STATUS.PENDING })
-        .populate('buyerId', 'fullName')
-        .sort({ createdAt: -1 })
-        .limit(5)
-        .lean(),
-      Order.find({ buyerId: userId, status: ORDER_STATUS.COMPLETED, isReviewed: false })
-        .populate('sellerId', 'fullName')
-        .sort({ updatedAt: -1 })
-        .limit(5)
-        .lean()
-    ]);
+  const sevenDaysAgo = new Date(Date.now() - 7 * 24 * 60 * 60 * 1000);
+
+  const [
+    unreadMessagesCount,
+    latestUnreadMessages,
+    pendingExchanges,
+    pendingOrders,
+    unreviewedOrders,
+    recentReceivedReviews
+  ] = await Promise.all([
+    convIds.length
+      ? Message.countDocuments({
+          conversationId: { $in: convIds },
+          senderId: { $ne: userId },
+          isRead: false
+        })
+      : 0,
+    convIds.length
+      ? Message.find({
+          conversationId: { $in: convIds },
+          senderId: { $ne: userId },
+          isRead: false
+        })
+          .populate('senderId', 'fullName')
+          .sort({ createdAt: -1 })
+          .limit(4)
+          .lean()
+      : [],
+    ExchangeRequest.find({ receiverId: userId, status: EXCHANGE_STATUS.PENDING })
+      .populate('senderId', 'fullName')
+      .populate('targetProductId', 'title')
+      .sort({ createdAt: -1 })
+      .limit(5)
+      .lean(),
+    Order.find({ sellerId: userId, status: ORDER_STATUS.PENDING })
+      .populate('buyerId', 'fullName')
+      .sort({ createdAt: -1 })
+      .limit(5)
+      .lean(),
+    Order.find({ buyerId: userId, status: ORDER_STATUS.COMPLETED, isReviewed: false })
+      .populate('sellerId', 'fullName')
+      .sort({ updatedAt: -1 })
+      .limit(5)
+      .lean(),
+    Review.find({ sellerId: userId, createdAt: { $gte: sevenDaysAgo } })
+      .populate('reviewerId', 'fullName')
+      .sort({ createdAt: -1 })
+      .limit(4)
+      .lean()
+  ]);
 
   const items = [];
 
@@ -168,6 +181,18 @@ const getNotifications = asyncHandler(async (req, res) => {
     });
   });
 
+  recentReceivedReviews.forEach((rv) => {
+    const cmt = rv.comment ? ` — "${rv.comment.slice(0, 40)}${rv.comment.length > 40 ? '…' : ''}"` : '';
+    items.push({
+      type: 'received_review',
+      icon: '🌟',
+      title: `${rv.reviewerId?.fullName || 'Người mua'} đã đánh giá bạn ${rv.rating}★`,
+      text: `Xem chi tiết nhận xét trong Hồ sơ cá nhân${cmt}`,
+      url: '/profile.html#my-reviews',
+      createdAt: rv.createdAt
+    });
+  });
+
   items.sort((a, b) => new Date(b.createdAt) - new Date(a.createdAt));
 
   const counts = {
@@ -175,7 +200,13 @@ const getNotifications = asyncHandler(async (req, res) => {
     exchanges: pendingExchanges.length,
     orders: pendingOrders.length,
     reviews: unreviewedOrders.length,
-    total: unreadMessagesCount + pendingExchanges.length + pendingOrders.length + unreviewedOrders.length
+    receivedReviews: recentReceivedReviews.length,
+    total:
+      unreadMessagesCount +
+      pendingExchanges.length +
+      pendingOrders.length +
+      unreviewedOrders.length +
+      recentReceivedReviews.length
   };
 
   res.json({

@@ -70,6 +70,10 @@ function renderOrderCard(o) {
         <button class="btn btn-success btn-sm" onclick="changeOrderStatus('${o._id}', 'completed')">Hoàn thành giao dịch</button>
         <button class="btn btn-outline btn-sm" onclick="changeOrderStatus('${o._id}', 'cancelled')">Hủy đơn</button>
       `;
+    } else if (o.status === 'completed') {
+      actions += o.isReviewed
+        ? `<span class="badge badge-success">✓ Khách đã đánh giá</span><a href="/profile.html#my-reviews" class="btn btn-outline btn-sm">⭐ Xem đánh giá</a>`
+        : `<span class="badge badge-gray">Chờ khách đánh giá</span>`;
     }
   }
 

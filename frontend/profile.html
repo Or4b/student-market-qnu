@@ -14,13 +14,16 @@
       <h1 class="section-title" style="margin-bottom: 20px;">👤 Hồ sơ cá nhân</h1>
 
       <div class="card" style="margin-bottom: 20px;">
-        <div class="card-body" style="display:flex; align-items:center; gap:18px; flex-wrap:wrap;">
-          <img id="profile-avatar-preview" src="/assets/images/default-avatar.svg" style="width:84px; height:84px; border-radius:50%; object-fit:cover; border:2px solid var(--border);" />
-          <div>
-            <h2 id="profile-name-title" style="font-size:1.25rem;"></h2>
-            <p id="profile-email-title" style="color:var(--text-muted); font-size:0.9rem;"></p>
-            <div id="profile-reputation-badge" style="margin-top:6px;"></div>
+        <div class="card-body" style="display:flex; align-items:center; justify-content:space-between; gap:18px; flex-wrap:wrap;">
+          <div style="display:flex; align-items:center; gap:18px; flex-wrap:wrap;">
+            <img id="profile-avatar-preview" src="/assets/images/default-avatar.svg" style="width:84px; height:84px; border-radius:50%; object-fit:cover; border:2px solid var(--border);" />
+            <div>
+              <h2 id="profile-name-title" style="font-size:1.25rem;"></h2>
+              <p id="profile-email-title" style="color:var(--text-muted); font-size:0.9rem;"></p>
+              <div id="profile-reputation-badge" style="margin-top:6px;"></div>
+            </div>
           </div>
+          <a id="public-profile-link" href="#" class="btn btn-outline btn-sm" style="display:none;">🔗 Xem trang công khai</a>
         </div>
       </div>
 
@@ -61,6 +64,13 @@
           </form>
         </div>
       </div>
+
+      <section id="my-reviews" style="margin-top: 26px; display: none;">
+        <h2 class="section-title" style="margin-bottom: 14px;">⭐ Đánh giá nhận được từ người mua</h2>
+        <div id="my-reviews-list" style="display: grid; gap: 12px;">
+          <div class="loading-box"><div class="spinner"></div>Đang tải đánh giá...</div>
+        </div>
+      </section>
     </div>
   </main>
 
